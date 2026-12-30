@@ -3,6 +3,8 @@
 Final project for Introduction to Reinforcement Learning (Dr. Teddy Lazebnik).
 Netanel Siso, Yarin Azulay, Niv Sofir, Tomer Berkovich.
 
+**Version control (Git):** the project is on GitHub, at <https://github.com/Yarin-code/Reinforcement-Learning-Smart-Water>.
+
 ## Final solution in one paragraph
 
 A synthetic 30-day reservoir serves two towns and two farms. Essential household water always comes first, and the

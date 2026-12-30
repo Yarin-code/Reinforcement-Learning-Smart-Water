@@ -1,6 +1,6 @@
 {
  "package": "SmartWater - final submission with Study 4",
- "created_utc": "2026-12-30T08:44:47+00:00",
+ "created_utc": "2026-12-30T09:00:34+00:00",
  "files": {
   "1_report/SmartWater_Report.pdf": "b42856fd57e771c6cc404ee5a74d8157d194fb8e4e999b8c5bc9537dc6989472",
   "1_report/source/build_report.py": "a86e0789ebca8f8ea375e7c99fd08ce10d55d06592ec2bee31c69812c061707d",
@@ -718,6 +718,6 @@
   "4_demo/source/months.json": "f5954f073190ff6e82d4ac7c48f5505212143df562b9134eb8b6825256b954be",
   "4_demo/source/results.json": "787d396b479511ca56af010315f8293e28c18d9b4153638b7cbfc707e43383a9",
   "4_demo/source/test_engine.js": "f393cebcc9a295a01d240874831e510131bb37990af0affea3cd3f3a8c3ca6c2",
-  "README.md": "4f705233b1f590c8d0aee7c8763366f7da889cf78d7d06f737b33a4c09820026"
+  "README.md": "0e6a456dfa4ba46fea3c5147d819940ede685e532549b2e2881d476e35fda5c7"
  }
 }
