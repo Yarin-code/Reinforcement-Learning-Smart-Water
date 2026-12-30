@@ -1,0 +1,112 @@
+{
+ "reference_baseline": "heuristic_rule",
+ "reference_mean_drought_return": -21.325037477123693,
+ "reference_avoidable_shortfall": 144.97467615524823,
+ "shortfall_tolerance": 10.0,
+ "candidates": [
+  {
+   "config": "tile_sarsa_a0.01_g0.97_e32000_eps0.5_raw",
+   "alpha_effective": 0.01,
+   "training_seeds": [
+    31,
+    32,
+    33
+   ],
+   "score_D_vs_reference": -0.1096726289696109,
+   "SE": 0.0798604032364515,
+   "ci95": [
+    -0.26619901931305584,
+    0.04685376137383403
+   ],
+   "mean_drought_return": -21.434710106093302,
+   "avoidable_shortfall": 116.87963441231226,
+   "reference_avoidable_shortfall": 144.97467615524823,
+   "shortfall_gate_pass": true,
+   "finite": true,
+   "q_abs_max_evaluation": 10.70519511646711,
+   "q_instability": false,
+   "per_run_mean_D_vs_reference": {
+    "31": -0.5811166714375523,
+    "32": 0.043868447266335195,
+    "33": 0.20823033726238446
+   },
+   "eligible": true
+  },
+  {
+   "config": "tile_sarsa_a0.05_g0.97_e32000_eps0.5_raw",
+   "alpha_effective": 0.05,
+   "training_seeds": [
+    31,
+    32,
+    33
+   ],
+   "score_D_vs_reference": -0.0740419621680061,
+   "SE": 0.10850684005069584,
+   "ci95": [
+    -0.2867153686673699,
+    0.13863144433135774
+   ],
+   "mean_drought_return": -21.3990794392917,
+   "avoidable_shortfall": 114.5218941376994,
+   "reference_avoidable_shortfall": 144.97467615524823,
+   "shortfall_gate_pass": true,
+   "finite": true,
+   "q_abs_max_evaluation": 19.706823713397807,
+   "q_instability": false,
+   "per_run_mean_D_vs_reference": {
+    "31": 0.21485817169522778,
+    "32": 0.011837947186127932,
+    "33": -0.4488220053853744
+   },
+   "eligible": true
+  },
+  {
+   "config": "tile_sarsa_a0.1_g0.97_e32000_eps0.5_raw",
+   "alpha_effective": 0.1,
+   "training_seeds": [
+    31,
+    32,
+    33
+   ],
+   "score_D_vs_reference": 0.48560395516675187,
+   "SE": 0.09782920474080614,
+   "ci95": [
+    0.2938587138747718,
+    0.6773491964587319
+   ],
+   "mean_drought_return": -20.839433521956938,
+   "avoidable_shortfall": 111.61564278596754,
+   "reference_avoidable_shortfall": 144.97467615524823,
+   "shortfall_gate_pass": true,
+   "finite": true,
+   "q_abs_max_evaluation": 22.97832847506581,
+   "q_instability": false,
+   "per_run_mean_D_vs_reference": {
+    "31": 0.6329904952198491,
+    "32": 0.3972991493918372,
+    "33": 0.42652222088856884
+   },
+   "eligible": true
+  }
+ ],
+ "selected": "tile_sarsa_a0.1_g0.97_e32000_eps0.5_raw",
+ "selected_alpha_effective": 0.1,
+ "rule": "max mean paired drought D vs reference baseline among eligible tile alphas; within one SE of the top -> smallest alpha; eligibility = finite, 3 runs, avoidable shortfall <= reference + 10",
+ "selected_vs_matched_tabular": {
+  "tabular": "sarsa_a0.01_g0.97_e32000_eps0.5_normal",
+  "n": 200,
+  "D": 0.34025044429318607,
+  "SD": 1.0003807955168462,
+  "SE": 0.0707376044278755,
+  "ci95_low": 0.2016047396145501,
+  "ci95_high": 0.47889614897182203
+ },
+ "beats_matched_tabular_on_mean": true,
+ "serious_instability": false,
+ "gate_b_recommended_by_rule": true,
+ "inputs": [
+  "outputs/study3/validation/eval_screen/episodes.csv.gz",
+  "outputs/study3/validation/eval_coarse/episodes.csv.gz"
+ ],
+ "protocol_sha256": "d9d1c30b5b0f46c452e914fe632fe1e3732e0ef8e59cb568e778fd2a15d535fc"
+}

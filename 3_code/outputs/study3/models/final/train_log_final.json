@@ -1,0 +1,849 @@
+[
+ {
+  "stage": "final",
+  "workers": 4,
+  "wall_seconds": 767.3,
+  "results": [
+   {
+    "name": "tile_sarsa_a0.1_g0.97_e32000_eps0.5_raw_s41",
+    "kind": "tile",
+    "alpha": 0.1,
+    "seed": 41,
+    "episodes": 32000,
+    "status": "trained",
+    "runtime_seconds": 127.98,
+    "peak_traced_memory_mb": null,
+    "last_episodes_mean_behaviour_return": -4.852125737865298,
+    "last_episodes_mean_abs_td": 1.1665749566890629,
+    "max_abs_weight": 2.0396509562029794,
+    "coverage": {
+     "features": 35112,
+     "features_visited": 10241,
+     "action_feature_pairs_updated": 110921,
+     "total_decisions": 960000,
+     "groups": [
+      {
+       "group": 0,
+       "features": 8232,
+       "features_visited": 2936,
+       "action_feature_pairs_updated": 36515
+      },
+      {
+       "group": 1,
+       "features": 21000,
+       "features_visited": 6285,
+       "action_feature_pairs_updated": 59335
+      },
+      {
+       "group": 2,
+       "features": 5880,
+       "features_visited": 1020,
+       "action_feature_pairs_updated": 15071
+      }
+     ]
+    },
+    "model_hash": "b852f735781f9ee4bca706c1"
+   },
+   {
+    "name": "tile_sarsa_a0.1_g0.97_e32000_eps0.5_raw_s42",
+    "kind": "tile",
+    "alpha": 0.1,
+    "seed": 42,
+    "episodes": 32000,
+    "status": "trained",
+    "runtime_seconds": 127.17,
+    "peak_traced_memory_mb": null,
+    "last_episodes_mean_behaviour_return": -4.912733423423198,
+    "last_episodes_mean_abs_td": 1.162744029014552,
+    "max_abs_weight": 2.1423600302097885,
+    "coverage": {
+     "features": 35112,
+     "features_visited": 10073,
+     "action_feature_pairs_updated": 109586,
+     "total_decisions": 960000,
+     "groups": [
+      {
+       "group": 0,
+       "features": 8232,
+       "features_visited": 2911,
+       "action_feature_pairs_updated": 36125
+      },
+      {
+       "group": 1,
+       "features": 21000,
+       "features_visited": 6141,
+       "action_feature_pairs_updated": 58404
+      },
+      {
+       "group": 2,
+       "features": 5880,
+       "features_visited": 1021,
+       "action_feature_pairs_updated": 15057
+      }
+     ]
+    },
+    "model_hash": "7d0c56c31bbb7c2650fc652e"
+   },
+   {
+    "name": "tile_sarsa_a0.1_g0.97_e32000_eps0.5_raw_s43",
+    "kind": "tile",
+    "alpha": 0.1,
+    "seed": 43,
+    "episodes": 32000,
+    "status": "trained",
+    "runtime_seconds": 128.05,
+    "peak_traced_memory_mb": null,
+    "last_episodes_mean_behaviour_return": -5.127203459579994,
+    "last_episodes_mean_abs_td": 1.191982831488151,
+    "max_abs_weight": 2.056489678645106,
+    "coverage": {
+     "features": 35112,
+     "features_visited": 10298,
+     "action_feature_pairs_updated": 110839,
+     "total_decisions": 960000,
+     "groups": [
+      {
+       "group": 0,
+       "features": 8232,
+       "features_visited": 2931,
+       "action_feature_pairs_updated": 36317
+      },
+      {
+       "group": 1,
+       "features": 21000,
+       "features_visited": 6346,
+       "action_feature_pairs_updated": 59441
+      },
+      {
+       "group": 2,
+       "features": 5880,
+       "features_visited": 1021,
+       "action_feature_pairs_updated": 15081
+      }
+     ]
+    },
+    "model_hash": "077915b8c81764ef84bc785f"
+   },
+   {
+    "name": "tile_sarsa_a0.1_g0.97_e32000_eps0.5_raw_s44",
+    "kind": "tile",
+    "alpha": 0.1,
+    "seed": 44,
+    "episodes": 32000,
+    "status": "trained",
+    "runtime_seconds": 128.55,
+    "peak_traced_memory_mb": null,
+    "last_episodes_mean_behaviour_return": -5.675816334161105,
+    "last_episodes_mean_abs_td": 1.1800003448384297,
+    "max_abs_weight": 2.0251064181627196,
+    "coverage": {
+     "features": 35112,
+     "features_visited": 10241,
+     "action_feature_pairs_updated": 111209,
+     "total_decisions": 960000,
+     "groups": [
+      {
+       "group": 0,
+       "features": 8232,
+       "features_visited": 2945,
+       "action_feature_pairs_updated": 36542
+      },
+      {
+       "group": 1,
+       "features": 21000,
+       "features_visited": 6274,
+       "action_feature_pairs_updated": 59611
+      },
+      {
+       "group": 2,
+       "features": 5880,
+       "features_visited": 1022,
+       "action_feature_pairs_updated": 15056
+      }
+     ]
+    },
+    "model_hash": "d5169742b79c5007d37d6379"
+   },
+   {
+    "name": "tile_sarsa_a0.1_g0.97_e32000_eps0.5_raw_s45",
+    "kind": "tile",
+    "alpha": 0.1,
+    "seed": 45,
+    "episodes": 32000,
+    "status": "trained",
+    "runtime_seconds": 127.19,
+    "peak_traced_memory_mb": null,
+    "last_episodes_mean_behaviour_return": -4.776193775804463,
+    "last_episodes_mean_abs_td": 1.1523551757515298,
+    "max_abs_weight": 2.016174687327939,
+    "coverage": {
+     "features": 35112,
+     "features_visited": 10168,
+     "action_feature_pairs_updated": 109993,
+     "total_decisions": 960000,
+     "groups": [
+      {
+       "group": 0,
+       "features": 8232,
+       "features_visited": 2912,
+       "action_feature_pairs_updated": 36068
+      },
+      {
+       "group": 1,
+       "features": 21000,
+       "features_visited": 6234,
+       "action_feature_pairs_updated": 58857
+      },
+      {
+       "group": 2,
+       "features": 5880,
+       "features_visited": 1022,
+       "action_feature_pairs_updated": 15068
+      }
+     ]
+    },
+    "model_hash": "5dc0fe754a50e7e8bf433f7c"
+   },
+   {
+    "name": "tile_sarsa_a0.1_g0.97_e32000_eps0.5_raw_s46",
+    "kind": "tile",
+    "alpha": 0.1,
+    "seed": 46,
+    "episodes": 32000,
+    "status": "trained",
+    "runtime_seconds": 127.16,
+    "peak_traced_memory_mb": null,
+    "last_episodes_mean_behaviour_return": -5.411880637026632,
+    "last_episodes_mean_abs_td": 1.1936703426906985,
+    "max_abs_weight": 2.079123515755997,
+    "coverage": {
+     "features": 35112,
+     "features_visited": 9982,
+     "action_feature_pairs_updated": 108001,
+     "total_decisions": 960000,
+     "groups": [
+      {
+       "group": 0,
+       "features": 8232,
+       "features_visited": 2908,
+       "action_feature_pairs_updated": 35949
+      },
+      {
+       "group": 1,
+       "features": 21000,
+       "features_visited": 6053,
+       "action_feature_pairs_updated": 56957
+      },
+      {
+       "group": 2,
+       "features": 5880,
+       "features_visited": 1021,
+       "action_feature_pairs_updated": 15095
+      }
+     ]
+    },
+    "model_hash": "9c88021bf95c4c03c32ee45b"
+   },
+   {
+    "name": "tile_sarsa_a0.1_g0.97_e32000_eps0.5_raw_s47",
+    "kind": "tile",
+    "alpha": 0.1,
+    "seed": 47,
+    "episodes": 32000,
+    "status": "trained",
+    "runtime_seconds": 127.67,
+    "peak_traced_memory_mb": null,
+    "last_episodes_mean_behaviour_return": -5.25889151872702,
+    "last_episodes_mean_abs_td": 1.1838184156203981,
+    "max_abs_weight": 2.0985744940771545,
+    "coverage": {
+     "features": 35112,
+     "features_visited": 10107,
+     "action_feature_pairs_updated": 109723,
+     "total_decisions": 960000,
+     "groups": [
+      {
+       "group": 0,
+       "features": 8232,
+       "features_visited": 2920,
+       "action_feature_pairs_updated": 36137
+      },
+      {
+       "group": 1,
+       "features": 21000,
+       "features_visited": 6166,
+       "action_feature_pairs_updated": 58514
+      },
+      {
+       "group": 2,
+       "features": 5880,
+       "features_visited": 1021,
+       "action_feature_pairs_updated": 15072
+      }
+     ]
+    },
+    "model_hash": "ec7c8e87444f4a54b95d563b"
+   },
+   {
+    "name": "tile_sarsa_a0.1_g0.97_e32000_eps0.5_raw_s48",
+    "kind": "tile",
+    "alpha": 0.1,
+    "seed": 48,
+    "episodes": 32000,
+    "status": "trained",
+    "runtime_seconds": 133.97,
+    "peak_traced_memory_mb": null,
+    "last_episodes_mean_behaviour_return": -5.4133573488948175,
+    "last_episodes_mean_abs_td": 1.2127415223265785,
+    "max_abs_weight": 2.166724240091358,
+    "coverage": {
+     "features": 35112,
+     "features_visited": 10228,
+     "action_feature_pairs_updated": 110862,
+     "total_decisions": 960000,
+     "groups": [
+      {
+       "group": 0,
+       "features": 8232,
+       "features_visited": 2938,
+       "action_feature_pairs_updated": 36447
+      },
+      {
+       "group": 1,
+       "features": 21000,
+       "features_visited": 6269,
+       "action_feature_pairs_updated": 59341
+      },
+      {
+       "group": 2,
+       "features": 5880,
+       "features_visited": 1021,
+       "action_feature_pairs_updated": 15074
+      }
+     ]
+    },
+    "model_hash": "8374bbd296dafd506b59f926"
+   },
+   {
+    "name": "tile_sarsa_a0.1_g0.97_e32000_eps0.5_raw_s49",
+    "kind": "tile",
+    "alpha": 0.1,
+    "seed": 49,
+    "episodes": 32000,
+    "status": "trained",
+    "runtime_seconds": 127.03,
+    "peak_traced_memory_mb": null,
+    "last_episodes_mean_behaviour_return": -5.65928614774989,
+    "last_episodes_mean_abs_td": 1.2084783398681502,
+    "max_abs_weight": 2.0255671309994887,
+    "coverage": {
+     "features": 35112,
+     "features_visited": 10157,
+     "action_feature_pairs_updated": 109218,
+     "total_decisions": 960000,
+     "groups": [
+      {
+       "group": 0,
+       "features": 8232,
+       "features_visited": 2959,
+       "action_feature_pairs_updated": 36230
+      },
+      {
+       "group": 1,
+       "features": 21000,
+       "features_visited": 6177,
+       "action_feature_pairs_updated": 57938
+      },
+      {
+       "group": 2,
+       "features": 5880,
+       "features_visited": 1021,
+       "action_feature_pairs_updated": 15050
+      }
+     ]
+    },
+    "model_hash": "9bb3a75cb47d0e1d135ca5b3"
+   },
+   {
+    "name": "tile_sarsa_a0.1_g0.97_e32000_eps0.5_raw_s50",
+    "kind": "tile",
+    "alpha": 0.1,
+    "seed": 50,
+    "episodes": 32000,
+    "status": "trained",
+    "runtime_seconds": 128.09,
+    "peak_traced_memory_mb": null,
+    "last_episodes_mean_behaviour_return": -5.401182734163127,
+    "last_episodes_mean_abs_td": 1.1934320273552734,
+    "max_abs_weight": 2.070190093031321,
+    "coverage": {
+     "features": 35112,
+     "features_visited": 10167,
+     "action_feature_pairs_updated": 109993,
+     "total_decisions": 960000,
+     "groups": [
+      {
+       "group": 0,
+       "features": 8232,
+       "features_visited": 2938,
+       "action_feature_pairs_updated": 36237
+      },
+      {
+       "group": 1,
+       "features": 21000,
+       "features_visited": 6207,
+       "action_feature_pairs_updated": 58680
+      },
+      {
+       "group": 2,
+       "features": 5880,
+       "features_visited": 1022,
+       "action_feature_pairs_updated": 15076
+      }
+     ]
+    },
+    "model_hash": "72f46ab09b56876f1f53d367"
+   },
+   {
+    "name": "sarsa_a0.01_g0.97_e32000_eps0.5_normal_s41",
+    "kind": "tabular",
+    "alpha": 0.01,
+    "seed": 41,
+    "episodes": 32000,
+    "status": "trained",
+    "runtime_seconds": 77.03,
+    "peak_traced_memory_mb": null,
+    "last_episodes_mean_behaviour_return": -4.7481081103318274,
+    "last_episodes_mean_abs_td": 0.693111238189771,
+    "q_abs_max": 7.642928392381074,
+    "coverage": {
+     "states_visited": 864,
+     "share_states_visited": 0.3333333333333333,
+     "state_action_pairs_visited": 7651,
+     "share_state_action_pairs_visited": 0.1967849794238683,
+     "share_pairs_visited_within_visited_states": 0.5903549382716049,
+     "states_visited_at_least_30_times": 375,
+     "total_decisions": 960000
+    }
+   },
+   {
+    "name": "sarsa_a0.01_g0.97_e32000_eps0.5_normal_s42",
+    "kind": "tabular",
+    "alpha": 0.01,
+    "seed": 42,
+    "episodes": 32000,
+    "status": "trained",
+    "runtime_seconds": 76.26,
+    "peak_traced_memory_mb": null,
+    "last_episodes_mean_behaviour_return": -5.031035685436544,
+    "last_episodes_mean_abs_td": 0.7021447103015496,
+    "q_abs_max": 7.6433930912099655,
+    "coverage": {
+     "states_visited": 871,
+     "share_states_visited": 0.33603395061728397,
+     "state_action_pairs_visited": 7648,
+     "share_state_action_pairs_visited": 0.19670781893004116,
+     "share_pairs_visited_within_visited_states": 0.585380788365863,
+     "states_visited_at_least_30_times": 375,
+     "total_decisions": 960000
+    }
+   },
+   {
+    "name": "sarsa_a0.01_g0.97_e32000_eps0.5_normal_s43",
+    "kind": "tabular",
+    "alpha": 0.01,
+    "seed": 43,
+    "episodes": 32000,
+    "status": "trained",
+    "runtime_seconds": 75.92,
+    "peak_traced_memory_mb": null,
+    "last_episodes_mean_behaviour_return": -5.16061066101093,
+    "last_episodes_mean_abs_td": 0.713579402874676,
+    "q_abs_max": 7.604132191093373,
+    "coverage": {
+     "states_visited": 877,
+     "share_states_visited": 0.33834876543209874,
+     "state_action_pairs_visited": 7798,
+     "share_state_action_pairs_visited": 0.20056584362139918,
+     "share_pairs_visited_within_visited_states": 0.5927784112504751,
+     "states_visited_at_least_30_times": 381,
+     "total_decisions": 960000
+    }
+   },
+   {
+    "name": "sarsa_a0.01_g0.97_e32000_eps0.5_normal_s44",
+    "kind": "tabular",
+    "alpha": 0.01,
+    "seed": 44,
+    "episodes": 32000,
+    "status": "trained",
+    "runtime_seconds": 76.35,
+    "peak_traced_memory_mb": null,
+    "last_episodes_mean_behaviour_return": -5.617003269149054,
+    "last_episodes_mean_abs_td": 0.728984042972698,
+    "q_abs_max": 7.643706087597256,
+    "coverage": {
+     "states_visited": 876,
+     "share_states_visited": 0.33796296296296297,
+     "state_action_pairs_visited": 7734,
+     "share_state_action_pairs_visited": 0.19891975308641976,
+     "share_pairs_visited_within_visited_states": 0.5885844748858448,
+     "states_visited_at_least_30_times": 382,
+     "total_decisions": 960000
+    }
+   },
+   {
+    "name": "sarsa_a0.01_g0.97_e32000_eps0.5_normal_s45",
+    "kind": "tabular",
+    "alpha": 0.01,
+    "seed": 45,
+    "episodes": 32000,
+    "status": "trained",
+    "runtime_seconds": 75.56,
+    "peak_traced_memory_mb": null,
+    "last_episodes_mean_behaviour_return": -4.859526843624419,
+    "last_episodes_mean_abs_td": 0.6796759627901158,
+    "q_abs_max": 7.573803505580111,
+    "coverage": {
+     "states_visited": 870,
+     "share_states_visited": 0.33564814814814814,
+     "state_action_pairs_visited": 7636,
+     "share_state_action_pairs_visited": 0.19639917695473252,
+     "share_pairs_visited_within_visited_states": 0.5851340996168582,
+     "states_visited_at_least_30_times": 372,
+     "total_decisions": 960000
+    }
+   },
+   {
+    "name": "sarsa_a0.01_g0.97_e32000_eps0.5_normal_s46",
+    "kind": "tabular",
+    "alpha": 0.01,
+    "seed": 46,
+    "episodes": 32000,
+    "status": "trained",
+    "runtime_seconds": 76.2,
+    "peak_traced_memory_mb": null,
+    "last_episodes_mean_behaviour_return": -5.7033959455569345,
+    "last_episodes_mean_abs_td": 0.7367869254541131,
+    "q_abs_max": 7.7004678832171765,
+    "coverage": {
+     "states_visited": 880,
+     "share_states_visited": 0.3395061728395062,
+     "state_action_pairs_visited": 7705,
+     "share_state_action_pairs_visited": 0.1981738683127572,
+     "share_pairs_visited_within_visited_states": 0.5837121212121212,
+     "states_visited_at_least_30_times": 377,
+     "total_decisions": 960000
+    }
+   },
+   {
+    "name": "sarsa_a0.01_g0.97_e32000_eps0.5_normal_s47",
+    "kind": "tabular",
+    "alpha": 0.01,
+    "seed": 47,
+    "episodes": 32000,
+    "status": "trained",
+    "runtime_seconds": 75.95,
+    "peak_traced_memory_mb": null,
+    "last_episodes_mean_behaviour_return": -5.317082975701705,
+    "last_episodes_mean_abs_td": 0.7209565041293334,
+    "q_abs_max": 7.639219718225739,
+    "coverage": {
+     "states_visited": 868,
+     "share_states_visited": 0.33487654320987653,
+     "state_action_pairs_visited": 7732,
+     "share_state_action_pairs_visited": 0.19886831275720165,
+     "share_pairs_visited_within_visited_states": 0.5938556067588325,
+     "states_visited_at_least_30_times": 377,
+     "total_decisions": 960000
+    }
+   },
+   {
+    "name": "sarsa_a0.01_g0.97_e32000_eps0.5_normal_s48",
+    "kind": "tabular",
+    "alpha": 0.01,
+    "seed": 48,
+    "episodes": 32000,
+    "status": "trained",
+    "runtime_seconds": 76.03,
+    "peak_traced_memory_mb": null,
+    "last_episodes_mean_behaviour_return": -5.400227327289304,
+    "last_episodes_mean_abs_td": 0.7173948194482028,
+    "q_abs_max": 7.604900374235812,
+    "coverage": {
+     "states_visited": 867,
+     "share_states_visited": 0.33449074074074076,
+     "state_action_pairs_visited": 7638,
+     "share_state_action_pairs_visited": 0.1964506172839506,
+     "share_pairs_visited_within_visited_states": 0.5873125720876586,
+     "states_visited_at_least_30_times": 374,
+     "total_decisions": 960000
+    }
+   },
+   {
+    "name": "sarsa_a0.01_g0.97_e32000_eps0.5_normal_s49",
+    "kind": "tabular",
+    "alpha": 0.01,
+    "seed": 49,
+    "episodes": 32000,
+    "status": "trained",
+    "runtime_seconds": 76.38,
+    "peak_traced_memory_mb": null,
+    "last_episodes_mean_behaviour_return": -5.633836599657657,
+    "last_episodes_mean_abs_td": 0.7430554099040289,
+    "q_abs_max": 7.662173102070793,
+    "coverage": {
+     "states_visited": 876,
+     "share_states_visited": 0.33796296296296297,
+     "state_action_pairs_visited": 7725,
+     "share_state_action_pairs_visited": 0.19868827160493827,
+     "share_pairs_visited_within_visited_states": 0.5878995433789954,
+     "states_visited_at_least_30_times": 377,
+     "total_decisions": 960000
+    }
+   },
+   {
+    "name": "sarsa_a0.01_g0.97_e32000_eps0.5_normal_s50",
+    "kind": "tabular",
+    "alpha": 0.01,
+    "seed": 50,
+    "episodes": 32000,
+    "status": "trained",
+    "runtime_seconds": 76.9,
+    "peak_traced_memory_mb": null,
+    "last_episodes_mean_behaviour_return": -5.4064792622230655,
+    "last_episodes_mean_abs_td": 0.7265262148530924,
+    "q_abs_max": 7.786165674403263,
+    "coverage": {
+     "states_visited": 860,
+     "share_states_visited": 0.3317901234567901,
+     "state_action_pairs_visited": 7764,
+     "share_state_action_pairs_visited": 0.19969135802469135,
+     "share_pairs_visited_within_visited_states": 0.6018604651162791,
+     "states_visited_at_least_30_times": 384,
+     "total_decisions": 960000
+    }
+   },
+   {
+    "name": "qlearning_a0.005_g0.97_e32000_eps0.5_normal_s41",
+    "kind": "qlearning",
+    "alpha": 0.005,
+    "seed": 41,
+    "episodes": 32000,
+    "status": "trained",
+    "runtime_seconds": 80.51,
+    "peak_traced_memory_mb": null,
+    "last_episodes_mean_behaviour_return": -4.616237648380881,
+    "last_episodes_mean_abs_td": 0.617730104156658,
+    "q_abs_max": 5.513332891146568,
+    "coverage": {
+     "states_visited": 861,
+     "share_states_visited": 0.33217592592592593,
+     "state_action_pairs_visited": 7462,
+     "share_state_action_pairs_visited": 0.1919238683127572,
+     "share_pairs_visited_within_visited_states": 0.5777777777777777,
+     "states_visited_at_least_30_times": 378,
+     "total_decisions": 960000
+    }
+   },
+   {
+    "name": "qlearning_a0.005_g0.97_e32000_eps0.5_normal_s42",
+    "kind": "qlearning",
+    "alpha": 0.005,
+    "seed": 42,
+    "episodes": 32000,
+    "status": "trained",
+    "runtime_seconds": 80.16,
+    "peak_traced_memory_mb": null,
+    "last_episodes_mean_behaviour_return": -5.00370694239339,
+    "last_episodes_mean_abs_td": 0.6323914978114463,
+    "q_abs_max": 5.602992177264155,
+    "coverage": {
+     "states_visited": 847,
+     "share_states_visited": 0.32677469135802467,
+     "state_action_pairs_visited": 7405,
+     "share_state_action_pairs_visited": 0.19045781893004116,
+     "share_pairs_visited_within_visited_states": 0.5828414010232192,
+     "states_visited_at_least_30_times": 373,
+     "total_decisions": 960000
+    }
+   },
+   {
+    "name": "qlearning_a0.005_g0.97_e32000_eps0.5_normal_s43",
+    "kind": "qlearning",
+    "alpha": 0.005,
+    "seed": 43,
+    "episodes": 32000,
+    "status": "trained",
+    "runtime_seconds": 78.99,
+    "peak_traced_memory_mb": null,
+    "last_episodes_mean_behaviour_return": -4.990805282943175,
+    "last_episodes_mean_abs_td": 0.6334516917193244,
+    "q_abs_max": 5.609185216171754,
+    "coverage": {
+     "states_visited": 861,
+     "share_states_visited": 0.33217592592592593,
+     "state_action_pairs_visited": 7504,
+     "share_state_action_pairs_visited": 0.19300411522633745,
+     "share_pairs_visited_within_visited_states": 0.581029810298103,
+     "states_visited_at_least_30_times": 377,
+     "total_decisions": 960000
+    }
+   },
+   {
+    "name": "qlearning_a0.005_g0.97_e32000_eps0.5_normal_s44",
+    "kind": "qlearning",
+    "alpha": 0.005,
+    "seed": 44,
+    "episodes": 32000,
+    "status": "trained",
+    "runtime_seconds": 79.71,
+    "peak_traced_memory_mb": null,
+    "last_episodes_mean_behaviour_return": -5.493938357895507,
+    "last_episodes_mean_abs_td": 0.6522025589445891,
+    "q_abs_max": 5.588675813369736,
+    "coverage": {
+     "states_visited": 856,
+     "share_states_visited": 0.33024691358024694,
+     "state_action_pairs_visited": 7420,
+     "share_state_action_pairs_visited": 0.19084362139917696,
+     "share_pairs_visited_within_visited_states": 0.5778816199376947,
+     "states_visited_at_least_30_times": 373,
+     "total_decisions": 960000
+    }
+   },
+   {
+    "name": "qlearning_a0.005_g0.97_e32000_eps0.5_normal_s45",
+    "kind": "qlearning",
+    "alpha": 0.005,
+    "seed": 45,
+    "episodes": 32000,
+    "status": "trained",
+    "runtime_seconds": 78.22,
+    "peak_traced_memory_mb": null,
+    "last_episodes_mean_behaviour_return": -4.701589083819762,
+    "last_episodes_mean_abs_td": 0.6234800475328899,
+    "q_abs_max": 5.623499585365871,
+    "coverage": {
+     "states_visited": 862,
+     "share_states_visited": 0.3325617283950617,
+     "state_action_pairs_visited": 7458,
+     "share_state_action_pairs_visited": 0.19182098765432098,
+     "share_pairs_visited_within_visited_states": 0.5767981438515081,
+     "states_visited_at_least_30_times": 370,
+     "total_decisions": 960000
+    }
+   },
+   {
+    "name": "qlearning_a0.005_g0.97_e32000_eps0.5_normal_s46",
+    "kind": "qlearning",
+    "alpha": 0.005,
+    "seed": 46,
+    "episodes": 32000,
+    "status": "trained",
+    "runtime_seconds": 78.73,
+    "peak_traced_memory_mb": null,
+    "last_episodes_mean_behaviour_return": -5.50292134922242,
+    "last_episodes_mean_abs_td": 0.6566853173718377,
+    "q_abs_max": 5.60662795362085,
+    "coverage": {
+     "states_visited": 846,
+     "share_states_visited": 0.3263888888888889,
+     "state_action_pairs_visited": 7423,
+     "share_state_action_pairs_visited": 0.19092078189300413,
+     "share_pairs_visited_within_visited_states": 0.5849487785657999,
+     "states_visited_at_least_30_times": 371,
+     "total_decisions": 960000
+    }
+   },
+   {
+    "name": "qlearning_a0.005_g0.97_e32000_eps0.5_normal_s47",
+    "kind": "qlearning",
+    "alpha": 0.005,
+    "seed": 47,
+    "episodes": 32000,
+    "status": "trained",
+    "runtime_seconds": 78.18,
+    "peak_traced_memory_mb": null,
+    "last_episodes_mean_behaviour_return": -5.120174488678149,
+    "last_episodes_mean_abs_td": 0.647726257801921,
+    "q_abs_max": 5.579026405252934,
+    "coverage": {
+     "states_visited": 843,
+     "share_states_visited": 0.32523148148148145,
+     "state_action_pairs_visited": 7411,
+     "share_state_action_pairs_visited": 0.19061213991769546,
+     "share_pairs_visited_within_visited_states": 0.5860814551206011,
+     "states_visited_at_least_30_times": 370,
+     "total_decisions": 960000
+    }
+   },
+   {
+    "name": "qlearning_a0.005_g0.97_e32000_eps0.5_normal_s48",
+    "kind": "qlearning",
+    "alpha": 0.005,
+    "seed": 48,
+    "episodes": 32000,
+    "status": "trained",
+    "runtime_seconds": 78.5,
+    "peak_traced_memory_mb": null,
+    "last_episodes_mean_behaviour_return": -5.2351259768975895,
+    "last_episodes_mean_abs_td": 0.6453485610942369,
+    "q_abs_max": 5.66359770906565,
+    "coverage": {
+     "states_visited": 851,
+     "share_states_visited": 0.3283179012345679,
+     "state_action_pairs_visited": 7363,
+     "share_state_action_pairs_visited": 0.1893775720164609,
+     "share_pairs_visited_within_visited_states": 0.5768115942028985,
+     "states_visited_at_least_30_times": 368,
+     "total_decisions": 960000
+    }
+   },
+   {
+    "name": "qlearning_a0.005_g0.97_e32000_eps0.5_normal_s49",
+    "kind": "qlearning",
+    "alpha": 0.005,
+    "seed": 49,
+    "episodes": 32000,
+    "status": "trained",
+    "runtime_seconds": 77.02,
+    "peak_traced_memory_mb": null,
+    "last_episodes_mean_behaviour_return": -5.4264743274867335,
+    "last_episodes_mean_abs_td": 0.6537353398659164,
+    "q_abs_max": 5.510103010353327,
+    "coverage": {
+     "states_visited": 851,
+     "share_states_visited": 0.3283179012345679,
+     "state_action_pairs_visited": 7444,
+     "share_state_action_pairs_visited": 0.19146090534979424,
+     "share_pairs_visited_within_visited_states": 0.5831570701135919,
+     "states_visited_at_least_30_times": 366,
+     "total_decisions": 960000
+    }
+   },
+   {
+    "name": "qlearning_a0.005_g0.97_e32000_eps0.5_normal_s50",
+    "kind": "qlearning",
+    "alpha": 0.005,
+    "seed": 50,
+    "episodes": 32000,
+    "status": "trained",
+    "runtime_seconds": 77.0,
+    "peak_traced_memory_mb": null,
+    "last_episodes_mean_behaviour_return": -5.254720761105311,
+    "last_episodes_mean_abs_td": 0.6457524360762541,
+    "q_abs_max": 5.597297928191573,
+    "coverage": {
+     "states_visited": 860,
+     "share_states_visited": 0.3317901234567901,
+     "state_action_pairs_visited": 7405,
+     "share_state_action_pairs_visited": 0.19045781893004116,
+     "share_pairs_visited_within_visited_states": 0.5740310077519379,
+     "states_visited_at_least_30_times": 368,
+     "total_decisions": 960000
+    }
+   }
+  ]
+ }
+]

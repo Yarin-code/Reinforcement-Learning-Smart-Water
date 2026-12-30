@@ -1,0 +1,547 @@
+{
+ "created_utc": "2026-12-13T22:18:16+00:00",
+ "episode_seeds": [
+  23000,
+  23199
+ ],
+ "n_seeds": 200,
+ "scenarios": [
+  "normal",
+  "drought",
+  "heatwave",
+  "urban_demand_spike"
+ ],
+ "models": [
+  {
+   "seconds": 18.5
+  },
+  {
+   "name": "tile_sarsa_a0.1_g0.97_e32000_fixeps_raw_s51",
+   "algorithm": "tile_sarsa",
+   "group": "extension_snapshot",
+   "model_path": "outputs\\study3_extension\\models\\tile_sarsa_a0.1_g0.97_e32000_fixeps_raw_s51",
+   "hash_before": "c15df8adddce8e02e3862dd7",
+   "hash_after": "c15df8adddce8e02e3862dd7",
+   "seconds": 5.8
+  },
+  {
+   "name": "tile_sarsa_a0.1_g0.97_e32000_fixeps_raw_s52",
+   "algorithm": "tile_sarsa",
+   "group": "extension_snapshot",
+   "model_path": "outputs\\study3_extension\\models\\tile_sarsa_a0.1_g0.97_e32000_fixeps_raw_s52",
+   "hash_before": "b7a072a31eeaad58229ea152",
+   "hash_after": "b7a072a31eeaad58229ea152",
+   "seconds": 6.0
+  },
+  {
+   "name": "tile_sarsa_a0.1_g0.97_e32000_fixeps_raw_s53",
+   "algorithm": "tile_sarsa",
+   "group": "extension_snapshot",
+   "model_path": "outputs\\study3_extension\\models\\tile_sarsa_a0.1_g0.97_e32000_fixeps_raw_s53",
+   "hash_before": "7549670d79114f00b660bb1c",
+   "hash_after": "7549670d79114f00b660bb1c",
+   "seconds": 5.9
+  },
+  {
+   "name": "tile_sarsa_a0.1_g0.97_e64000_fixeps_raw_s51",
+   "algorithm": "tile_sarsa",
+   "group": "extension_snapshot",
+   "model_path": "outputs\\study3_extension\\models\\tile_sarsa_a0.1_g0.97_e64000_fixeps_raw_s51",
+   "hash_before": "0fce5b3e3f0bb47970ed1aa4",
+   "hash_after": "0fce5b3e3f0bb47970ed1aa4",
+   "seconds": 5.9
+  },
+  {
+   "name": "tile_sarsa_a0.1_g0.97_e64000_fixeps_raw_s52",
+   "algorithm": "tile_sarsa",
+   "group": "extension_snapshot",
+   "model_path": "outputs\\study3_extension\\models\\tile_sarsa_a0.1_g0.97_e64000_fixeps_raw_s52",
+   "hash_before": "066018837e892fdaec00dfa1",
+   "hash_after": "066018837e892fdaec00dfa1",
+   "seconds": 5.9
+  },
+  {
+   "name": "tile_sarsa_a0.1_g0.97_e64000_fixeps_raw_s53",
+   "algorithm": "tile_sarsa",
+   "group": "extension_snapshot",
+   "model_path": "outputs\\study3_extension\\models\\tile_sarsa_a0.1_g0.97_e64000_fixeps_raw_s53",
+   "hash_before": "b87cda4c2c0b97924de54de0",
+   "hash_after": "b87cda4c2c0b97924de54de0",
+   "seconds": 5.9
+  },
+  {
+   "name": "tile_sarsa_a0.1_g0.97_e128000_fixeps_raw_s51",
+   "algorithm": "tile_sarsa",
+   "group": "extension_snapshot",
+   "model_path": "outputs\\study3_extension\\models\\tile_sarsa_a0.1_g0.97_e128000_fixeps_raw_s51",
+   "hash_before": "788b732b85d055fdc0cec8e3",
+   "hash_after": "788b732b85d055fdc0cec8e3",
+   "seconds": 5.0
+  },
+  {
+   "name": "tile_sarsa_a0.1_g0.97_e128000_fixeps_raw_s52",
+   "algorithm": "tile_sarsa",
+   "group": "extension_snapshot",
+   "model_path": "outputs\\study3_extension\\models\\tile_sarsa_a0.1_g0.97_e128000_fixeps_raw_s52",
+   "hash_before": "a1c3658612e1960d690f3bf6",
+   "hash_after": "a1c3658612e1960d690f3bf6",
+   "seconds": 4.9
+  },
+  {
+   "name": "tile_sarsa_a0.1_g0.97_e128000_fixeps_raw_s53",
+   "algorithm": "tile_sarsa",
+   "group": "extension_snapshot",
+   "model_path": "outputs\\study3_extension\\models\\tile_sarsa_a0.1_g0.97_e128000_fixeps_raw_s53",
+   "hash_before": "93a209c690d5fdbae15a9858",
+   "hash_after": "93a209c690d5fdbae15a9858",
+   "seconds": 4.9
+  },
+  {
+   "name": "tile_sarsa_a0.15_g0.97_e32000_fixeps_raw_s51",
+   "algorithm": "tile_sarsa",
+   "group": "extension_snapshot",
+   "model_path": "outputs\\study3_extension\\models\\tile_sarsa_a0.15_g0.97_e32000_fixeps_raw_s51",
+   "hash_before": "557f555412518c20870098ff",
+   "hash_after": "557f555412518c20870098ff",
+   "seconds": 4.9
+  },
+  {
+   "name": "tile_sarsa_a0.15_g0.97_e32000_fixeps_raw_s52",
+   "algorithm": "tile_sarsa",
+   "group": "extension_snapshot",
+   "model_path": "outputs\\study3_extension\\models\\tile_sarsa_a0.15_g0.97_e32000_fixeps_raw_s52",
+   "hash_before": "3aae503da00e654ad4230572",
+   "hash_after": "3aae503da00e654ad4230572",
+   "seconds": 4.9
+  },
+  {
+   "name": "tile_sarsa_a0.15_g0.97_e32000_fixeps_raw_s53",
+   "algorithm": "tile_sarsa",
+   "group": "extension_snapshot",
+   "model_path": "outputs\\study3_extension\\models\\tile_sarsa_a0.15_g0.97_e32000_fixeps_raw_s53",
+   "hash_before": "1a5d4161e72836224907ac91",
+   "hash_after": "1a5d4161e72836224907ac91",
+   "seconds": 4.9
+  },
+  {
+   "name": "tile_sarsa_a0.15_g0.97_e64000_fixeps_raw_s51",
+   "algorithm": "tile_sarsa",
+   "group": "extension_snapshot",
+   "model_path": "outputs\\study3_extension\\models\\tile_sarsa_a0.15_g0.97_e64000_fixeps_raw_s51",
+   "hash_before": "3f26af724181b311dbbdfb68",
+   "hash_after": "3f26af724181b311dbbdfb68",
+   "seconds": 4.9
+  },
+  {
+   "name": "tile_sarsa_a0.15_g0.97_e64000_fixeps_raw_s52",
+   "algorithm": "tile_sarsa",
+   "group": "extension_snapshot",
+   "model_path": "outputs\\study3_extension\\models\\tile_sarsa_a0.15_g0.97_e64000_fixeps_raw_s52",
+   "hash_before": "97304a19722d9a1e0974e63a",
+   "hash_after": "97304a19722d9a1e0974e63a",
+   "seconds": 4.8
+  },
+  {
+   "name": "tile_sarsa_a0.15_g0.97_e64000_fixeps_raw_s53",
+   "algorithm": "tile_sarsa",
+   "group": "extension_snapshot",
+   "model_path": "outputs\\study3_extension\\models\\tile_sarsa_a0.15_g0.97_e64000_fixeps_raw_s53",
+   "hash_before": "f8f6cfe1e3f12c7729adc6b8",
+   "hash_after": "f8f6cfe1e3f12c7729adc6b8",
+   "seconds": 4.8
+  },
+  {
+   "name": "tile_sarsa_a0.15_g0.97_e128000_fixeps_raw_s51",
+   "algorithm": "tile_sarsa",
+   "group": "extension_snapshot",
+   "model_path": "outputs\\study3_extension\\models\\tile_sarsa_a0.15_g0.97_e128000_fixeps_raw_s51",
+   "hash_before": "ff7d47fe1508583627f796d2",
+   "hash_after": "ff7d47fe1508583627f796d2",
+   "seconds": 4.8
+  },
+  {
+   "name": "tile_sarsa_a0.15_g0.97_e128000_fixeps_raw_s52",
+   "algorithm": "tile_sarsa",
+   "group": "extension_snapshot",
+   "model_path": "outputs\\study3_extension\\models\\tile_sarsa_a0.15_g0.97_e128000_fixeps_raw_s52",
+   "hash_before": "e1176a956f3fa74ee99bd71a",
+   "hash_after": "e1176a956f3fa74ee99bd71a",
+   "seconds": 4.8
+  },
+  {
+   "name": "tile_sarsa_a0.15_g0.97_e128000_fixeps_raw_s53",
+   "algorithm": "tile_sarsa",
+   "group": "extension_snapshot",
+   "model_path": "outputs\\study3_extension\\models\\tile_sarsa_a0.15_g0.97_e128000_fixeps_raw_s53",
+   "hash_before": "b8b9297deec7f8549f0dc26a",
+   "hash_after": "b8b9297deec7f8549f0dc26a",
+   "seconds": 4.8
+  },
+  {
+   "name": "tile_sarsa_a0.2_g0.97_e32000_fixeps_raw_s51",
+   "algorithm": "tile_sarsa",
+   "group": "extension_snapshot",
+   "model_path": "outputs\\study3_extension\\models\\tile_sarsa_a0.2_g0.97_e32000_fixeps_raw_s51",
+   "hash_before": "ce851551af4f2d0c12b50d1c",
+   "hash_after": "ce851551af4f2d0c12b50d1c",
+   "seconds": 4.8
+  },
+  {
+   "name": "tile_sarsa_a0.2_g0.97_e32000_fixeps_raw_s52",
+   "algorithm": "tile_sarsa",
+   "group": "extension_snapshot",
+   "model_path": "outputs\\study3_extension\\models\\tile_sarsa_a0.2_g0.97_e32000_fixeps_raw_s52",
+   "hash_before": "6a14bb36f61bbb3bf90a0d40",
+   "hash_after": "6a14bb36f61bbb3bf90a0d40",
+   "seconds": 4.8
+  },
+  {
+   "name": "tile_sarsa_a0.2_g0.97_e32000_fixeps_raw_s53",
+   "algorithm": "tile_sarsa",
+   "group": "extension_snapshot",
+   "model_path": "outputs\\study3_extension\\models\\tile_sarsa_a0.2_g0.97_e32000_fixeps_raw_s53",
+   "hash_before": "8ba12eb41bafdf23f2762ee6",
+   "hash_after": "8ba12eb41bafdf23f2762ee6",
+   "seconds": 4.8
+  },
+  {
+   "name": "tile_sarsa_a0.2_g0.97_e64000_fixeps_raw_s51",
+   "algorithm": "tile_sarsa",
+   "group": "extension_snapshot",
+   "model_path": "outputs\\study3_extension\\models\\tile_sarsa_a0.2_g0.97_e64000_fixeps_raw_s51",
+   "hash_before": "cee1f1a5479f2c8600a03dde",
+   "hash_after": "cee1f1a5479f2c8600a03dde",
+   "seconds": 4.8
+  },
+  {
+   "name": "tile_sarsa_a0.2_g0.97_e64000_fixeps_raw_s52",
+   "algorithm": "tile_sarsa",
+   "group": "extension_snapshot",
+   "model_path": "outputs\\study3_extension\\models\\tile_sarsa_a0.2_g0.97_e64000_fixeps_raw_s52",
+   "hash_before": "113c5a94fb01abb8022b7ad6",
+   "hash_after": "113c5a94fb01abb8022b7ad6",
+   "seconds": 4.8
+  },
+  {
+   "name": "tile_sarsa_a0.2_g0.97_e64000_fixeps_raw_s53",
+   "algorithm": "tile_sarsa",
+   "group": "extension_snapshot",
+   "model_path": "outputs\\study3_extension\\models\\tile_sarsa_a0.2_g0.97_e64000_fixeps_raw_s53",
+   "hash_before": "808f435ae84e447a021000ba",
+   "hash_after": "808f435ae84e447a021000ba",
+   "seconds": 4.8
+  },
+  {
+   "name": "tile_sarsa_a0.2_g0.97_e128000_fixeps_raw_s51",
+   "algorithm": "tile_sarsa",
+   "group": "extension_snapshot",
+   "model_path": "outputs\\study3_extension\\models\\tile_sarsa_a0.2_g0.97_e128000_fixeps_raw_s51",
+   "hash_before": "739850c533750eb4a627af26",
+   "hash_after": "739850c533750eb4a627af26",
+   "seconds": 4.8
+  },
+  {
+   "name": "tile_sarsa_a0.2_g0.97_e128000_fixeps_raw_s52",
+   "algorithm": "tile_sarsa",
+   "group": "extension_snapshot",
+   "model_path": "outputs\\study3_extension\\models\\tile_sarsa_a0.2_g0.97_e128000_fixeps_raw_s52",
+   "hash_before": "c596d8dd4dd2a302230386fb",
+   "hash_after": "c596d8dd4dd2a302230386fb",
+   "seconds": 4.8
+  },
+  {
+   "name": "tile_sarsa_a0.2_g0.97_e128000_fixeps_raw_s53",
+   "algorithm": "tile_sarsa",
+   "group": "extension_snapshot",
+   "model_path": "outputs\\study3_extension\\models\\tile_sarsa_a0.2_g0.97_e128000_fixeps_raw_s53",
+   "hash_before": "295327f14db9fe30ef4307f2",
+   "hash_after": "295327f14db9fe30ef4307f2",
+   "seconds": 4.8
+  },
+  {
+   "name": "qlearning_a0.005_g0.97_e32000_eps0.5_normal_s41",
+   "algorithm": "qlearning",
+   "group": "study3_gate_b_reference",
+   "model_path": "outputs/study3/models/final/qlearning_a0.005_g0.97_e32000_eps0.5_normal_s41",
+   "hash_before": "ed2db0499ecdf056483e6974",
+   "hash_after": "ed2db0499ecdf056483e6974",
+   "seconds": 3.2
+  },
+  {
+   "name": "qlearning_a0.005_g0.97_e32000_eps0.5_normal_s42",
+   "algorithm": "qlearning",
+   "group": "study3_gate_b_reference",
+   "model_path": "outputs/study3/models/final/qlearning_a0.005_g0.97_e32000_eps0.5_normal_s42",
+   "hash_before": "211a4874752e7fefc275b1f9",
+   "hash_after": "211a4874752e7fefc275b1f9",
+   "seconds": 3.2
+  },
+  {
+   "name": "qlearning_a0.005_g0.97_e32000_eps0.5_normal_s43",
+   "algorithm": "qlearning",
+   "group": "study3_gate_b_reference",
+   "model_path": "outputs/study3/models/final/qlearning_a0.005_g0.97_e32000_eps0.5_normal_s43",
+   "hash_before": "6dab9b2a3cd715574e4b500f",
+   "hash_after": "6dab9b2a3cd715574e4b500f",
+   "seconds": 3.2
+  },
+  {
+   "name": "qlearning_a0.005_g0.97_e32000_eps0.5_normal_s44",
+   "algorithm": "qlearning",
+   "group": "study3_gate_b_reference",
+   "model_path": "outputs/study3/models/final/qlearning_a0.005_g0.97_e32000_eps0.5_normal_s44",
+   "hash_before": "caa962df43367a9555f9677c",
+   "hash_after": "caa962df43367a9555f9677c",
+   "seconds": 3.2
+  },
+  {
+   "name": "qlearning_a0.005_g0.97_e32000_eps0.5_normal_s45",
+   "algorithm": "qlearning",
+   "group": "study3_gate_b_reference",
+   "model_path": "outputs/study3/models/final/qlearning_a0.005_g0.97_e32000_eps0.5_normal_s45",
+   "hash_before": "bbc55eec1ad548ae2e93fcf4",
+   "hash_after": "bbc55eec1ad548ae2e93fcf4",
+   "seconds": 3.2
+  },
+  {
+   "name": "qlearning_a0.005_g0.97_e32000_eps0.5_normal_s46",
+   "algorithm": "qlearning",
+   "group": "study3_gate_b_reference",
+   "model_path": "outputs/study3/models/final/qlearning_a0.005_g0.97_e32000_eps0.5_normal_s46",
+   "hash_before": "7476e6970c0984921ba93afe",
+   "hash_after": "7476e6970c0984921ba93afe",
+   "seconds": 3.2
+  },
+  {
+   "name": "qlearning_a0.005_g0.97_e32000_eps0.5_normal_s47",
+   "algorithm": "qlearning",
+   "group": "study3_gate_b_reference",
+   "model_path": "outputs/study3/models/final/qlearning_a0.005_g0.97_e32000_eps0.5_normal_s47",
+   "hash_before": "ddf6a74f0bc363feb191de9d",
+   "hash_after": "ddf6a74f0bc363feb191de9d",
+   "seconds": 3.2
+  },
+  {
+   "name": "qlearning_a0.005_g0.97_e32000_eps0.5_normal_s48",
+   "algorithm": "qlearning",
+   "group": "study3_gate_b_reference",
+   "model_path": "outputs/study3/models/final/qlearning_a0.005_g0.97_e32000_eps0.5_normal_s48",
+   "hash_before": "aa7eebc13254b807f922dfcf",
+   "hash_after": "aa7eebc13254b807f922dfcf",
+   "seconds": 3.2
+  },
+  {
+   "name": "qlearning_a0.005_g0.97_e32000_eps0.5_normal_s49",
+   "algorithm": "qlearning",
+   "group": "study3_gate_b_reference",
+   "model_path": "outputs/study3/models/final/qlearning_a0.005_g0.97_e32000_eps0.5_normal_s49",
+   "hash_before": "5dc407e45ce252b6446a2962",
+   "hash_after": "5dc407e45ce252b6446a2962",
+   "seconds": 3.2
+  },
+  {
+   "name": "qlearning_a0.005_g0.97_e32000_eps0.5_normal_s50",
+   "algorithm": "qlearning",
+   "group": "study3_gate_b_reference",
+   "model_path": "outputs/study3/models/final/qlearning_a0.005_g0.97_e32000_eps0.5_normal_s50",
+   "hash_before": "4bcc2bcfbbffe8abb674088e",
+   "hash_after": "4bcc2bcfbbffe8abb674088e",
+   "seconds": 3.2
+  },
+  {
+   "name": "sarsa_a0.01_g0.97_e32000_eps0.5_normal_s41",
+   "algorithm": "sarsa",
+   "group": "study3_gate_b_reference",
+   "model_path": "outputs/study3/models/final/sarsa_a0.01_g0.97_e32000_eps0.5_normal_s41",
+   "hash_before": "9c21549a776a07a0af59fdce",
+   "hash_after": "9c21549a776a07a0af59fdce",
+   "seconds": 3.2
+  },
+  {
+   "name": "sarsa_a0.01_g0.97_e32000_eps0.5_normal_s42",
+   "algorithm": "sarsa",
+   "group": "study3_gate_b_reference",
+   "model_path": "outputs/study3/models/final/sarsa_a0.01_g0.97_e32000_eps0.5_normal_s42",
+   "hash_before": "7f01e4066030ddb19adb0f39",
+   "hash_after": "7f01e4066030ddb19adb0f39",
+   "seconds": 3.2
+  },
+  {
+   "name": "sarsa_a0.01_g0.97_e32000_eps0.5_normal_s43",
+   "algorithm": "sarsa",
+   "group": "study3_gate_b_reference",
+   "model_path": "outputs/study3/models/final/sarsa_a0.01_g0.97_e32000_eps0.5_normal_s43",
+   "hash_before": "183a90328e8b061c2e0f3b92",
+   "hash_after": "183a90328e8b061c2e0f3b92",
+   "seconds": 3.2
+  },
+  {
+   "name": "sarsa_a0.01_g0.97_e32000_eps0.5_normal_s44",
+   "algorithm": "sarsa",
+   "group": "study3_gate_b_reference",
+   "model_path": "outputs/study3/models/final/sarsa_a0.01_g0.97_e32000_eps0.5_normal_s44",
+   "hash_before": "9e6b26c668ec2ee8ca2d7a16",
+   "hash_after": "9e6b26c668ec2ee8ca2d7a16",
+   "seconds": 3.2
+  },
+  {
+   "name": "sarsa_a0.01_g0.97_e32000_eps0.5_normal_s45",
+   "algorithm": "sarsa",
+   "group": "study3_gate_b_reference",
+   "model_path": "outputs/study3/models/final/sarsa_a0.01_g0.97_e32000_eps0.5_normal_s45",
+   "hash_before": "fde2bba7d4ba491c2ed69d37",
+   "hash_after": "fde2bba7d4ba491c2ed69d37",
+   "seconds": 3.2
+  },
+  {
+   "name": "sarsa_a0.01_g0.97_e32000_eps0.5_normal_s46",
+   "algorithm": "sarsa",
+   "group": "study3_gate_b_reference",
+   "model_path": "outputs/study3/models/final/sarsa_a0.01_g0.97_e32000_eps0.5_normal_s46",
+   "hash_before": "5732f086c35e59a9e05a3e4e",
+   "hash_after": "5732f086c35e59a9e05a3e4e",
+   "seconds": 3.2
+  },
+  {
+   "name": "sarsa_a0.01_g0.97_e32000_eps0.5_normal_s47",
+   "algorithm": "sarsa",
+   "group": "study3_gate_b_reference",
+   "model_path": "outputs/study3/models/final/sarsa_a0.01_g0.97_e32000_eps0.5_normal_s47",
+   "hash_before": "39be08db13d2573ab16d397c",
+   "hash_after": "39be08db13d2573ab16d397c",
+   "seconds": 3.2
+  },
+  {
+   "name": "sarsa_a0.01_g0.97_e32000_eps0.5_normal_s48",
+   "algorithm": "sarsa",
+   "group": "study3_gate_b_reference",
+   "model_path": "outputs/study3/models/final/sarsa_a0.01_g0.97_e32000_eps0.5_normal_s48",
+   "hash_before": "ef3392bdaa10980599816dea",
+   "hash_after": "ef3392bdaa10980599816dea",
+   "seconds": 3.2
+  },
+  {
+   "name": "sarsa_a0.01_g0.97_e32000_eps0.5_normal_s49",
+   "algorithm": "sarsa",
+   "group": "study3_gate_b_reference",
+   "model_path": "outputs/study3/models/final/sarsa_a0.01_g0.97_e32000_eps0.5_normal_s49",
+   "hash_before": "1ad42837310f5058113aec91",
+   "hash_after": "1ad42837310f5058113aec91",
+   "seconds": 3.2
+  },
+  {
+   "name": "sarsa_a0.01_g0.97_e32000_eps0.5_normal_s50",
+   "algorithm": "sarsa",
+   "group": "study3_gate_b_reference",
+   "model_path": "outputs/study3/models/final/sarsa_a0.01_g0.97_e32000_eps0.5_normal_s50",
+   "hash_before": "d5b2f395a077bdece3c2b75e",
+   "hash_after": "d5b2f395a077bdece3c2b75e",
+   "seconds": 3.2
+  },
+  {
+   "name": "tile_sarsa_a0.1_g0.97_e32000_eps0.5_raw_s41",
+   "algorithm": "tile_sarsa",
+   "group": "study3_gate_b_reference",
+   "model_path": "outputs/study3/models/final/tile_sarsa_a0.1_g0.97_e32000_eps0.5_raw_s41",
+   "hash_before": "b852f735781f9ee4bca706c1",
+   "hash_after": "b852f735781f9ee4bca706c1",
+   "seconds": 4.8
+  },
+  {
+   "name": "tile_sarsa_a0.1_g0.97_e32000_eps0.5_raw_s42",
+   "algorithm": "tile_sarsa",
+   "group": "study3_gate_b_reference",
+   "model_path": "outputs/study3/models/final/tile_sarsa_a0.1_g0.97_e32000_eps0.5_raw_s42",
+   "hash_before": "7d0c56c31bbb7c2650fc652e",
+   "hash_after": "7d0c56c31bbb7c2650fc652e",
+   "seconds": 4.8
+  },
+  {
+   "name": "tile_sarsa_a0.1_g0.97_e32000_eps0.5_raw_s43",
+   "algorithm": "tile_sarsa",
+   "group": "study3_gate_b_reference",
+   "model_path": "outputs/study3/models/final/tile_sarsa_a0.1_g0.97_e32000_eps0.5_raw_s43",
+   "hash_before": "077915b8c81764ef84bc785f",
+   "hash_after": "077915b8c81764ef84bc785f",
+   "seconds": 4.8
+  },
+  {
+   "name": "tile_sarsa_a0.1_g0.97_e32000_eps0.5_raw_s44",
+   "algorithm": "tile_sarsa",
+   "group": "study3_gate_b_reference",
+   "model_path": "outputs/study3/models/final/tile_sarsa_a0.1_g0.97_e32000_eps0.5_raw_s44",
+   "hash_before": "d5169742b79c5007d37d6379",
+   "hash_after": "d5169742b79c5007d37d6379",
+   "seconds": 4.8
+  },
+  {
+   "name": "tile_sarsa_a0.1_g0.97_e32000_eps0.5_raw_s45",
+   "algorithm": "tile_sarsa",
+   "group": "study3_gate_b_reference",
+   "model_path": "outputs/study3/models/final/tile_sarsa_a0.1_g0.97_e32000_eps0.5_raw_s45",
+   "hash_before": "5dc0fe754a50e7e8bf433f7c",
+   "hash_after": "5dc0fe754a50e7e8bf433f7c",
+   "seconds": 4.8
+  },
+  {
+   "name": "tile_sarsa_a0.1_g0.97_e32000_eps0.5_raw_s46",
+   "algorithm": "tile_sarsa",
+   "group": "study3_gate_b_reference",
+   "model_path": "outputs/study3/models/final/tile_sarsa_a0.1_g0.97_e32000_eps0.5_raw_s46",
+   "hash_before": "9c88021bf95c4c03c32ee45b",
+   "hash_after": "9c88021bf95c4c03c32ee45b",
+   "seconds": 4.8
+  },
+  {
+   "name": "tile_sarsa_a0.1_g0.97_e32000_eps0.5_raw_s47",
+   "algorithm": "tile_sarsa",
+   "group": "study3_gate_b_reference",
+   "model_path": "outputs/study3/models/final/tile_sarsa_a0.1_g0.97_e32000_eps0.5_raw_s47",
+   "hash_before": "ec7c8e87444f4a54b95d563b",
+   "hash_after": "ec7c8e87444f4a54b95d563b",
+   "seconds": 4.8
+  },
+  {
+   "name": "tile_sarsa_a0.1_g0.97_e32000_eps0.5_raw_s48",
+   "algorithm": "tile_sarsa",
+   "group": "study3_gate_b_reference",
+   "model_path": "outputs/study3/models/final/tile_sarsa_a0.1_g0.97_e32000_eps0.5_raw_s48",
+   "hash_before": "8374bbd296dafd506b59f926",
+   "hash_after": "8374bbd296dafd506b59f926",
+   "seconds": 4.8
+  },
+  {
+   "name": "tile_sarsa_a0.1_g0.97_e32000_eps0.5_raw_s49",
+   "algorithm": "tile_sarsa",
+   "group": "study3_gate_b_reference",
+   "model_path": "outputs/study3/models/final/tile_sarsa_a0.1_g0.97_e32000_eps0.5_raw_s49",
+   "hash_before": "9bb3a75cb47d0e1d135ca5b3",
+   "hash_after": "9bb3a75cb47d0e1d135ca5b3",
+   "seconds": 4.8
+  },
+  {
+   "name": "tile_sarsa_a0.1_g0.97_e32000_eps0.5_raw_s50",
+   "algorithm": "tile_sarsa",
+   "group": "study3_gate_b_reference",
+   "model_path": "outputs/study3/models/final/tile_sarsa_a0.1_g0.97_e32000_eps0.5_raw_s50",
+   "hash_before": "72f46ab09b56876f1f53d367",
+   "hash_after": "72f46ab09b56876f1f53d367",
+   "seconds": 4.7
+  }
+ ],
+ "source_hash": "064dc16514d8752c",
+ "git_commit": "696a094883cb7157c3e488d203e1b177d24644ee-dirty",
+ "protocol_sha256": "31a8a28024c78b6b8397ca8e5eee170dddf06faf4d1666703ce639796991c648",
+ "config_sha256": "5f06f0284dcb333407cdd2a03ac8d09d26af8c4fc03648a06239b89c7ae9b2c3",
+ "machine": {
+  "python": "3.13.0",
+  "numpy": "2.4.3",
+  "platform": "Windows-10-10.0.19045-SP0",
+  "processor": "AMD64 Family 23 Model 113 Stepping 0, AuthenticAMD",
+  "cpu_count": 12
+ },
+ "wall_seconds": 74.1,
+ "workers": 4,
+ "gate_b_models_verified_before_and_after": true,
+ "all_models_unchanged_by_evaluation": true
+}

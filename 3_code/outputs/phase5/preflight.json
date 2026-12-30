@@ -1,0 +1,415 @@
+{
+  "phase": "5",
+  "stage": "preflight",
+  "started_utc": "2026-12-03T18:01:15+00:00",
+  "finished_utc": "2026-12-03T18:01:55+00:00",
+  "passed": true,
+  "command": "python -m smartwater.final_experiments --stage preflight --protocol-file PHASE5_INSTRUCTIONS_HE.md",
+  "protocol": {
+    "document": "PHASE5_INSTRUCTIONS_HE.md",
+    "version": "1.0",
+    "dated": "2026-12-03",
+    "approved_by": "project owner",
+    "approved_on": "2026-12-03",
+    "approval": "approved in full for execution, including the experimental protocol, the statistical analysis (section 7) and the Bonferroni control",
+    "copy": "outputs/phase5/protocol/PHASE5_INSTRUCTIONS_HE.md",
+    "sha256": "c9754630ae5d550ad0ab63100d2d4c0d07346b62ec8414a5f090049188239d10",
+    "bytes": 30389
+  },
+  "git": {
+    "head": "7ef37db1f86c57dcc9b2f4b9d68ecfc0c10f0df6",
+    "dirty": true,
+    "status": [
+      "M README.md",
+      " M docs/ASSUMPTIONS.md",
+      " M docs/CONTINUATION.md",
+      " M docs/EXPERIMENT_PROTOCOL.md",
+      " M docs/SPEC.md",
+      "?? docs/PHASES_EXPLAINER_4B_4C_HE.html",
+      "?? smartwater/final_experiments.py",
+      "?? tests/test_final_experiments.py"
+    ],
+    "origin_main": "7ef37db1f86c57dcc9b2f4b9d68ecfc0c10f0df6",
+    "head_equals_origin_main": true,
+    "tracked_files": 54,
+    "tracked_zip_files": []
+  },
+  "versions": {
+    "python": "3.13.0",
+    "numpy": "2.4.3",
+    "matplotlib": "3.11.2",
+    "pytest": "9.2.0",
+    "platform": "Windows-10-10.0.19045-SP0"
+  },
+  "config_hash": "b5d69a7a56654f39",
+  "source_hash": "893a51897ad6645f",
+  "source_hash_excluding_phase5_module": "7908e7263d5bb4db",
+  "phase4c_source_hash": "7908e7263d5bb4db",
+  "budget": {
+    "rl_models": 10,
+    "reused_models": 6,
+    "new_runs": 4,
+    "new_training_episodes": 32000,
+    "new_training_steps": 960000,
+    "rl_evaluation_episodes": 8000,
+    "baseline_episodes": 4800,
+    "counterfactual_episodes": 800,
+    "total_episodes": 13600,
+    "daily_rows": 408000,
+    "episodes_per_scenario": 3400
+  },
+  "tests": {
+    "returncode": 0,
+    "summary": "136 passed in 28.93s",
+    "ran_utc": "2026-12-03T18:01:55+00:00"
+  },
+  "checks": [
+    {
+      "check": "git: HEAD readable, no archive (.zip) tracked",
+      "passed": true,
+      "detail": {
+        "head": "7ef37db1f86c57dcc9b2f4b9d68ecfc0c10f0df6",
+        "dirty": true,
+        "head_equals_origin_main": true,
+        "tracked_files": 54,
+        "tracked_zip_files": []
+      }
+    },
+    {
+      "check": "configuration: approved label, hash, version, no overrides, seeds and sizes",
+      "passed": true,
+      "detail": {
+        "config_hash": "b5d69a7a56654f39",
+        "config_label": "calibrated-K700",
+        "config_version": "1.2",
+        "overrides": [],
+        "reference_gamma": 0.97,
+        "n_states": 2592,
+        "n_actions": 15,
+        "episode_days": 30,
+        "training_seeds": [
+          11,
+          12,
+          13,
+          14,
+          15
+        ],
+        "test_seeds": [
+          30000,
+          30199
+        ],
+        "baseline_policy_seed": 777,
+        "evaluation_policy_seed": 778,
+        "scenarios": [
+          "normal",
+          "drought",
+          "heatwave",
+          "urban_demand_spike"
+        ]
+      }
+    },
+    {
+      "check": "code: every pre-existing source/config file identical to Phase 4C",
+      "passed": true,
+      "detail": {
+        "source_hash": "893a51897ad6645f",
+        "source_hash_excluding_phase5_module": "7908e7263d5bb4db",
+        "phase4c_source_hash": "7908e7263d5bb4db",
+        "files": {
+          "configs/default.json": "1fb4a18f077a504095ee1f7e040fe5c902526ef265f1793eb93138fd93d5189a",
+          "configs/scenarios.json": "aadac4da03b5e07965d318415f49427cb1afd2e1a732613f37bc8c3891c31a14",
+          "smartwater/__init__.py": "ae208d9092fb375c085a27559fc00b88c6fea223ff94740f750f8574ca084958",
+          "smartwater/actions.py": "62c15c43de9e89ae01a2c28ac8772840d8f916756f8fb00157187c02fc3d0553",
+          "smartwater/agents.py": "0fdaf06f42312983a2ac97923bc0be4f0d5f7d8c2adcfb9f0dba1ef6035cc479",
+          "smartwater/baselines.py": "42adb20afbd4975227196c1e43c690137399ee827258463cc0d193ba9425adaa",
+          "smartwater/cli.py": "63fbdc8225d1509a079ce946e47761fdf9e5cf97723243a56d8821bdf4a4284e",
+          "smartwater/config.py": "305172484ef603bdbf6b164e28766a7efd6443937697f13e32785727880fb37d",
+          "smartwater/diagnostics.py": "e48db1f836bf4db4bd9fcd63216cde9eb4d2c56f6c7bde2f0a8fc7b96d9e84ec",
+          "smartwater/environment.py": "ba768ca81b156d095472f39c6a5f373fb8005a273cafc2a7aec9c4ea327aedeb",
+          "smartwater/evaluate.py": "5c7d5510a8fdc810cf4de74e88d1eb2a96aaba2b8f3288ca91ed9ced96e5ad85",
+          "smartwater/final_experiments.py": "5146ace743ca79fc797cc9e4c0c8c9674349a3eb0591f3ad745dcc9a95d1456d",
+          "smartwater/learning_diagnostics.py": "ff140ca1e40e26ed3c667775b36f85c78197f75dc09d4112343eb701bec4b5d8",
+          "smartwater/metrics.py": "37db89601ea30dce98a6e68d3bdd6c98e9295bbdf08116281f8f8432ed00b22b",
+          "smartwater/plots.py": "24b4d5f36c1a54ca6f0ea8b95ae2df45f9290450cd6e534a66f459bb9730d43a",
+          "smartwater/refine.py": "5662a460b0269a5292f1916b99df32f1a53ee9d4b853df2a04534949ae784fb0",
+          "smartwater/rewards.py": "32572f21867f97bd8edccfdcb5b81bfe9560c6f49b27053a8aebd0f5adc4e359",
+          "smartwater/robustness.py": "6dba2f9e30d5eb75f17c3d706d9bd1d8e554611dd15b260b75a1111b9083aa35",
+          "smartwater/sensitivity.py": "81999fafe285996946afbfcee634718910b0cdc81e59c86e69374d830b7f7d71",
+          "smartwater/state_encoding.py": "a001ecd72b79a8a49aa8afdd22cc04793bba344edf0cb7d07337ded77b7b1831",
+          "smartwater/train.py": "ecece0ad97c3bebeabf702b90721169c87e6028c2508416a5f81bbfa108b7da3",
+          "smartwater/tune.py": "65ea2d5a86bc59a4357e88e60d439653fca1f3b51395795a20f10002d31eab68",
+          "smartwater/water_balance.py": "06b825595d1a5f056f1f1081bcc539c9c903f1d15e4dc9d84cb8d5a4134c3309",
+          "tests/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "tests/conftest.py": "5a6f39f8b258f0e0ef1bbf145ef9fdf8fad504b37c599920c636203a4811f505",
+          "tests/test_actions.py": "85fb461fdc58d500eae14021e0798eae8bb5990f5e5bf7b85a47bff3131a6a67",
+          "tests/test_agents.py": "3f1c1e5478975e7462b1a82194e5d0d30ea924e3cf4865946109e87a45777bee",
+          "tests/test_baselines.py": "617eaa3478ab2db8448d4279b4395f6b6776c262298940bdd3eebb2e39aad2f8",
+          "tests/test_diagnostics.py": "398279cce26043ea58297efbf573a2527acf73bd1f15e2133f297e6fb0b7277e",
+          "tests/test_environment.py": "980f679b22a118190aae0d0b94c7db2c737f844f45469b8fd132956e362d6e34",
+          "tests/test_final_experiments.py": "8106f117481c131f79e2ac9e16b137aa05a967c3a582d901ab88959ba122dda5",
+          "tests/test_learning_diagnostics.py": "609d155776348698e53dc61988cef0e0e28c70cbc2019a64244dcd160409e9dd",
+          "tests/test_refine.py": "7598c349a5d3270323e7ff4e9d6c938518b928e0882bd359ff3de4e126cba541",
+          "tests/test_reproducibility.py": "efbbe4b80781c24875a1165ef42c27c2d6ddc8cebaada392846f0e2a90a4de25",
+          "tests/test_state_encoding.py": "aabf2f9c6389f7ed93d1ae579d97390c7ee482e29211b0b967c028ace783ece2",
+          "tests/test_tune.py": "b8cbdb2cdcd8dba47b0b0df197cce3fe35d600e7cb32cecf1a69c96b07a8bedf"
+        }
+      }
+    },
+    {
+      "check": "Phase 4C selection: configurations, exact validation scores, six model references",
+      "passed": true,
+      "detail": {
+        "qlearning": [
+          "qlearning_a0.01_g0.9_s11_e8000_normal",
+          "qlearning_a0.01_g0.9_s12_e8000_normal",
+          "qlearning_a0.01_g0.9_s13_e8000_normal"
+        ],
+        "sarsa": [
+          "sarsa_a0.01_g0.97_s11_e8000_normal",
+          "sarsa_a0.01_g0.97_s12_e8000_normal",
+          "sarsa_a0.01_g0.97_s13_e8000_normal"
+        ]
+      }
+    },
+    {
+      "check": "six reused Phase 4C models: files, metadata, manifest hashes, Q/N invariants",
+      "passed": true,
+      "detail": [
+        {
+          "run_id": "qlearning_a0.01_g0.9_s11_e8000_normal",
+          "config_id": "qlearning_a0.01_g0.9",
+          "algorithm": "qlearning",
+          "alpha": 0.01,
+          "gamma": 0.9,
+          "training_seed": 11,
+          "episodes": 8000,
+          "model_phase": "4C",
+          "provenance": "Phase 4C model (selected configuration), reused unchanged and referenced in place",
+          "model_npz": "outputs/phase4c/runs/qlearning_a0.01_g0.9_s11_e8000_normal.npz",
+          "model_json": "outputs/phase4c/runs/qlearning_a0.01_g0.9_s11_e8000_normal.json",
+          "npz_sha256": "85c842624e3a8177800818e586b62f9e1bc801a2356e99c5d2049e16c99f08a6",
+          "json_sha256": "aadc533256a207121df3a6a7143c87c52a0cefd9981147342376bcbe0d7cec5f",
+          "q_sha256": "35ee232eb74f26cf",
+          "counts_sha256": "d2269f00899e5499",
+          "q_sha256_full": "35ee232eb74f26cf9548c4b30f46cd234bb48c58b04901ed3004753267ca743c",
+          "state_visits_sha256_full": "6c1ae8847d09a803efa7c4c9f92f27add9cdda1b1dfc52c9058482f9700a0e8e",
+          "sa_visits_sha256_full": "4e7ea505c26799803ca7adc2eb367b512a7d4d54c25e608ebf86e209832609ec",
+          "training_env_seeds": [
+            11000000,
+            11007999
+          ],
+          "training_steps": 240000,
+          "training_states_visited": 695,
+          "training_share_states_visited": 0.2681327160493827,
+          "training_state_action_pairs_visited": 5428,
+          "training_share_state_action_pairs_visited": 0.1396090534979424,
+          "training_share_pairs_visited_within_visited_states": 0.5206714628297362,
+          "training_states_visited_at_least_30_times": 243,
+          "training_total_decisions": 240000
+        },
+        {
+          "run_id": "qlearning_a0.01_g0.9_s12_e8000_normal",
+          "config_id": "qlearning_a0.01_g0.9",
+          "algorithm": "qlearning",
+          "alpha": 0.01,
+          "gamma": 0.9,
+          "training_seed": 12,
+          "episodes": 8000,
+          "model_phase": "4C",
+          "provenance": "Phase 4C model (selected configuration), reused unchanged and referenced in place",
+          "model_npz": "outputs/phase4c/runs/qlearning_a0.01_g0.9_s12_e8000_normal.npz",
+          "model_json": "outputs/phase4c/runs/qlearning_a0.01_g0.9_s12_e8000_normal.json",
+          "npz_sha256": "603c9c422d423caf38917a65cc0332b41b98dbf69adc9958e659b97afaef43e2",
+          "json_sha256": "dd8e3a2f42188b4b8d3b720c0f17879c739410d7f90f6dbfc9902e402fec517b",
+          "q_sha256": "4d7d41d28afbb521",
+          "counts_sha256": "236284c4557636ee",
+          "q_sha256_full": "4d7d41d28afbb521f0b59198f409d084556a32f07a710f5258d3e22aa44b6841",
+          "state_visits_sha256_full": "46b0c90df130d5525050a50c69e7805ba0ba569e6f1f90a7f09f9dd3ae63be46",
+          "sa_visits_sha256_full": "dcac6c4fb3080f8572f706e83a8855d1e0cf6bbab2c00c0fad82e9c8484da73f",
+          "training_env_seeds": [
+            12000000,
+            12007999
+          ],
+          "training_steps": 240000,
+          "training_states_visited": 707,
+          "training_share_states_visited": 0.27276234567901236,
+          "training_state_action_pairs_visited": 5462,
+          "training_share_state_action_pairs_visited": 0.1404835390946502,
+          "training_share_pairs_visited_within_visited_states": 0.5150400754361151,
+          "training_states_visited_at_least_30_times": 248,
+          "training_total_decisions": 240000
+        },
+        {
+          "run_id": "qlearning_a0.01_g0.9_s13_e8000_normal",
+          "config_id": "qlearning_a0.01_g0.9",
+          "algorithm": "qlearning",
+          "alpha": 0.01,
+          "gamma": 0.9,
+          "training_seed": 13,
+          "episodes": 8000,
+          "model_phase": "4C",
+          "provenance": "Phase 4C model (selected configuration), reused unchanged and referenced in place",
+          "model_npz": "outputs/phase4c/runs/qlearning_a0.01_g0.9_s13_e8000_normal.npz",
+          "model_json": "outputs/phase4c/runs/qlearning_a0.01_g0.9_s13_e8000_normal.json",
+          "npz_sha256": "0b7c5c9295a5199467696402c61cf6757ec27981b42fd96d086a65d44a96d70d",
+          "json_sha256": "16b92d2c32d80dc81df5a21f0e3899a4ecef0485cc34609bba8f2e48bbe7781c",
+          "q_sha256": "4a348bb6474e05df",
+          "counts_sha256": "e25f40b4b5d09159",
+          "q_sha256_full": "4a348bb6474e05df9d47735cb651036ea92d6f8653119a3b3611f1a4a8f9b9f4",
+          "state_visits_sha256_full": "220582b7a258916bd9687fdeb76b1c32b100828b651204481c44f4170f4f23ca",
+          "sa_visits_sha256_full": "9e19d21c84949bbd3993e490b97a65dfa8a59fb4476eb1d1c3db54765b1e0bd0",
+          "training_env_seeds": [
+            13000000,
+            13007999
+          ],
+          "training_steps": 240000,
+          "training_states_visited": 710,
+          "training_share_states_visited": 0.27391975308641975,
+          "training_state_action_pairs_visited": 5300,
+          "training_share_state_action_pairs_visited": 0.13631687242798354,
+          "training_share_pairs_visited_within_visited_states": 0.49765258215962443,
+          "training_states_visited_at_least_30_times": 241,
+          "training_total_decisions": 240000
+        },
+        {
+          "run_id": "sarsa_a0.01_g0.97_s11_e8000_normal",
+          "config_id": "sarsa_a0.01_g0.97",
+          "algorithm": "sarsa",
+          "alpha": 0.01,
+          "gamma": 0.97,
+          "training_seed": 11,
+          "episodes": 8000,
+          "model_phase": "4C",
+          "provenance": "Phase 4C model (selected configuration), reused unchanged and referenced in place",
+          "model_npz": "outputs/phase4c/runs/sarsa_a0.01_g0.97_s11_e8000_normal.npz",
+          "model_json": "outputs/phase4c/runs/sarsa_a0.01_g0.97_s11_e8000_normal.json",
+          "npz_sha256": "b05544db4b8d0d26684f4f06d5c6e4d64b14b559136df8530d88701065bf8659",
+          "json_sha256": "1dd797b448b660d38f905ab614d77eac26e4fc4e4c8d500e336743df4b8ab643",
+          "q_sha256": "b7181a8130fcb5eb",
+          "counts_sha256": "cbcf709396226a62",
+          "q_sha256_full": "b7181a8130fcb5ebd44f22af204c1801266bf86a5013325f095cd27a621e7b81",
+          "state_visits_sha256_full": "228fedfd718a4e27d156e914f13e29252417679147c737e63c4edf3322884242",
+          "sa_visits_sha256_full": "2c831b4e34c19a49e95b10f4d7b913c3d704b73b9860399177715b260432bb09",
+          "training_env_seeds": [
+            11000000,
+            11007999
+          ],
+          "training_steps": 240000,
+          "training_states_visited": 726,
+          "training_share_states_visited": 0.2800925925925926,
+          "training_state_action_pairs_visited": 5561,
+          "training_share_state_action_pairs_visited": 0.1430298353909465,
+          "training_share_pairs_visited_within_visited_states": 0.510651974288338,
+          "training_states_visited_at_least_30_times": 247,
+          "training_total_decisions": 240000
+        },
+        {
+          "run_id": "sarsa_a0.01_g0.97_s12_e8000_normal",
+          "config_id": "sarsa_a0.01_g0.97",
+          "algorithm": "sarsa",
+          "alpha": 0.01,
+          "gamma": 0.97,
+          "training_seed": 12,
+          "episodes": 8000,
+          "model_phase": "4C",
+          "provenance": "Phase 4C model (selected configuration), reused unchanged and referenced in place",
+          "model_npz": "outputs/phase4c/runs/sarsa_a0.01_g0.97_s12_e8000_normal.npz",
+          "model_json": "outputs/phase4c/runs/sarsa_a0.01_g0.97_s12_e8000_normal.json",
+          "npz_sha256": "5e4102854ce20abb83caba695f8482bdf0ac156edc562b2f2563531ceafe3934",
+          "json_sha256": "8e2f595fa10d33e86b5a16ce6d587c86b171d86ea7d19c9aec06a59a043a46df",
+          "q_sha256": "968cc779356f4a1b",
+          "counts_sha256": "f0430d88ea6f6ad3",
+          "q_sha256_full": "968cc779356f4a1b6d7114a695b39a86f4155b607b6a734e25882901a23b7903",
+          "state_visits_sha256_full": "d6b11a1480e5ab9cc7b8c9fd456f64803eb01bb2095f5ce553e04a5bb44ef7cd",
+          "sa_visits_sha256_full": "220c86fd68486173ee408d7446679a629360a164e113aafacce1e1a2e76498e5",
+          "training_env_seeds": [
+            12000000,
+            12007999
+          ],
+          "training_steps": 240000,
+          "training_states_visited": 729,
+          "training_share_states_visited": 0.28125,
+          "training_state_action_pairs_visited": 5558,
+          "training_share_state_action_pairs_visited": 0.14295267489711935,
+          "training_share_pairs_visited_within_visited_states": 0.5082761774119798,
+          "training_states_visited_at_least_30_times": 249,
+          "training_total_decisions": 240000
+        },
+        {
+          "run_id": "sarsa_a0.01_g0.97_s13_e8000_normal",
+          "config_id": "sarsa_a0.01_g0.97",
+          "algorithm": "sarsa",
+          "alpha": 0.01,
+          "gamma": 0.97,
+          "training_seed": 13,
+          "episodes": 8000,
+          "model_phase": "4C",
+          "provenance": "Phase 4C model (selected configuration), reused unchanged and referenced in place",
+          "model_npz": "outputs/phase4c/runs/sarsa_a0.01_g0.97_s13_e8000_normal.npz",
+          "model_json": "outputs/phase4c/runs/sarsa_a0.01_g0.97_s13_e8000_normal.json",
+          "npz_sha256": "78447070414e05e5b63b3b2c8f7feba4300515751bb6ea96e27273d9e73f4c88",
+          "json_sha256": "80a4636371c833beecec1cb94f0535b67afd4687f9a641a63a071390ea4a47dc",
+          "q_sha256": "a9a22d8ef73ae140",
+          "counts_sha256": "74fb3d955dcadee5",
+          "q_sha256_full": "a9a22d8ef73ae14013819955b9a41e3a7774f90e008dee4e89aa54c709bb4def",
+          "state_visits_sha256_full": "23e3d7fbcd2580676437fff3178a8ca338b2ce2d692e106b328aa82b8329a535",
+          "sa_visits_sha256_full": "7e1640d6b5ceb5d3be9ee46256bd361f55ba91c412d68aca358ae747ac567f50",
+          "training_env_seeds": [
+            13000000,
+            13007999
+          ],
+          "training_steps": 240000,
+          "training_states_visited": 706,
+          "training_share_states_visited": 0.27237654320987653,
+          "training_state_action_pairs_visited": 5440,
+          "training_share_state_action_pairs_visited": 0.13991769547325103,
+          "training_share_pairs_visited_within_visited_states": 0.5136921624173749,
+          "training_states_visited_at_least_30_times": 245,
+          "training_total_decisions": 240000
+        }
+      ]
+    },
+    {
+      "check": "Phase 4A/4B/4C outputs hashed; Phase 4B identical to the record kept by Phase 4C",
+      "passed": true,
+      "detail": {
+        "phase4a": 92,
+        "phase4b": 180,
+        "phase4c": 58,
+        "phase4b_vs_phase4c_record": {
+          "files_recorded": 180,
+          "identical": true
+        }
+      }
+    },
+    {
+      "check": "no earlier use of test seeds 30000-30199 in any output; no earlier Phase 5 output",
+      "passed": true,
+      "detail": {
+        "root": "outputs",
+        "files_scanned": 225,
+        "rows_scanned": 1556879,
+        "test_seed_hits": 0,
+        "examples": []
+      }
+    },
+    {
+      "check": "approved protocol document copied and hashed",
+      "passed": true,
+      "detail": {
+        "document": "PHASE5_INSTRUCTIONS_HE.md",
+        "sha256": "c9754630ae5d550ad0ab63100d2d4c0d07346b62ec8414a5f090049188239d10"
+      }
+    },
+    {
+      "check": "existing test suite passes",
+      "passed": true,
+      "detail": {
+        "returncode": 0,
+        "summary": "136 passed in 28.93s",
+        "ran_utc": "2026-12-03T18:01:55+00:00"
+      }
+    }
+  ],
+  "test_seeds_used": false
+}

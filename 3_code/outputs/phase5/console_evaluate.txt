@@ -1,0 +1,6 @@
+Phase 5 stage 'evaluate'
+  normal: 3400 episodes (18.2 s)
+  drought: 3400 episodes (36.5 s)
+  heatwave: 3400 episodes (53.5 s)
+  urban_demand_spike: 3400 episodes (72.2 s)
+outputs in outputs/phase5

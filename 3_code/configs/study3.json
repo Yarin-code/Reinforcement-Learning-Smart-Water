@@ -1,0 +1,317 @@
+{
+  "config_version": "1.2",
+  "config_label": "calibrated-K700",
+  "scenarios_file": "scenarios.json",
+  "episode_days": 30,
+  "gamma": 0.97,
+  "evaluation": {
+    "reference_gamma": 0.97,
+    "primary_metric": "discounted_return_ref"
+  },
+  "reservoir": {
+    "capacity": 1200,
+    "initial_storage": 500
+  },
+  "towns": {
+    "essential": [
+      120,
+      100
+    ],
+    "base_demand": [
+      180,
+      160
+    ],
+    "noise_range": [
+      -10,
+      10
+    ],
+    "weather_extra": {
+      "cool": [
+        -10,
+        -10
+      ],
+      "normal": [
+        0,
+        0
+      ],
+      "hot": [
+        30,
+        20
+      ]
+    }
+  },
+  "farms": {
+    "initial_soil": [
+      0.55,
+      0.4
+    ],
+    "initial_health": [
+      0.85,
+      0.85
+    ],
+    "soil_target": 0.75,
+    "soil_stress_threshold": 0.4,
+    "overwet_threshold": 0.9,
+    "overwet_range": 0.1,
+    "irrigation_to_moisture": 700,
+    "farm_demand_cap": 700,
+    "health_daily_growth": 0.01,
+    "health_stress_penalty": 0.06,
+    "health_overwet_penalty": 0.02
+  },
+  "weather": {
+    "states": [
+      "cool",
+      "normal",
+      "hot"
+    ],
+    "start_weather": "normal",
+    "transition": {
+      "cool": [
+        0.7,
+        0.25,
+        0.05
+      ],
+      "normal": [
+        0.15,
+        0.7,
+        0.15
+      ],
+      "hot": [
+        0.05,
+        0.25,
+        0.7
+      ]
+    },
+    "inflow_range": {
+      "cool": [
+        550,
+        700
+      ],
+      "normal": [
+        430,
+        600
+      ],
+      "hot": [
+        250,
+        420
+      ]
+    },
+    "rain": {
+      "cool": 0.08,
+      "normal": 0.02,
+      "hot": 0.0
+    },
+    "evaporation": {
+      "cool": 0.06,
+      "normal": 0.1,
+      "hot": 0.17
+    }
+  },
+  "actions": {
+    "release_fractions": [
+      0.35,
+      0.65,
+      1.0
+    ],
+    "profiles": [
+      {
+        "name": "balanced",
+        "weights": [
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "name": "urban_priority",
+        "weights": [
+          4,
+          4,
+          1,
+          1
+        ]
+      },
+      {
+        "name": "agriculture_priority",
+        "weights": [
+          1,
+          1,
+          3,
+          3
+        ]
+      },
+      {
+        "name": "farm_A_priority",
+        "weights": [
+          1,
+          1,
+          4,
+          1
+        ]
+      },
+      {
+        "name": "farm_B_priority",
+        "weights": [
+          1,
+          1,
+          1,
+          4
+        ]
+      }
+    ]
+  },
+  "reward": {
+    "w_essential": 8.0,
+    "w_urban": 1.5,
+    "w_stress": 2.0,
+    "w_release": 0.05,
+    "release_normalizer": 800,
+    "release_penalty_basis": "discretionary",
+    "w_spill": 0.1,
+    "spill_normalizer": 1200,
+    "terminal_health": 4.0,
+    "terminal_storage": 0.5,
+    "terminal_storage_normalizer": 1200
+  },
+  "state_bins": {
+    "reservoir": [
+      350,
+      750
+    ],
+    "soil": [
+      0.4,
+      0.75
+    ],
+    "health": [
+      0.6
+    ],
+    "day_phase_starts": [
+      0,
+      10,
+      20,
+      27
+    ],
+    "urban_optional_pressure": [
+      120
+    ]
+  },
+  "seeds": {
+    "training": [
+      31,
+      32,
+      33,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50
+    ],
+    "validation": [
+      20000,
+      20099
+    ],
+    "test": [
+      30000,
+      30199
+    ],
+    "calibration": [
+      40000,
+      40999
+    ],
+    "development": [
+      50000,
+      50999
+    ],
+    "development_subranges": {
+      "evaluation": [
+        50000,
+        50099
+      ],
+      "periodic_evaluation": [
+        50100,
+        50199
+      ]
+    },
+    "unit_tests": [
+      90000,
+      90999
+    ],
+    "baseline_policy_seed": 777,
+    "evaluation_policy_seed": 778,
+    "training_episode_stride": 1000000
+  },
+  "numerics": {
+    "allocation_tolerance": 1e-08,
+    "invariant_tolerance": 1e-06,
+    "rounding_decimals": 9
+  },
+  "study3": {
+    "protocol": "docs/STUDY3_PROTOCOL.md",
+    "development_smoke": [
+      51000,
+      51099
+    ],
+    "validation_3": [
+      22000,
+      22199
+    ],
+    "test_3_locked": [
+      61000,
+      61999
+    ],
+    "screening_training_seeds": [
+      31,
+      32,
+      33
+    ],
+    "confirmatory_training_seeds": [
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50
+    ],
+    "gate_a_training_seeds": [
+      31,
+      32,
+      33
+    ],
+    "screen_alpha_effective": [
+      0.01,
+      0.05,
+      0.1
+    ],
+    "tabular_sarsa_alpha": 0.01,
+    "tabular_qlearning_alpha_gate_b": 0.005,
+    "episodes": 32000,
+    "smoke_episodes": 500,
+    "smoke_alpha_effective": 0.05,
+    "epsilon": {
+      "start": 0.5,
+      "end": 0.05,
+      "decay_fraction": 0.8
+    },
+    "checkpoints": [
+      0,
+      8000,
+      16000,
+      24000,
+      32000
+    ],
+    "shortfall_tolerance": 10.0,
+    "q_abs_instability_limit": 500.0
+  },
+  "study": "Study 3 (docs/STUDY3_PROTOCOL.md): identical to default.json except the seeds section and this study3 section"
+}

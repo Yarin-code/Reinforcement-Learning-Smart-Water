@@ -1,0 +1,12 @@
+{
+ "status": "completed",
+ "started_utc": "2026-12-13T21:27:03+00:00",
+ "completed_utc": "2026-12-13T21:30:12+00:00",
+ "seeds": [
+  61000,
+  61999
+ ],
+ "n_episode_rows": 148000,
+ "freeze_record_sha256": "ce07226b9e94bd88901d9a55d38a3e4c9fa842e97cafed052257fc002e9136b2",
+ "frozen_models_sha256": "cd6515be88ff0591b2298f8ab1e2697544df1e203be75c14f39c9ecab5ad70cc"
+}

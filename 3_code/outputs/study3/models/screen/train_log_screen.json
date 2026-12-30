@@ -1,0 +1,435 @@
+[
+ {
+  "stage": "screen",
+  "workers": 4,
+  "wall_seconds": 401.4,
+  "results": [
+   {
+    "name": "tile_sarsa_a0.01_g0.97_e32000_eps0.5_raw_s31",
+    "kind": "tile",
+    "alpha": 0.01,
+    "seed": 31,
+    "episodes": 32000,
+    "status": "trained",
+    "runtime_seconds": 132.77,
+    "peak_traced_memory_mb": null,
+    "last_episodes_mean_behaviour_return": -6.085668568786331,
+    "last_episodes_mean_abs_td": 0.8153066791598997,
+    "max_abs_weight": 0.7954015958390499,
+    "coverage": {
+     "features": 35112,
+     "features_visited": 9638,
+     "action_feature_pairs_updated": 101752,
+     "total_decisions": 960000,
+     "groups": [
+      {
+       "group": 0,
+       "features": 8232,
+       "features_visited": 2809,
+       "action_feature_pairs_updated": 34123
+      },
+      {
+       "group": 1,
+       "features": 21000,
+       "features_visited": 5808,
+       "action_feature_pairs_updated": 52640
+      },
+      {
+       "group": 2,
+       "features": 5880,
+       "features_visited": 1021,
+       "action_feature_pairs_updated": 14989
+      }
+     ]
+    },
+    "model_hash": "71134bae593438ea142a68cf"
+   },
+   {
+    "name": "tile_sarsa_a0.01_g0.97_e32000_eps0.5_raw_s32",
+    "kind": "tile",
+    "alpha": 0.01,
+    "seed": 32,
+    "episodes": 32000,
+    "status": "trained",
+    "runtime_seconds": 134.49,
+    "peak_traced_memory_mb": null,
+    "last_episodes_mean_behaviour_return": -5.586690319626325,
+    "last_episodes_mean_abs_td": 0.7941818018407212,
+    "max_abs_weight": 0.7662934658251802,
+    "coverage": {
+     "features": 35112,
+     "features_visited": 9402,
+     "action_feature_pairs_updated": 99707,
+     "total_decisions": 960000,
+     "groups": [
+      {
+       "group": 0,
+       "features": 8232,
+       "features_visited": 2794,
+       "action_feature_pairs_updated": 34023
+      },
+      {
+       "group": 1,
+       "features": 21000,
+       "features_visited": 5586,
+       "action_feature_pairs_updated": 50717
+      },
+      {
+       "group": 2,
+       "features": 5880,
+       "features_visited": 1022,
+       "action_feature_pairs_updated": 14967
+      }
+     ]
+    },
+    "model_hash": "b3bdf13682df31fbb0b1a56c"
+   },
+   {
+    "name": "tile_sarsa_a0.01_g0.97_e32000_eps0.5_raw_s33",
+    "kind": "tile",
+    "alpha": 0.01,
+    "seed": 33,
+    "episodes": 32000,
+    "status": "trained",
+    "runtime_seconds": 133.99,
+    "peak_traced_memory_mb": null,
+    "last_episodes_mean_behaviour_return": -5.836610591167322,
+    "last_episodes_mean_abs_td": 0.8082314815033136,
+    "max_abs_weight": 0.7892294235932775,
+    "coverage": {
+     "features": 35112,
+     "features_visited": 9327,
+     "action_feature_pairs_updated": 98829,
+     "total_decisions": 960000,
+     "groups": [
+      {
+       "group": 0,
+       "features": 8232,
+       "features_visited": 2803,
+       "action_feature_pairs_updated": 33735
+      },
+      {
+       "group": 1,
+       "features": 21000,
+       "features_visited": 5504,
+       "action_feature_pairs_updated": 50100
+      },
+      {
+       "group": 2,
+       "features": 5880,
+       "features_visited": 1020,
+       "action_feature_pairs_updated": 14994
+      }
+     ]
+    },
+    "model_hash": "321919fd60eb5e9262311b67"
+   },
+   {
+    "name": "tile_sarsa_a0.05_g0.97_e32000_eps0.5_raw_s31",
+    "kind": "tile",
+    "alpha": 0.05,
+    "seed": 31,
+    "episodes": 32000,
+    "status": "trained",
+    "runtime_seconds": 132.97,
+    "peak_traced_memory_mb": null,
+    "last_episodes_mean_behaviour_return": -5.300945453340205,
+    "last_episodes_mean_abs_td": 1.1481697154441153,
+    "max_abs_weight": 1.7883914403748054,
+    "coverage": {
+     "features": 35112,
+     "features_visited": 10222,
+     "action_feature_pairs_updated": 108207,
+     "total_decisions": 960000,
+     "groups": [
+      {
+       "group": 0,
+       "features": 8232,
+       "features_visited": 2926,
+       "action_feature_pairs_updated": 35965
+      },
+      {
+       "group": 1,
+       "features": 21000,
+       "features_visited": 6275,
+       "action_feature_pairs_updated": 57232
+      },
+      {
+       "group": 2,
+       "features": 5880,
+       "features_visited": 1021,
+       "action_feature_pairs_updated": 15010
+      }
+     ]
+    },
+    "model_hash": "3345c255bb51cc03b7de34f8"
+   },
+   {
+    "name": "tile_sarsa_a0.05_g0.97_e32000_eps0.5_raw_s32",
+    "kind": "tile",
+    "alpha": 0.05,
+    "seed": 32,
+    "episodes": 32000,
+    "status": "trained",
+    "runtime_seconds": 134.85,
+    "peak_traced_memory_mb": null,
+    "last_episodes_mean_behaviour_return": -5.338917342426452,
+    "last_episodes_mean_abs_td": 1.0938448054523702,
+    "max_abs_weight": 1.786043398267948,
+    "coverage": {
+     "features": 35112,
+     "features_visited": 10283,
+     "action_feature_pairs_updated": 108816,
+     "total_decisions": 960000,
+     "groups": [
+      {
+       "group": 0,
+       "features": 8232,
+       "features_visited": 2929,
+       "action_feature_pairs_updated": 36388
+      },
+      {
+       "group": 1,
+       "features": 21000,
+       "features_visited": 6332,
+       "action_feature_pairs_updated": 57387
+      },
+      {
+       "group": 2,
+       "features": 5880,
+       "features_visited": 1022,
+       "action_feature_pairs_updated": 15041
+      }
+     ]
+    },
+    "model_hash": "7707c3c6ac97d4ed1dba38d1"
+   },
+   {
+    "name": "tile_sarsa_a0.05_g0.97_e32000_eps0.5_raw_s33",
+    "kind": "tile",
+    "alpha": 0.05,
+    "seed": 33,
+    "episodes": 32000,
+    "status": "trained",
+    "runtime_seconds": 127.9,
+    "peak_traced_memory_mb": null,
+    "last_episodes_mean_behaviour_return": -6.397105476572396,
+    "last_episodes_mean_abs_td": 1.1427250641486686,
+    "max_abs_weight": 1.7281090142961038,
+    "coverage": {
+     "features": 35112,
+     "features_visited": 10413,
+     "action_feature_pairs_updated": 110969,
+     "total_decisions": 960000,
+     "groups": [
+      {
+       "group": 0,
+       "features": 8232,
+       "features_visited": 2940,
+       "action_feature_pairs_updated": 36754
+      },
+      {
+       "group": 1,
+       "features": 21000,
+       "features_visited": 6452,
+       "action_feature_pairs_updated": 59179
+      },
+      {
+       "group": 2,
+       "features": 5880,
+       "features_visited": 1021,
+       "action_feature_pairs_updated": 15036
+      }
+     ]
+    },
+    "model_hash": "a57763e041ceb9d9f861023e"
+   },
+   {
+    "name": "tile_sarsa_a0.1_g0.97_e32000_eps0.5_raw_s31",
+    "kind": "tile",
+    "alpha": 0.1,
+    "seed": 31,
+    "episodes": 32000,
+    "status": "trained",
+    "runtime_seconds": 127.69,
+    "peak_traced_memory_mb": null,
+    "last_episodes_mean_behaviour_return": -5.195439352532797,
+    "last_episodes_mean_abs_td": 1.1991703117481356,
+    "max_abs_weight": 2.125026734587033,
+    "coverage": {
+     "features": 35112,
+     "features_visited": 10149,
+     "action_feature_pairs_updated": 109564,
+     "total_decisions": 960000,
+     "groups": [
+      {
+       "group": 0,
+       "features": 8232,
+       "features_visited": 2910,
+       "action_feature_pairs_updated": 35997
+      },
+      {
+       "group": 1,
+       "features": 21000,
+       "features_visited": 6218,
+       "action_feature_pairs_updated": 58508
+      },
+      {
+       "group": 2,
+       "features": 5880,
+       "features_visited": 1021,
+       "action_feature_pairs_updated": 15059
+      }
+     ]
+    },
+    "model_hash": "2d7f185865410368ef0c97b5"
+   },
+   {
+    "name": "tile_sarsa_a0.1_g0.97_e32000_eps0.5_raw_s32",
+    "kind": "tile",
+    "alpha": 0.1,
+    "seed": 32,
+    "episodes": 32000,
+    "status": "trained",
+    "runtime_seconds": 134.88,
+    "peak_traced_memory_mb": null,
+    "last_episodes_mean_behaviour_return": -5.301473942872621,
+    "last_episodes_mean_abs_td": 1.166166874214851,
+    "max_abs_weight": 2.08130206228838,
+    "coverage": {
+     "features": 35112,
+     "features_visited": 10184,
+     "action_feature_pairs_updated": 109779,
+     "total_decisions": 960000,
+     "groups": [
+      {
+       "group": 0,
+       "features": 8232,
+       "features_visited": 2956,
+       "action_feature_pairs_updated": 36338
+      },
+      {
+       "group": 1,
+       "features": 21000,
+       "features_visited": 6206,
+       "action_feature_pairs_updated": 58377
+      },
+      {
+       "group": 2,
+       "features": 5880,
+       "features_visited": 1022,
+       "action_feature_pairs_updated": 15064
+      }
+     ]
+    },
+    "model_hash": "04f0dce6d0edd05c219ca3be"
+   },
+   {
+    "name": "tile_sarsa_a0.1_g0.97_e32000_eps0.5_raw_s33",
+    "kind": "tile",
+    "alpha": 0.1,
+    "seed": 33,
+    "episodes": 32000,
+    "status": "trained",
+    "runtime_seconds": 120.47,
+    "peak_traced_memory_mb": null,
+    "last_episodes_mean_behaviour_return": -5.959549647358016,
+    "last_episodes_mean_abs_td": 1.2208502714856995,
+    "max_abs_weight": 2.0901730759529027,
+    "coverage": {
+     "features": 35112,
+     "features_visited": 10271,
+     "action_feature_pairs_updated": 111089,
+     "total_decisions": 960000,
+     "groups": [
+      {
+       "group": 0,
+       "features": 8232,
+       "features_visited": 2943,
+       "action_feature_pairs_updated": 36394
+      },
+      {
+       "group": 1,
+       "features": 21000,
+       "features_visited": 6306,
+       "action_feature_pairs_updated": 59638
+      },
+      {
+       "group": 2,
+       "features": 5880,
+       "features_visited": 1022,
+       "action_feature_pairs_updated": 15057
+      }
+     ]
+    },
+    "model_hash": "85f30692e3c47ff7cfb0d129"
+   },
+   {
+    "name": "sarsa_a0.01_g0.97_e32000_eps0.5_normal_s31",
+    "kind": "tabular",
+    "alpha": 0.01,
+    "seed": 31,
+    "episodes": 32000,
+    "status": "trained",
+    "runtime_seconds": 73.7,
+    "peak_traced_memory_mb": null,
+    "last_episodes_mean_behaviour_return": -5.568816311744095,
+    "last_episodes_mean_abs_td": 0.7380175982051207,
+    "q_abs_max": 7.581913270828716,
+    "coverage": {
+     "states_visited": 872,
+     "share_states_visited": 0.33641975308641975,
+     "state_action_pairs_visited": 7713,
+     "share_state_action_pairs_visited": 0.19837962962962963,
+     "share_pairs_visited_within_visited_states": 0.5896788990825688,
+     "states_visited_at_least_30_times": 384,
+     "total_decisions": 960000
+    }
+   },
+   {
+    "name": "sarsa_a0.01_g0.97_e32000_eps0.5_normal_s32",
+    "kind": "tabular",
+    "alpha": 0.01,
+    "seed": 32,
+    "episodes": 32000,
+    "status": "trained",
+    "runtime_seconds": 73.0,
+    "peak_traced_memory_mb": null,
+    "last_episodes_mean_behaviour_return": -5.160909645716863,
+    "last_episodes_mean_abs_td": 0.7114190635650752,
+    "q_abs_max": 7.666847193852596,
+    "coverage": {
+     "states_visited": 878,
+     "share_states_visited": 0.3387345679012346,
+     "state_action_pairs_visited": 7663,
+     "share_state_action_pairs_visited": 0.19709362139917697,
+     "share_pairs_visited_within_visited_states": 0.5818526955201215,
+     "states_visited_at_least_30_times": 372,
+     "total_decisions": 960000
+    }
+   },
+   {
+    "name": "sarsa_a0.01_g0.97_e32000_eps0.5_normal_s33",
+    "kind": "tabular",
+    "alpha": 0.01,
+    "seed": 33,
+    "episodes": 32000,
+    "status": "trained",
+    "runtime_seconds": 73.04,
+    "peak_traced_memory_mb": null,
+    "last_episodes_mean_behaviour_return": -5.643494063663382,
+    "last_episodes_mean_abs_td": 0.7373520197020548,
+    "q_abs_max": 7.853917599681593,
+    "coverage": {
+     "states_visited": 880,
+     "share_states_visited": 0.3395061728395062,
+     "state_action_pairs_visited": 7783,
+     "share_state_action_pairs_visited": 0.20018004115226337,
+     "share_pairs_visited_within_visited_states": 0.5896212121212121,
+     "states_visited_at_least_30_times": 381,
+     "total_decisions": 960000
+    }
+   }
+  ]
+ }
+]

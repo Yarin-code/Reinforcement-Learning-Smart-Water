@@ -1,0 +1,44 @@
+{
+  "algorithm": "qlearning",
+  "alpha": 0.01,
+  "gamma": 0.9,
+  "agent_seed": 14,
+  "n_states": 2592,
+  "n_actions": 15,
+  "updates": 240000,
+  "coverage": {
+    "states_visited": 706,
+    "share_states_visited": 0.27237654320987653,
+    "state_action_pairs_visited": 5309,
+    "share_state_action_pairs_visited": 0.13654835390946501,
+    "share_pairs_visited_within_visited_states": 0.5013220018885741,
+    "states_visited_at_least_30_times": 238,
+    "total_decisions": 240000
+  },
+  "name": "qlearning_a0.01_g0.9_s14_e8000_normal",
+  "phase": "5",
+  "config_id": "qlearning_a0.01_g0.9",
+  "experiment": "primary-normal",
+  "training_scenarios": [
+    "normal"
+  ],
+  "training_seed": 14,
+  "episodes": 8000,
+  "training_env_seeds": [
+    14000000,
+    14007999
+  ],
+  "epsilon_schedule": {
+    "start": 0.5,
+    "end": 0.05,
+    "decay_fraction": 0.8,
+    "decay_episodes": 6400
+  },
+  "reference_gamma": 0.97,
+  "config_label": "calibrated-K700",
+  "config_hash": "b5d69a7a56654f39",
+  "config_source": "C:\\RL project\\configs\\default.json",
+  "config_overrides": [],
+  "git_commit": "7ef37db1f86c57dcc9b2f4b9d68ecfc0c10f0df6-dirty",
+  "runtime_seconds": 19.41
+}

@@ -1,0 +1,84 @@
+{
+ "created_utc": "2026-12-13T20:34:56+00:00",
+ "mode": "smoke",
+ "episode_seeds": [
+  51000,
+  51099
+ ],
+ "n_seeds": 100,
+ "scenarios": [
+  "normal",
+  "drought"
+ ],
+ "models": [
+  {
+   "seconds": 3.9
+  },
+  {
+   "name": "sarsa_a0.01_g0.97_e500_eps0.5_normal_s31",
+   "algorithm": "sarsa",
+   "model_path": "outputs\\study3\\smoke\\models\\sarsa_a0.01_g0.97_e500_eps0.5_normal_s31",
+   "hash_before": "fcca1456012df3ed77f41c57",
+   "meta": {
+    "alpha": 0.01,
+    "alpha_effective": null,
+    "alpha_per_feature": null,
+    "gamma": 0.97,
+    "training_seed": 31,
+    "episodes": 500,
+    "input_mode": null,
+    "role": "matched_tabular_control",
+    "config_hash": "6c2c02aa8861c99e",
+    "model_hash": null,
+    "feature_schema_hash": null,
+    "runtime_seconds": 6.5
+   },
+   "hash_after": "fcca1456012df3ed77f41c57",
+   "seconds": 0.8
+  },
+  {
+   "name": "tile_sarsa_a0.05_g0.97_e500_eps0.5_raw_s31",
+   "algorithm": "tile_sarsa",
+   "model_path": "outputs\\study3\\smoke\\models\\tile_sarsa_a0.05_g0.97_e500_eps0.5_raw_s31",
+   "hash_before": "56845f747b552572658bb684",
+   "meta": {
+    "alpha": null,
+    "alpha_effective": 0.05,
+    "alpha_per_feature": 0.0020833333333333333,
+    "gamma": 0.97,
+    "training_seed": 31,
+    "episodes": 500,
+    "input_mode": "raw",
+    "role": "smoke",
+    "config_hash": "6c2c02aa8861c99e",
+    "model_hash": "56845f747b552572658bb684",
+    "feature_schema_hash": "3c89aa0e81a92662",
+    "runtime_seconds": 7.64
+   },
+   "hash_after": "56845f747b552572658bb684",
+   "seconds": 1.2
+  }
+ ],
+ "tabular_states_encountered": {
+  "sarsa_a0.01_g0.97_e500_eps0.5_normal_s31|normal": 202,
+  "sarsa_a0.01_g0.97_e500_eps0.5_normal_s31|drought": 265,
+  "tile_sarsa_a0.05_g0.97_e500_eps0.5_raw_s31|normal": 184,
+  "tile_sarsa_a0.05_g0.97_e500_eps0.5_raw_s31|drought": 220
+ },
+ "include_baselines": true,
+ "source_hash": "a7eae135c06bad92",
+ "git_commit": "f0ec7216cf146d18ec1608e4ba3f1816b8d9b273-dirty",
+ "config": "configs/study3.json",
+ "config_sha256": "2f159ff6a09659c55fb22a31464d453c934c433696fe1f1c1fb8e096b5b1ba51",
+ "protocol_sha256": "d9d1c30b5b0f46c452e914fe632fe1e3732e0ef8e59cb568e778fd2a15d535fc",
+ "machine": {
+  "python": "3.13.0",
+  "numpy": "2.4.3",
+  "platform": "Windows-10-10.0.19045-SP0",
+  "processor": "AMD64 Family 23 Model 113 Stepping 0, AuthenticAMD",
+  "cpu_count": 12
+ },
+ "wall_seconds": 4.5,
+ "workers": 3,
+ "note": "greedy (epsilon = 0) frozen policies; weights hashed before/after evaluation; essential_only_counterfactual is a diagnostic, not a policy"
+}

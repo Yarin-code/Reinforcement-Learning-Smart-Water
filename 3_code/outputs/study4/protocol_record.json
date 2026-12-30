@@ -1,0 +1,22 @@
+{
+ "recorded_utc": "2026-12-29T11:19:53+00:00",
+ "protocol": "docs/STUDY4_PROTOCOL.md",
+ "protocol_sha256": "0afd19492bca0662648b59af37edf27120386edfbfb9c392924063021d4f7f43",
+ "config": "configs/study4.json",
+ "config_sha256": "f8d58929dfba5998b97bbdda93944c5519d23c9d2d96697aac9af73684d71154",
+ "source_hash": "3f5409742f26e149",
+ "features": {
+  "study3": {
+   "n_features": 35112,
+   "n_active": 24,
+   "schema_hash": "1620c6f53d00cbd9"
+  },
+  "study4": {
+   "n_features": 95040,
+   "n_active": 32,
+   "schema_hash": "1363968a955b4bb5"
+  }
+ },
+ "n_models": 105,
+ "note": "recorded before any Study 4 training and before any use of 63000-64999"
+}

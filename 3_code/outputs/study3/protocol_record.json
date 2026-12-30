@@ -1,0 +1,111 @@
+{
+ "protocol": "docs/STUDY3_PROTOCOL.md",
+ "sha256": "d9d1c30b5b0f46c452e914fe632fe1e3732e0ef8e59cb568e778fd2a15d535fc",
+ "recorded_utc": "2026-12-13T20:34:15+00:00",
+ "source_hash": "f673c1d15261737a",
+ "git_commit": "f0ec7216cf146d18ec1608e4ba3f1816b8d9b273",
+ "config": "configs/study3.json",
+ "config_sha256": "2f159ff6a09659c55fb22a31464d453c934c433696fe1f1c1fb8e096b5b1ba51",
+ "feature_schema": {
+  "schema_version": "study3-tiles-v1",
+  "input_mode": "raw",
+  "n_tilings": 8,
+  "odd_offsets": [
+   1,
+   3,
+   5,
+   7
+  ],
+  "offset_formula": "c_j = floor(round(B_j*u_j + ((t*odd_j) % 8)/8, 9)), coords 0..B_j",
+  "groups": [
+   {
+    "name": "G0",
+    "inputs": [
+     "available",
+     "soil_A",
+     "soil_B"
+    ],
+    "bins": [
+     6,
+     6,
+     6
+    ],
+    "offset": 0,
+    "size": 8232
+   },
+   {
+    "name": "G1",
+    "inputs": [
+     "available",
+     "health_A",
+     "health_B",
+     "day"
+    ],
+    "bins": [
+     6,
+     4,
+     4,
+     4
+    ],
+    "offset": 8232,
+    "size": 21000
+   },
+   {
+    "name": "G2",
+    "inputs": [
+     "available",
+     "optional_pressure",
+     "day"
+    ],
+    "bins": [
+     6,
+     6,
+     4
+    ],
+    "offset": 29232,
+    "size": 5880
+   }
+  ],
+  "weather_categories": [
+   "cool",
+   "normal",
+   "hot"
+  ],
+  "n_features": 35112,
+  "n_active": 24,
+  "normalisation": {
+   "available": "available / capacity (1200)",
+   "soil_health": "as is, [0, 1]",
+   "day": "day / 29 (terminal observation rejected)",
+   "optional_pressure": "(optional_A + optional_B) / 310 (config maximum)"
+  },
+  "bounds": {
+   "available": [
+    0.0,
+    1200.0
+   ],
+   "soil": [
+    0.0,
+    1.0
+   ],
+   "health": [
+    0.0,
+    1.0
+   ],
+   "day": [
+    0,
+    29
+   ],
+   "optional_pressure": [
+    0.0,
+    310.0
+   ],
+   "tolerance": 1e-06
+  },
+  "coarse_representatives": null
+ },
+ "feature_schema_hash": "3c89aa0e81a92662",
+ "coarse_feature_schema_hash": "3823e3ddc8c5c9d9",
+ "n_weights": 526680,
+ "note": "recorded before the Study 3 smoke run and before any use of validation seeds 22000-22199"
+}

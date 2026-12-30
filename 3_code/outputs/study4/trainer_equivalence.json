@@ -1,0 +1,8 @@
+{
+ "study3_model": "outputs/study3/models/final/tile_sarsa_a0.1_g0.97_e32000_eps0.5_raw_s41.json",
+ "frozen_model_hash": "b852f735781f9ee4bca706c1",
+ "study4_loop_hash": "b852f735781f9ee4bca706c1",
+ "identical": true,
+ "seconds": 59.6,
+ "checked_utc": "2026-12-29T11:20:53+00:00"
+}

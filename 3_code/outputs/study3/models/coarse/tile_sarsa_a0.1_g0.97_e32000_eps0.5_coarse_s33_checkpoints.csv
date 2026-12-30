@@ -1,0 +1,6 @@
+name,episodes_completed,normal_greedy_discounted_return_ref,drought_greedy_discounted_return_ref
+tile_sarsa_a0.1_g0.97_e32000_eps0.5_coarse_s33,0,-6.470624109149729,-20.00169990026123
+tile_sarsa_a0.1_g0.97_e32000_eps0.5_coarse_s33,8000,-5.332023120751971,-19.151117551281665
+tile_sarsa_a0.1_g0.97_e32000_eps0.5_coarse_s33,16000,-5.428062885525476,-19.618996651777064
+tile_sarsa_a0.1_g0.97_e32000_eps0.5_coarse_s33,24000,-4.969981609838197,-19.048539959575788
+tile_sarsa_a0.1_g0.97_e32000_eps0.5_coarse_s33,32000,-5.097569972253994,-19.131730169548383

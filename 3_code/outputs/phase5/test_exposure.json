@@ -1,0 +1,28 @@
+{
+  "status": "completed",
+  "seed_mode": "test",
+  "seeds": [
+    30000,
+    30199
+  ],
+  "n_seeds": 200,
+  "scenarios": [
+    "normal",
+    "drought",
+    "heatwave",
+    "urban_demand_spike"
+  ],
+  "started_utc": "2026-12-03T18:04:01+00:00",
+  "frozen_utc": "2026-12-03T18:03:55+00:00",
+  "frozen_models_sha256": "c69d128973a527ac8b1f45834c9d90f5d1de2b399c7e49df82e5ed7e3ffd24fc",
+  "scenarios_completed": [
+    "normal",
+    "drought",
+    "heatwave",
+    "urban_demand_spike"
+  ],
+  "command": "python -m smartwater.final_experiments --stage evaluate --allow-test-seeds",
+  "finished_utc": "2026-12-03T18:05:14+00:00",
+  "episodes": 13600,
+  "daily_rows": 408000
+}

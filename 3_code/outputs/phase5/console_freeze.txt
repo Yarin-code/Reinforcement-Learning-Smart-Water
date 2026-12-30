@@ -1,0 +1,3 @@
+Phase 5 stage 'freeze'
+  froze 10 models (6 reused from 4C, 4 new) at 2026-12-03T18:03:55+00:00
+outputs in outputs/phase5

@@ -1,0 +1,7 @@
+Phase 5 stage 'summarize'
+  audited 408000 daily rows of 13600 episodes: 0 problems
+  recomputed 13600 episode summaries: 704000 values, 0 mismatches (max |diff| 0)
+  analysis tables computed twice from the files: identical (9 tables; written: 9)
+  gate passed: {'ten_valid_frozen_models_6_reused_4_new': True, 'complete_evaluation_all_seeds_scenarios_policies': True, 'every_number_recomputed_from_raw_files': True, 'analysis_tables_deterministic': True, 'earlier_phase_outputs_unchanged': True, 'frozen_models_unchanged': True, 'tests_pass_after_evaluation': True, 'test_seeds_used_for_selection_or_training': False}
+  tests after evaluation: 136 passed in 28.87s
+outputs in outputs/phase5

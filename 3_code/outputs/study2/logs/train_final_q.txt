@@ -1,0 +1,10 @@
+qlearning_a0.005_g0.97_e32000_eps0.5_normal_s21 76.94 s
+qlearning_a0.005_g0.97_e32000_eps0.5_normal_s22 77.17 s
+qlearning_a0.005_g0.97_e32000_eps0.5_normal_s23 77.07 s
+qlearning_a0.005_g0.97_e32000_eps0.5_normal_s24 76.81 s
+qlearning_a0.005_g0.97_e32000_eps0.5_normal_s25 77.41 s
+qlearning_a0.005_g0.97_e32000_eps0.5_normal_s26 76.17 s
+qlearning_a0.005_g0.97_e32000_eps0.5_normal_s27 76.66 s
+qlearning_a0.005_g0.97_e32000_eps0.5_normal_s28 76.55 s
+qlearning_a0.005_g0.97_e32000_eps0.5_normal_s29 76.26 s
+qlearning_a0.005_g0.97_e32000_eps0.5_normal_s30 76.53 s

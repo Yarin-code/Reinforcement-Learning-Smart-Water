@@ -1,0 +1,87 @@
+{
+  "phase": "5",
+  "computed_utc": "2026-12-03T18:06:28+00:00",
+  "episode_table": {
+    "episodes": 13600,
+    "values_compared": 704000,
+    "max_abs_difference": 0.0,
+    "mismatches": 0,
+    "examples": [],
+    "duplicate_keys": 0,
+    "column_problems": 0,
+    "relative_tolerance": 1e-12
+  },
+  "trace_audit_summary": {
+    "episodes": 13600,
+    "daily_rows": 408000,
+    "problems": 0,
+    "exogenous_rows_compared": 384000,
+    "greedy_decisions_checked": 240000
+  },
+  "analysis_tables": {
+    "per_run_summary": {
+      "rows": 2040,
+      "sha256": "95df9fb4a50b0fc64e1470045904a1d2084db5fc5144f9018da0e974f35b0805",
+      "identical_second_computation": true
+    },
+    "baselines_summary": {
+      "rows": 1344,
+      "sha256": "4ee92b9f0c28bce1aa8c52fadbe2c1080ac826a662071596cf87516f72c10adb",
+      "identical_second_computation": true
+    },
+    "algorithm_summary": {
+      "rows": 408,
+      "sha256": "a9f1610b2beef48414892fe6a82c60a1369ef2e1def99224547ac2de311e74cc",
+      "identical_second_computation": true
+    },
+    "paired_comparisons": {
+      "rows": 936,
+      "sha256": "1db33060f2eb53531a1fc8100ea9e368274ad32de4d7e574818d6fd935ac677d",
+      "identical_second_computation": true
+    },
+    "paired_seed_differences": {
+      "rows": 187200,
+      "sha256": "91759075c2d2d01bb9d560a3687b27097aec5a49d630251959a472fd5293959a",
+      "identical_second_computation": true
+    },
+    "training_seed_groups": {
+      "rows": 1008,
+      "sha256": "3257fad5f7d48121d01070db3b9ce38556c0fc080002992e08f1d1133eade8b2",
+      "identical_second_computation": true
+    },
+    "safety_diagnostics": {
+      "rows": 576,
+      "sha256": "dcbad8931aa05f5355858cd33ceb2c8c90316401d9fa13357e826373f033d308",
+      "identical_second_computation": true
+    },
+    "coverage": {
+      "rows": 12,
+      "sha256": "f4a4f0cd077d4c204c978f1ccffbe2cd8aa1720c35cf00b206a8df14cf12103d",
+      "identical_second_computation": true
+    },
+    "hypothesis_tests": {
+      "rows": 56,
+      "sha256": "c946cdf7826bd0e0b094700e1deadb72c7ffb16c74c75bc88775ff33da61b7d3",
+      "identical_second_computation": true
+    }
+  },
+  "tables_written": [
+    "per_run_summary.csv",
+    "baselines_summary.csv",
+    "algorithm_summary.csv",
+    "paired_comparisons.csv",
+    "paired_seed_differences.csv.gz",
+    "training_seed_groups.csv",
+    "safety_diagnostics.csv",
+    "coverage.csv",
+    "hypothesis_tests.csv"
+  ],
+  "statistics": {
+    "z95": 1.96,
+    "bonferroni_family": 48,
+    "z_bonferroni": 3.2790242977180215,
+    "zero_tolerance_for_sign_shares": 1e-09,
+    "sd": "sample SD, ddof = 1",
+    "relative_tolerance_stored_vs_recomputed": 1e-12
+  }
+}

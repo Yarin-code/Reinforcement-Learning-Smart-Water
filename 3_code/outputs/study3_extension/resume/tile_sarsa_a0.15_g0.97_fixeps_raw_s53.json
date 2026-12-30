@@ -1,0 +1,19 @@
+{
+ "run": "tile_sarsa_a0.15_g0.97_fixeps_raw_s53",
+ "episodes_completed": 128000,
+ "snapshot": "tile_sarsa_a0.15_g0.97_e128000_fixeps_raw_s53",
+ "model_hash": "b8b9297deec7f8549f0dc26a",
+ "rng_state": {
+  "bit_generator": "PCG64",
+  "state": {
+   "state": 328129246306169077051870799988397349774,
+   "inc": 225642193180116550529615695599510342417
+  },
+  "has_uint32": 0,
+  "uinteger": 1551650292
+ },
+ "updates": 3840000,
+ "curve": "tile_sarsa_a0.15_g0.97_fixeps_raw_s53_curve_upto_128000.csv.gz",
+ "checkpoints": "tile_sarsa_a0.15_g0.97_fixeps_raw_s53_checkpoints_upto_128000.json",
+ "runtime_seconds_cumulative": 628.66
+}

@@ -1,0 +1,1 @@
+normal: perfect-foresight mean -3.671 over 200 seeds (186 s)

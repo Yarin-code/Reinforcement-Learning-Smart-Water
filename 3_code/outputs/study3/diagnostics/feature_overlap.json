@@ -1,0 +1,22 @@
+{
+ "observations": 1200,
+ "seeds": [
+  51000,
+  51019
+ ],
+ "rollout_policy": "balanced_full",
+ "consecutive_days_mean_shared_of_24": 8.195689655172414,
+ "perturbation_mean_shared_of_24": {
+  "available+10": 23.055,
+  "available+50": 19.565,
+  "available+200": 6.8975,
+  "soil_A+0.02": 23.345,
+  "health_A-0.05": 22.2525,
+  "day+1": 21.866666666666667
+ },
+ "random_pairs_same_tabular_state_mean_shared": 8.982456140350877,
+ "random_pairs_same_tabular_state_n": 57,
+ "random_pairs_same_tabular_state_share_identical_features": 0.03508771929824561,
+ "random_pairs_different_tabular_state_mean_shared": 0.4274549779136935,
+ "note": "design diagnostic only (no learning); identical tile features imply the same tabular state is not guaranteed, and vice versa"
+}

@@ -1,0 +1,9 @@
+{
+ "date": "2026-12-10",
+ "what": "Recomputation of the Phase 5 final evaluation with the 10 frozen models, the six baselines and the essential-only counterfactual, on the same test seeds 30000-30199 in all four scenarios. No model, setting or selection was changed: this checks reproducibility, it is not a new test.",
+ "command": "python -m smartwater.evaluate --scenario all --episodes 200 --seed-start 30000 --include-baselines --allow-test-seeds --models <the 10 frozen models> --out outputs/verification/phase5_recompute",
+ "result": "13,600 of 13,600 episodes match outputs/phase5/eval/episodes.csv exactly on all 55 shared metric columns (the 8 bookkeeping columns written only by final_experiments, e.g. run_id, are not produced by smartwater.evaluate).",
+ "saved_episodes_sha256": "3730cf3f21446e41e6a27509449bc6169d863169a1ae518cdc20caf85b5bec3a",
+ "recomputed_episodes_sha256": "84508a4194bb988253f0a66c91dd525d84a9a7bdc50650df7089e782839f6f13",
+ "note": "phase5_recompute/daily.csv.gz (42 MB) is a local by-product and need not be submitted."
+}

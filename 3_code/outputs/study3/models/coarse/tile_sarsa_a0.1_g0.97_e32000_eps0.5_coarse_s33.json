@@ -1,0 +1,197 @@
+{
+  "model_format": "study3-tile-sarsa-npz-v1",
+  "algorithm": "tile_sarsa",
+  "alpha_effective": 0.1,
+  "alpha_per_feature": 0.004166666666666667,
+  "gamma": 0.97,
+  "agent_seed": 33,
+  "n_actions": 15,
+  "n_features": 35112,
+  "n_active": 24,
+  "weights_shape": [
+    15,
+    35112
+  ],
+  "weights_dtype": "float64",
+  "feature_schema": {
+    "schema_version": "study3-tiles-v1",
+    "input_mode": "coarse",
+    "n_tilings": 8,
+    "odd_offsets": [
+      1,
+      3,
+      5,
+      7
+    ],
+    "offset_formula": "c_j = floor(round(B_j*u_j + ((t*odd_j) % 8)/8, 9)), coords 0..B_j",
+    "groups": [
+      {
+        "name": "G0",
+        "inputs": [
+          "available",
+          "soil_A",
+          "soil_B"
+        ],
+        "bins": [
+          6,
+          6,
+          6
+        ],
+        "offset": 0,
+        "size": 8232
+      },
+      {
+        "name": "G1",
+        "inputs": [
+          "available",
+          "health_A",
+          "health_B",
+          "day"
+        ],
+        "bins": [
+          6,
+          4,
+          4,
+          4
+        ],
+        "offset": 8232,
+        "size": 21000
+      },
+      {
+        "name": "G2",
+        "inputs": [
+          "available",
+          "optional_pressure",
+          "day"
+        ],
+        "bins": [
+          6,
+          6,
+          4
+        ],
+        "offset": 29232,
+        "size": 5880
+      }
+    ],
+    "weather_categories": [
+      "cool",
+      "normal",
+      "hot"
+    ],
+    "n_features": 35112,
+    "n_active": 24,
+    "normalisation": {
+      "available": "available / capacity (1200)",
+      "soil_health": "as is, [0, 1]",
+      "day": "day / 29 (terminal observation rejected)",
+      "optional_pressure": "(optional_A + optional_B) / 310 (config maximum)"
+    },
+    "bounds": {
+      "available": [
+        0.0,
+        1200.0
+      ],
+      "soil": [
+        0.0,
+        1.0
+      ],
+      "health": [
+        0.0,
+        1.0
+      ],
+      "day": [
+        0,
+        29
+      ],
+      "optional_pressure": [
+        0.0,
+        310.0
+      ],
+      "tolerance": 1e-06
+    },
+    "coarse_representatives": {
+      "available": [
+        175.0,
+        550.0,
+        975.0
+      ],
+      "soil": [
+        0.2,
+        0.575,
+        0.875
+      ],
+      "health": [
+        0.3,
+        0.8
+      ],
+      "optional_pressure": [
+        60.0,
+        215.0
+      ],
+      "day": [
+        4.5,
+        14.5,
+        23.0,
+        28.0
+      ]
+    }
+  },
+  "feature_schema_hash": "3823e3ddc8c5c9d9",
+  "updates": 960000,
+  "coverage": {
+    "features": 35112,
+    "features_visited": 1451,
+    "action_feature_pairs_updated": 20524,
+    "total_decisions": 960000,
+    "groups": [
+      {
+        "group": 0,
+        "features": 8232,
+        "features_visited": 488,
+        "action_feature_pairs_updated": 6688
+      },
+      {
+        "group": 1,
+        "features": 21000,
+        "features_visited": 644,
+        "action_feature_pairs_updated": 9232
+      },
+      {
+        "group": 2,
+        "features": 5880,
+        "features_visited": 319,
+        "action_feature_pairs_updated": 4604
+      }
+    ]
+  },
+  "model_hash": "cf4739e5ea18e53b204412a5",
+  "name": "tile_sarsa_a0.1_g0.97_e32000_eps0.5_coarse_s33",
+  "study": 3,
+  "role": "diagnostic_coarse_control",
+  "experiment": "study3-primary-normal",
+  "input_mode": "coarse",
+  "training_scenarios": [
+    "normal"
+  ],
+  "training_seed": 33,
+  "episodes": 32000,
+  "training_env_seeds": [
+    33000000,
+    33031999
+  ],
+  "epsilon_schedule": {
+    "start": 0.5,
+    "end": 0.05,
+    "decay_fraction": 0.8,
+    "decay_episodes": 25600
+  },
+  "reference_gamma": 0.97,
+  "config_label": "calibrated-K700",
+  "config_hash": "6c2c02aa8861c99e",
+  "config_source": "configs\\study3.json",
+  "source_hash": "897c1e03228c2230",
+  "protocol_sha256": "d9d1c30b5b0f46c452e914fe632fe1e3732e0ef8e59cb568e778fd2a15d535fc",
+  "git_commit": "499b9cef7444ba30ead0258434b88d456f20afb9-dirty",
+  "runtime_seconds": 132.91,
+  "checkpoint_callback_seconds": 6.35
+}

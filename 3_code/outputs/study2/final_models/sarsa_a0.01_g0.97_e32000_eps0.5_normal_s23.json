@@ -1,0 +1,43 @@
+{
+  "algorithm": "sarsa",
+  "alpha": 0.01,
+  "gamma": 0.97,
+  "agent_seed": 23,
+  "n_states": 2592,
+  "n_actions": 15,
+  "updates": 960000,
+  "coverage": {
+    "states_visited": 867,
+    "share_states_visited": 0.33449074074074076,
+    "state_action_pairs_visited": 7726,
+    "share_state_action_pairs_visited": 0.19871399176954732,
+    "share_pairs_visited_within_visited_states": 0.594079200307574,
+    "states_visited_at_least_30_times": 382,
+    "total_decisions": 960000
+  },
+  "name": "sarsa_a0.01_g0.97_e32000_eps0.5_normal_s23",
+  "study": 2,
+  "experiment": "primary-normal",
+  "training_scenarios": [
+    "normal"
+  ],
+  "training_seed": 23,
+  "episodes": 32000,
+  "training_env_seeds": [
+    23000000,
+    23031999
+  ],
+  "epsilon_schedule": {
+    "start": 0.5,
+    "end": 0.05,
+    "decay_fraction": 0.8,
+    "decay_episodes": 25600
+  },
+  "reference_gamma": 0.97,
+  "config_label": "calibrated-K700",
+  "config_hash": "13e553f5a383a2b9",
+  "config_source": "configs\\study2.json",
+  "config_overrides": [],
+  "git_commit": "unknown",
+  "runtime_seconds": 75.08
+}

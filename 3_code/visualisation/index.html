@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data:; style-src 'unsafe-inline'; script-src 'unsafe-inline'; connect-src 'none'; font-src 'none'; frame-src 'none'; form-action 'none'">
+<title>SmartWater Israel — Intelligent Water Management System</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<svg class="sprite" aria-hidden="true" focusable="false">
+  <symbol id="i-play" viewBox="0 0 24 24"><path d="M8 5.5v13l10.5-6.5z" fill="currentColor"/></symbol>
+  <symbol id="i-pause" viewBox="0 0 24 24"><path d="M7 5h3.6v14H7zm6.4 0H17v14h-3.6z" fill="currentColor"/></symbol>
+  <symbol id="i-restart" viewBox="0 0 24 24"><path d="M6 5h2.4v14H6zm3.6 7 8.4-6.5v13z" fill="currentColor"/></symbol>
+  <symbol id="i-prev" viewBox="0 0 24 24"><path d="M15.5 5.5 8.5 12l7 6.5z" fill="currentColor"/></symbol>
+  <symbol id="i-next" viewBox="0 0 24 24"><path d="M8.5 5.5 15.5 12l-7 6.5z" fill="currentColor"/></symbol>
+  <symbol id="i-end" viewBox="0 0 24 24"><path d="M15.6 5H18v14h-2.4zM6 5.5l8.4 6.5L6 18.5z" fill="currentColor"/></symbol>
+  <symbol id="i-fullscreen" viewBox="0 0 24 24"><path d="M4 9V4h5v2H6v3zm11-5h5v5h-2V6h-3zM4 15h2v3h3v2H4zm14 3v-3h2v5h-5v-2z" fill="currentColor"/></symbol>
+  <symbol id="i-drop" viewBox="0 0 24 24"><path d="M12 2.5S5 10.2 5 14.6A7 7 0 0 0 19 14.6C19 10.2 12 2.5 12 2.5z" fill="currentColor"/></symbol>
+  <symbol id="i-warning" viewBox="0 0 24 24"><path d="M12 2.8 1.6 21h20.8zm-1 6.2h2v6.2h-2zm0 7.6h2v2.1h-2z" fill="currentColor"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="m9.2 16.6-4.4-4.4L3.4 13.6l5.8 5.8L20.6 8 19.2 6.6z" fill="currentColor"/></symbol>
+  <symbol id="i-info" viewBox="0 0 24 24"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm1 15h-2v-6h2zm0-8h-2V7h2z" fill="currentColor"/></symbol>
+  <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4.6" fill="currentColor"/><g stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 1.8v2.6M12 19.6v2.6M1.8 12h2.6M19.6 12h2.6M4.8 4.8l1.8 1.8M17.4 17.4l1.8 1.8M4.8 19.2l1.8-1.8M17.4 6.6l1.8-1.8"/></g></symbol>
+  <symbol id="i-cloud" viewBox="0 0 24 24"><path d="M7 18.5a4.6 4.6 0 0 1-.6-9.2 6 6 0 0 1 11.4 1.6A3.9 3.9 0 0 1 17.5 18.5z" fill="currentColor"/></symbol>
+  <symbol id="i-cool" viewBox="0 0 24 24"><path d="M6.5 14.5a4 4 0 0 1-.4-8 5.3 5.3 0 0 1 10 1.4 3.4 3.4 0 0 1-.6 6.6z" fill="currentColor"/><g fill="currentColor"><circle cx="8" cy="18" r="1.3"/><circle cx="12" cy="20" r="1.3"/><circle cx="16" cy="18" r="1.3"/></g></symbol>
+  <symbol id="i-town" viewBox="0 0 24 24"><path d="M3 21V10l5-3v3l5-3v4h8v10zm3-2h2v-2H6zm0-4h2v-2H6zm5 4h2v-2h-2zm0-4h2v-2h-2zm5 4h2v-2h-2zm0-4h2v-2h-2z" fill="currentColor"/></symbol>
+  <symbol id="i-farm" viewBox="0 0 24 24"><path d="M12 21v-7.5M12 13.5c0-4 2.6-6.6 7-6.8-.2 4.3-2.9 6.8-7 6.8zm0 0C12 9.8 9.6 7.4 5.4 7.2c.2 4 2.6 6.3 6.6 6.3z" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/><path d="M4 21h16" stroke="currentColor" stroke-width="1.9"/></symbol>
+  <symbol id="i-brain" viewBox="0 0 24 24"><path d="M9 3.5a3 3 0 0 0-3 3 3 3 0 0 0-2.4 4.6A3.2 3.2 0 0 0 6 17a3 3 0 0 0 3 3.5V3.5zm6 0a3 3 0 0 1 3 3 3 3 0 0 1 2.4 4.6A3.2 3.2 0 0 1 18 17a3 3 0 0 1-3 3.5V3.5z" fill="none" stroke="currentColor" stroke-width="1.8"/></symbol>
+  <symbol id="i-rule" viewBox="0 0 24 24"><path d="M4 5h16M4 10h10M4 15h16M4 20h8" stroke="currentColor" stroke-width="2" stroke-linecap="round" fill="none"/></symbol>
+  <symbol id="i-close" viewBox="0 0 24 24"><path d="m6.4 5 5.6 5.6L17.6 5 19 6.4 13.4 12l5.6 5.6-1.4 1.4-5.6-5.6L6.4 19 5 17.6l5.6-5.6L5 6.4z" fill="currentColor"/></symbol>
+  <symbol id="i-logo" viewBox="0 0 48 48"><defs><linearGradient id="lg-logo" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#38BDF8"/><stop offset="1" stop-color="#0284C7"/></linearGradient></defs><path d="M24 4S10 19.5 10 28.4a14 14 0 0 0 28 0C38 19.5 24 4 24 4z" fill="url(#lg-logo)"/><path d="M16.5 30.5c1.2 3.6 4.2 6 7.9 6.3" fill="none" stroke="#F1F5F9" stroke-width="2.6" stroke-linecap="round" opacity=".85"/><circle cx="31.5" cy="17.5" r="3" fill="#16A34A"/><path d="M31.5 20.5v6" stroke="#16A34A" stroke-width="2.2"/></symbol>
+</svg>
+
+<div id="app" class="app">
+  <header class="topbar">
+    <div class="brand">
+      <svg class="brand-logo" aria-hidden="true"><use href="#i-logo"/></svg>
+      <div class="brand-text">
+        <h1>SmartWater Israel <span class="brand-sep">—</span> <span class="brand-sub">Intelligent Water Management System</span></h1>
+        <div class="replay-line"><span class="badge-replay"><span class="rec-dot" aria-hidden="true"></span>REPLAY</span><span class="replay-text">Recorded simulation replay — no live training or evaluation.</span></div>
+      </div>
+    </div>
+    <div class="controls" role="group" aria-label="Episode selection">
+      <label class="ctl"><span>Scenario</span><select id="sel-scenario"></select></label>
+      <label class="ctl"><span>Policy</span><select id="sel-policy"></select></label>
+      <label class="ctl"><span>Evaluation seed</span><select id="sel-seed"></select></label>
+      <label class="ctl"><span>Training seed</span><select id="sel-ts"></select></label>
+      <button id="btn-fullscreen" class="icon-btn" type="button" title="Fullscreen (F)" aria-label="Toggle fullscreen"><svg><use href="#i-fullscreen"/></svg></button>
+    </div>
+  </header>
+
+  <nav class="tabs" role="tablist" aria-label="Views">
+    <button class="tab" role="tab" id="tabbtn-overview" data-tab="overview" aria-controls="tab-overview"><kbd>1</kbd>Overview</button>
+    <button class="tab" role="tab" id="tabbtn-compare" data-tab="compare" aria-controls="tab-compare"><kbd>2</kbd>Policy Comparison</button>
+    <button class="tab" role="tab" id="tabbtn-inspector" data-tab="inspector" aria-controls="tab-inspector"><kbd>3</kbd>Decision Inspector</button>
+    <button class="tab" role="tab" id="tabbtn-research" data-tab="research" aria-controls="tab-research"><kbd>4</kbd>Research Results</button>
+    <div class="tab-identity" id="identity-line" aria-live="polite"></div>
+  </nav>
+
+  <main class="main">
+    <section id="tab-overview" class="panel" role="tabpanel" aria-labelledby="tabbtn-overview">
+      <div class="kpis" id="kpis"></div>
+      <div class="overview-grid">
+        <div class="card network-card">
+          <div class="card-head"><h2>Water Distribution Network</h2><div class="card-note" id="ov-network-note"></div></div>
+          <div class="network-host" id="ov-network"></div>
+        </div>
+        <aside class="side">
+          <div class="card" id="ov-day"></div>
+          <div class="card chart-card"><div class="chart-title">Reservoir storage <span class="tp">end of day</span></div><div class="chart" id="ov-chart-storage"></div></div>
+          <div class="card chart-card"><div class="chart-title">Mean crop health <span class="tp">end of day, 0–1</span></div><div class="chart" id="ov-chart-health"></div></div>
+          <div class="card chart-card"><div class="chart-title">Cumulative discounted return <span class="tp">G<sub>t</sub>, γ<sub>ref</sub> = 0.97</span></div><div class="chart" id="ov-chart-return"></div></div>
+        </aside>
+      </div>
+    </section>
+
+    <section id="tab-compare" class="panel" role="tabpanel" aria-labelledby="tabbtn-compare" hidden>
+      <div class="compare-bar card">
+        <div class="cmp-side cmp-left" id="cmp-left-id"></div>
+        <div class="cmp-shared" id="cmp-shared"></div>
+        <div class="cmp-side cmp-right">
+          <label class="ctl"><span>Right policy</span><select id="sel-cmp-policy"></select></label>
+          <label class="ctl"><span>Right training seed</span><select id="sel-cmp-ts"></select></label>
+          <div id="cmp-right-id"></div>
+        </div>
+      </div>
+      <div class="cmp-disclosure" id="cmp-disclosure" hidden></div>
+      <div class="compare-grid">
+        <div class="card"><div class="side-label" id="cmp-left-label"></div><div class="network-host compact" id="cmp-network-left"></div></div>
+        <div class="card"><div class="side-label" id="cmp-right-label"></div><div class="network-host compact" id="cmp-network-right"></div></div>
+      </div>
+      <div class="compare-bottom">
+        <div class="card"><h2>Comparison on the current day</h2><div id="cmp-table"></div></div>
+        <div class="card cmp-charts">
+          <div class="chart-title">Cumulative discounted return <span class="tp">G<sub>t</sub>, γ<sub>ref</sub> = 0.97</span></div><div class="chart" id="cmp-chart-return"></div>
+          <div class="chart-title">Reservoir storage <span class="tp">end of day</span></div><div class="chart" id="cmp-chart-storage"></div>
+          <div class="cmp-notes" id="cmp-notes"></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="tab-inspector" class="panel" role="tabpanel" aria-labelledby="tabbtn-inspector" hidden>
+      <div class="pipeline" id="insp-pipeline"></div>
+      <div class="inspector-bottom">
+        <div class="card"><h2>Reward breakdown <span class="tp" id="insp-reward-tp"></span></h2><div id="insp-reward"></div></div>
+        <div class="card"><h2>Coverage and limits of this view</h2><div id="insp-coverage"></div></div>
+      </div>
+    </section>
+
+    <section id="tab-research" class="panel" role="tabpanel" aria-labelledby="tabbtn-research" hidden>
+      <div class="research-head card" id="res-head"></div>
+      <div class="research-grid" id="res-grid"></div>
+      <div class="research-lower">
+        <div class="card"><h2>Paired comparisons with the baselines <span class="tp">discounted return, D = algorithm − baseline</span></h2><div id="res-paired"></div></div>
+        <div class="card"><h2>Research conclusions</h2><div id="res-conclusions"></div></div>
+      </div>
+      <div class="card"><h2>Phase 6A figures <span class="tp">approved figures, unchanged; click to enlarge</span></h2><div class="gallery" id="res-gallery"></div></div>
+    </section>
+  </main>
+
+  <footer class="playbar" id="playbar" role="group" aria-label="Playback">
+    <div class="pb-buttons">
+      <button class="icon-btn" id="btn-restart" type="button" title="Restart (Home)" aria-label="Restart"><svg><use href="#i-restart"/></svg></button>
+      <button class="icon-btn" id="btn-prev" type="button" title="Previous day (←)" aria-label="Previous day"><svg><use href="#i-prev"/></svg></button>
+      <button class="icon-btn play" id="btn-play" type="button" title="Play / pause (Space)" aria-label="Play"><svg><use href="#i-play"/></svg></button>
+      <button class="icon-btn" id="btn-next" type="button" title="Next day (→)" aria-label="Next day"><svg><use href="#i-next"/></svg></button>
+      <button class="icon-btn" id="btn-end" type="button" title="Last day (End)" aria-label="Last day"><svg><use href="#i-end"/></svg></button>
+    </div>
+    <div class="pb-timeline">
+      <div class="pb-day" id="pb-day" aria-live="polite"></div>
+      <input type="range" id="day-slider" min="1" max="30" step="1" value="1" aria-label="Day">
+      <div class="pb-ticks" id="pb-ticks" aria-hidden="true"></div>
+    </div>
+    <div class="pb-speed" role="group" aria-label="Playback speed">
+      <span class="pb-label">Speed</span>
+      <button type="button" class="speed" data-speed="0.5">×0.5</button>
+      <button type="button" class="speed" data-speed="1">×1</button>
+      <button type="button" class="speed" data-speed="2">×2</button>
+      <button type="button" class="speed" data-speed="4">×4</button>
+    </div>
+    <div class="pb-status" id="pb-status"></div>
+  </footer>
+</div>
+
+<div id="lightbox" class="lightbox" hidden role="dialog" aria-modal="true" aria-labelledby="lb-title">
+  <div class="lb-top"><div><div id="lb-title" class="lb-title"></div><div id="lb-meta" class="lb-meta"></div></div>
+    <div class="lb-actions"><button type="button" class="icon-btn" id="lb-prev" aria-label="Previous figure"><svg><use href="#i-prev"/></svg></button><button type="button" class="icon-btn" id="lb-next" aria-label="Next figure"><svg><use href="#i-next"/></svg></button><button type="button" class="icon-btn" id="lb-close" aria-label="Close"><svg><use href="#i-close"/></svg></button></div></div>
+  <div class="lb-body" id="lb-body"><img id="lb-img" alt=""></div>
+  <div class="lb-hint">Click the figure to switch between fit and full size · ← → previous / next · Esc closes</div>
+</div>
+<div id="tooltip" class="tooltip" hidden></div>
+<pre id="selftest-output" hidden></pre>
+
+<script id="replay-data" type="application/json"></script>
+<script id="figure-data" type="application/json"></script>
+<script src="app.js"></script>
+</body>
+</html>

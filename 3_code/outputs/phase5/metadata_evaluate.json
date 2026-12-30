@@ -1,0 +1,57 @@
+{
+  "phase": "5",
+  "stage": "evaluate",
+  "started_utc": "2026-12-03T18:04:01+00:00",
+  "finished_utc": "2026-12-03T18:05:14+00:00",
+  "wall_seconds": 72.9,
+  "command": "python -m smartwater.final_experiments --stage evaluate --allow-test-seeds",
+  "source_hash": "893a51897ad6645f",
+  "config_hash": "b5d69a7a56654f39",
+  "versions": {
+    "python": "3.13.0",
+    "numpy": "2.4.3",
+    "matplotlib": "3.11.2",
+    "pytest": "9.2.0",
+    "platform": "Windows-10-10.0.19045-SP0"
+  },
+  "seed_mode": "test",
+  "seeds": [
+    30000,
+    30199
+  ],
+  "n_seeds": 200,
+  "scenarios": [
+    "normal",
+    "drought",
+    "heatwave",
+    "urban_demand_spike"
+  ],
+  "policies": [
+    "balanced_full",
+    "balanced_conservative",
+    "urban_full",
+    "random_policy",
+    "heuristic_rule",
+    "myopic_greedy",
+    "qlearning_a0.01_g0.9_s11_e8000_normal",
+    "qlearning_a0.01_g0.9_s12_e8000_normal",
+    "qlearning_a0.01_g0.9_s13_e8000_normal",
+    "qlearning_a0.01_g0.9_s14_e8000_normal",
+    "qlearning_a0.01_g0.9_s15_e8000_normal",
+    "sarsa_a0.01_g0.97_s11_e8000_normal",
+    "sarsa_a0.01_g0.97_s12_e8000_normal",
+    "sarsa_a0.01_g0.97_s13_e8000_normal",
+    "sarsa_a0.01_g0.97_s14_e8000_normal",
+    "sarsa_a0.01_g0.97_s15_e8000_normal",
+    "essential_only_counterfactual"
+  ],
+  "episodes": 13600,
+  "episodes_by_kind": {
+    "counterfactual": 800,
+    "baseline": 4800,
+    "rl": 8000
+  },
+  "daily_rows": 408000,
+  "q_unchanged_by_evaluation": true,
+  "frozen_utc": "2026-12-03T18:03:55+00:00"
+}

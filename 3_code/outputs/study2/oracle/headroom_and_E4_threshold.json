@@ -1,0 +1,48 @@
+{
+ "E4_threshold_drought": 0.1935498335770502,
+ "rule": "10% of (perfect-foresight mean - best drought baseline mean) on validation seeds 21000-21199",
+ "headroom": {
+  "normal": {
+   "best_baseline": "urban_full",
+   "best_baseline_mean": -4.053631134678639,
+   "perfect_foresight_mean": -3.670987269520928,
+   "gap_D": 0.3826438651577107,
+   "gap_SE": 0.051189298175825085,
+   "beam_at_least_best_baseline_on_seeds": 151,
+   "study1_sarsa_share_of_gap": -1.1549985261911506,
+   "study1_qlearning_share_of_gap": -1.1339272110818266
+  },
+  "drought": {
+   "best_baseline": "myopic_greedy",
+   "best_baseline_mean": -19.97278893416589,
+   "perfect_foresight_mean": -18.037290598395387,
+   "gap_D": 1.9354983357705018,
+   "gap_SE": 0.14021142714261595,
+   "beam_at_least_best_baseline_on_seeds": 154,
+   "study1_sarsa_share_of_gap": 0.09539036381353568,
+   "study1_qlearning_share_of_gap": 0.01868323929122263
+  },
+  "heatwave": {
+   "best_baseline": "urban_full",
+   "best_baseline_mean": -54.155663441209384,
+   "perfect_foresight_mean": -54.038354023621295,
+   "gap_D": 0.11730941758808938,
+   "gap_SE": 0.007104227298775851,
+   "beam_at_least_best_baseline_on_seeds": 183,
+   "study1_sarsa_share_of_gap": -27.389996866111193,
+   "study1_qlearning_share_of_gap": -30.262705562319713
+  },
+  "urban_demand_spike": {
+   "best_baseline": "heuristic_rule",
+   "best_baseline_mean": -10.136992869353271,
+   "perfect_foresight_mean": -9.464577777067927,
+   "gap_D": 0.6724150922853457,
+   "gap_SE": 0.04876573863512823,
+   "beam_at_least_best_baseline_on_seeds": 124,
+   "study1_sarsa_share_of_gap": -1.521470540061595,
+   "study1_qlearning_share_of_gap": -2.0369403103026693
+  }
+ },
+ "recorded_utc": "2026-12-10T14:08:21+00:00",
+ "note": "recorded before the Study 2 test seeds were used"
+}

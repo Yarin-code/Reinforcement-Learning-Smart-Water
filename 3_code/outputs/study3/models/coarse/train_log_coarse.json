@@ -1,0 +1,129 @@
+[
+ {
+  "stage": "coarse",
+  "workers": 3,
+  "wall_seconds": 140.5,
+  "results": [
+   {
+    "name": "tile_sarsa_a0.1_g0.97_e32000_eps0.5_coarse_s31",
+    "kind": "tile_coarse",
+    "alpha": 0.1,
+    "seed": 31,
+    "episodes": 32000,
+    "status": "trained",
+    "runtime_seconds": 131.98,
+    "peak_traced_memory_mb": null,
+    "last_episodes_mean_behaviour_return": -5.472254366347953,
+    "last_episodes_mean_abs_td": 1.3279018484593164,
+    "max_abs_weight": 0.9102650248231187,
+    "coverage": {
+     "features": 35112,
+     "features_visited": 1451,
+     "action_feature_pairs_updated": 20453,
+     "total_decisions": 960000,
+     "groups": [
+      {
+       "group": 0,
+       "features": 8232,
+       "features_visited": 488,
+       "action_feature_pairs_updated": 6616
+      },
+      {
+       "group": 1,
+       "features": 21000,
+       "features_visited": 644,
+       "action_feature_pairs_updated": 9244
+      },
+      {
+       "group": 2,
+       "features": 5880,
+       "features_visited": 319,
+       "action_feature_pairs_updated": 4593
+      }
+     ]
+    },
+    "model_hash": "711ffc4d828f90af3c50eee9"
+   },
+   {
+    "name": "tile_sarsa_a0.1_g0.97_e32000_eps0.5_coarse_s32",
+    "kind": "tile_coarse",
+    "alpha": 0.1,
+    "seed": 32,
+    "episodes": 32000,
+    "status": "trained",
+    "runtime_seconds": 133.57,
+    "peak_traced_memory_mb": null,
+    "last_episodes_mean_behaviour_return": -5.226705221559995,
+    "last_episodes_mean_abs_td": 1.2841274404308518,
+    "max_abs_weight": 0.9146945157680851,
+    "coverage": {
+     "features": 35112,
+     "features_visited": 1451,
+     "action_feature_pairs_updated": 20390,
+     "total_decisions": 960000,
+     "groups": [
+      {
+       "group": 0,
+       "features": 8232,
+       "features_visited": 488,
+       "action_feature_pairs_updated": 6608
+      },
+      {
+       "group": 1,
+       "features": 21000,
+       "features_visited": 644,
+       "action_feature_pairs_updated": 9231
+      },
+      {
+       "group": 2,
+       "features": 5880,
+       "features_visited": 319,
+       "action_feature_pairs_updated": 4551
+      }
+     ]
+    },
+    "model_hash": "2615257fef3fc00c5b56fab2"
+   },
+   {
+    "name": "tile_sarsa_a0.1_g0.97_e32000_eps0.5_coarse_s33",
+    "kind": "tile_coarse",
+    "alpha": 0.1,
+    "seed": 33,
+    "episodes": 32000,
+    "status": "trained",
+    "runtime_seconds": 132.91,
+    "peak_traced_memory_mb": null,
+    "last_episodes_mean_behaviour_return": -5.486532128358554,
+    "last_episodes_mean_abs_td": 1.3399546137123626,
+    "max_abs_weight": 0.994318353043089,
+    "coverage": {
+     "features": 35112,
+     "features_visited": 1451,
+     "action_feature_pairs_updated": 20524,
+     "total_decisions": 960000,
+     "groups": [
+      {
+       "group": 0,
+       "features": 8232,
+       "features_visited": 488,
+       "action_feature_pairs_updated": 6688
+      },
+      {
+       "group": 1,
+       "features": 21000,
+       "features_visited": 644,
+       "action_feature_pairs_updated": 9232
+      },
+      {
+       "group": 2,
+       "features": 5880,
+       "features_visited": 319,
+       "action_feature_pairs_updated": 4604
+      }
+     ]
+    },
+    "model_hash": "cf4739e5ea18e53b204412a5"
+   }
+  ]
+ }
+]

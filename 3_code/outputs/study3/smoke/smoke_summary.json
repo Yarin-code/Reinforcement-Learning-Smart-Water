@@ -1,0 +1,138 @@
+{
+ "purpose": "smoke run only (not selection): tile SARSA 500 episodes, seed 31, alpha_eff 0.05; matched tabular",
+ "checks": [
+  {
+   "model": "tile_sarsa_a0.05_g0.97_e500_eps0.5_raw_s31",
+   "hash": "56845f747b552572658bb684",
+   "hash_retrained": "56845f747b552572658bb684",
+   "reproducible": true,
+   "runtime_seconds_traced": 7.64,
+   "runtime_seconds_untraced": 1.91,
+   "peak_traced_memory_mb": 14.5,
+   "last_100_mean_abs_td": 0.5719339555961555,
+   "max_abs_weight_or_q": 0.2936026280354535,
+   "hash_before_eval": "56845f747b552572658bb684",
+   "hash_after_eval": "56845f747b552572658bb684",
+   "eval_unchanged": true
+  },
+  {
+   "model": "sarsa_a0.01_g0.97_e500_eps0.5_normal_s31",
+   "hash": "fcca1456012df3ed77f41c57",
+   "hash_retrained": "fcca1456012df3ed77f41c57",
+   "reproducible": true,
+   "runtime_seconds_traced": 6.5,
+   "runtime_seconds_untraced": 1.19,
+   "peak_traced_memory_mb": 2.5,
+   "last_100_mean_abs_td": 0.5591503564914176,
+   "max_abs_weight_or_q": 1.9984212222400963,
+   "hash_before_eval": "fcca1456012df3ed77f41c57",
+   "hash_after_eval": "fcca1456012df3ed77f41c57",
+   "eval_unchanged": true
+  }
+ ],
+ "all_reproducible": true,
+ "evaluation_never_changed_a_model": true,
+ "tile_coverage": {
+  "features": 35112,
+  "features_visited": 5748,
+  "action_feature_pairs_updated": 38438,
+  "total_decisions": 15000,
+  "groups": [
+   {
+    "group": 0,
+    "features": 8232,
+    "features_visited": 1921,
+    "action_feature_pairs_updated": 12556
+   },
+   {
+    "group": 1,
+    "features": 21000,
+    "features_visited": 2851,
+    "action_feature_pairs_updated": 15666
+   },
+   {
+    "group": 2,
+    "features": 5880,
+    "features_visited": 976,
+    "action_feature_pairs_updated": 10216
+   }
+  ]
+ },
+ "tile_alpha_effective": 0.05,
+ "tile_alpha_per_feature": 0.0020833333333333333,
+ "development_seeds": [
+  51000,
+  51099
+ ],
+ "action_counts": {
+  "sarsa_a0.01_g0.97_e500_eps0.5_normal_s31|normal": {
+   "0": 229,
+   "1": 57,
+   "2": 26,
+   "3": 209,
+   "4": 179,
+   "5": 48,
+   "6": 353,
+   "7": 95,
+   "8": 392,
+   "9": 327,
+   "10": 160,
+   "11": 317,
+   "12": 211,
+   "13": 348,
+   "14": 49
+  },
+  "sarsa_a0.01_g0.97_e500_eps0.5_normal_s31|drought": {
+   "0": 113,
+   "1": 65,
+   "2": 133,
+   "3": 181,
+   "4": 124,
+   "5": 119,
+   "6": 288,
+   "7": 136,
+   "8": 389,
+   "9": 237,
+   "10": 164,
+   "11": 450,
+   "12": 162,
+   "13": 365,
+   "14": 74
+  },
+  "tile_sarsa_a0.05_g0.97_e500_eps0.5_raw_s31|normal": {
+   "0": 638,
+   "1": 57,
+   "2": 33,
+   "3": 71,
+   "4": 84,
+   "5": 169,
+   "6": 227,
+   "7": 27,
+   "8": 558,
+   "9": 92,
+   "10": 79,
+   "11": 311,
+   "12": 549,
+   "13": 77,
+   "14": 28
+  },
+  "tile_sarsa_a0.05_g0.97_e500_eps0.5_raw_s31|drought": {
+   "0": 234,
+   "1": 125,
+   "2": 77,
+   "3": 145,
+   "4": 99,
+   "5": 179,
+   "6": 385,
+   "7": 88,
+   "8": 366,
+   "9": 114,
+   "10": 87,
+   "11": 397,
+   "12": 584,
+   "13": 81,
+   "14": 39
+  }
+ },
+ "note": "no invariant violation occurred (WaterEnv checks every day and raises); all weights finite"
+}

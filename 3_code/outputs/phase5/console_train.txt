@@ -1,0 +1,6 @@
+Phase 5 stage 'train'
+  [1/4] qlearning_a0.01_g0.9_s14_e8000_normal    ok     19.41 s, 706 states
+  [2/4] qlearning_a0.01_g0.9_s15_e8000_normal    ok     19.42 s, 703 states
+  [3/4] sarsa_a0.01_g0.97_s14_e8000_normal       ok     18.98 s, 713 states
+  [4/4] sarsa_a0.01_g0.97_s15_e8000_normal       ok     19.39 s, 732 states
+outputs in outputs/phase5

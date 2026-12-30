@@ -1,0 +1,71 @@
+[
+ {
+  "stage": "smoke",
+  "workers": 2,
+  "wall_seconds": 2.3,
+  "results": [
+   {
+    "name": "tile_sarsa_a0.05_g0.97_e500_eps0.5_raw_s31",
+    "kind": "tile",
+    "alpha": 0.05,
+    "seed": 31,
+    "episodes": 500,
+    "status": "trained",
+    "runtime_seconds": 1.91,
+    "peak_traced_memory_mb": null,
+    "last_episodes_mean_behaviour_return": -6.577968346447106,
+    "last_episodes_mean_abs_td": 0.5719339555961555,
+    "max_abs_weight": 0.2936026280354535,
+    "coverage": {
+     "features": 35112,
+     "features_visited": 5748,
+     "action_feature_pairs_updated": 38438,
+     "total_decisions": 15000,
+     "groups": [
+      {
+       "group": 0,
+       "features": 8232,
+       "features_visited": 1921,
+       "action_feature_pairs_updated": 12556
+      },
+      {
+       "group": 1,
+       "features": 21000,
+       "features_visited": 2851,
+       "action_feature_pairs_updated": 15666
+      },
+      {
+       "group": 2,
+       "features": 5880,
+       "features_visited": 976,
+       "action_feature_pairs_updated": 10216
+      }
+     ]
+    },
+    "model_hash": "56845f747b552572658bb684"
+   },
+   {
+    "name": "sarsa_a0.01_g0.97_e500_eps0.5_normal_s31",
+    "kind": "tabular",
+    "alpha": 0.01,
+    "seed": 31,
+    "episodes": 500,
+    "status": "trained",
+    "runtime_seconds": 1.19,
+    "peak_traced_memory_mb": null,
+    "last_episodes_mean_behaviour_return": -6.814132380356034,
+    "last_episodes_mean_abs_td": 0.5591503564914176,
+    "q_abs_max": 1.9984212222400963,
+    "coverage": {
+     "states_visited": 380,
+     "share_states_visited": 0.14660493827160495,
+     "state_action_pairs_visited": 2322,
+     "share_state_action_pairs_visited": 0.059722222222222225,
+     "share_pairs_visited_within_visited_states": 0.4073684210526316,
+     "states_visited_at_least_30_times": 67,
+     "total_decisions": 15000
+    }
+   }
+  ]
+ }
+]

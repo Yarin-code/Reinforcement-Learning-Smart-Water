@@ -1,0 +1,15 @@
+{
+ "zip_sha256": "c4914296a31bb5db3c0822587b132b954026de063f59ac3344538ab7658a06c7",
+ "identical": 261,
+ "changed": [
+  [
+   "CHANGED",
+   "SmartWater_Submission/3_code/docs/README.md"
+  ],
+  [
+   "CHANGED",
+   "SmartWater_Submission/3_code/smartwater/cli.py"
+  ]
+ ],
+ "missing": 0
+}

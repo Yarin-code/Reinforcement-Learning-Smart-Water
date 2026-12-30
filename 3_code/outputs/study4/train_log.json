@@ -1,0 +1,636 @@
+{
+ "workers": 10,
+ "wall_seconds": 6108.7,
+ "results": [
+  {
+   "name": "all_but_tiles__drought__s71",
+   "status": "trained",
+   "seconds": 877.3,
+   "model_hash": "751726f6e35e944ecb7e3b41"
+  },
+  {
+   "name": "all_but_tiles__drought__s72",
+   "status": "trained",
+   "seconds": 877.6,
+   "model_hash": "6e0d369c7459ddcb1fc32c15"
+  },
+  {
+   "name": "all_but_tiles__drought__s73",
+   "status": "trained",
+   "seconds": 831.4,
+   "model_hash": "7da80bbea90bf37dcc968c40"
+  },
+  {
+   "name": "all_but_tiles__drought__s74",
+   "status": "trained",
+   "seconds": 826.8,
+   "model_hash": "120bb414f02a3eb2bdab6596"
+  },
+  {
+   "name": "all_but_tiles__drought__s75",
+   "status": "trained",
+   "seconds": 835.4,
+   "model_hash": "91ab690f459e4b69d4c3957d"
+  },
+  {
+   "name": "all_but_tiles__heatwave__s71",
+   "status": "trained",
+   "seconds": 871.3,
+   "model_hash": "9509aa40f4f7bf0255fad79f"
+  },
+  {
+   "name": "all_but_tiles__heatwave__s72",
+   "status": "trained",
+   "seconds": 871.4,
+   "model_hash": "14f597de2d7c5d9c277d68db"
+  },
+  {
+   "name": "all_but_tiles__heatwave__s73",
+   "status": "trained",
+   "seconds": 812.3,
+   "model_hash": "03bcf12c3b35ccef92216753"
+  },
+  {
+   "name": "all_but_tiles__heatwave__s74",
+   "status": "trained",
+   "seconds": 818.1,
+   "model_hash": "6e99f5ac69bcdd965d9e62d7"
+  },
+  {
+   "name": "all_but_tiles__heatwave__s75",
+   "status": "trained",
+   "seconds": 827.7,
+   "model_hash": "333926fb52cc7f8d8c584651"
+  },
+  {
+   "name": "all_but_tiles__urban_demand_spike__s71",
+   "status": "trained",
+   "seconds": 875.3,
+   "model_hash": "9f8e0f79bfab7d05947ccdea"
+  },
+  {
+   "name": "all_but_tiles__urban_demand_spike__s72",
+   "status": "trained",
+   "seconds": 880.5,
+   "model_hash": "428de325c0385abc7ca17ad9"
+  },
+  {
+   "name": "all_but_tiles__urban_demand_spike__s73",
+   "status": "trained",
+   "seconds": 829.9,
+   "model_hash": "4dd03586ee116fec091906ae"
+  },
+  {
+   "name": "all_but_tiles__urban_demand_spike__s74",
+   "status": "trained",
+   "seconds": 832.5,
+   "model_hash": "9c8a55886e41bf50971f191f"
+  },
+  {
+   "name": "all_but_tiles__urban_demand_spike__s75",
+   "status": "trained",
+   "seconds": 836.9,
+   "model_hash": "a76f6f91b3ec3356e6ed774c"
+  },
+  {
+   "name": "longer__normal__s71",
+   "status": "trained",
+   "seconds": 894.5,
+   "model_hash": "0dda43d22c5c7b0a87b29ac6"
+  },
+  {
+   "name": "longer__normal__s72",
+   "status": "trained",
+   "seconds": 887.5,
+   "model_hash": "705bfa5a7c3f0ccebf103627"
+  },
+  {
+   "name": "longer__normal__s73",
+   "status": "trained",
+   "seconds": 830.2,
+   "model_hash": "f56c2887804f34a0b957768b"
+  },
+  {
+   "name": "longer__normal__s74",
+   "status": "trained",
+   "seconds": 831.8,
+   "model_hash": "345fc59379fc8f18ec14b859"
+  },
+  {
+   "name": "longer__normal__s75",
+   "status": "trained",
+   "seconds": 840.6,
+   "model_hash": "78b1b1ab1c3c1585a3836a8e"
+  },
+  {
+   "name": "longer_decreasing__normal__s71",
+   "status": "trained",
+   "seconds": 874.1,
+   "model_hash": "5ccc4e63e155a7c2a8973e13"
+  },
+  {
+   "name": "longer_decreasing__normal__s72",
+   "status": "trained",
+   "seconds": 880.4,
+   "model_hash": "30ee2a18faf6e95222e77ffc"
+  },
+  {
+   "name": "longer_decreasing__normal__s73",
+   "status": "trained",
+   "seconds": 828.5,
+   "model_hash": "e1dc8f11c0a1c2c890adf783"
+  },
+  {
+   "name": "longer_decreasing__normal__s74",
+   "status": "trained",
+   "seconds": 829.2,
+   "model_hash": "b694aa39dce03ba92b1768fc"
+  },
+  {
+   "name": "longer_decreasing__normal__s75",
+   "status": "trained",
+   "seconds": 840.0,
+   "model_hash": "43235d03906321912155b47c"
+  },
+  {
+   "name": "own_scenario__drought__s71",
+   "status": "trained",
+   "seconds": 103.3,
+   "model_hash": "a2d4ac3a662f313802f556a9"
+  },
+  {
+   "name": "own_scenario__drought__s72",
+   "status": "trained",
+   "seconds": 106.0,
+   "model_hash": "9636f0205631e0673c6e6c32"
+  },
+  {
+   "name": "own_scenario__drought__s73",
+   "status": "trained",
+   "seconds": 107.5,
+   "model_hash": "2a32cfa3a094b8829827f033"
+  },
+  {
+   "name": "own_scenario__drought__s74",
+   "status": "trained",
+   "seconds": 106.9,
+   "model_hash": "6bed78f8b3e077f60bf5586c"
+  },
+  {
+   "name": "own_scenario__drought__s75",
+   "status": "trained",
+   "seconds": 105.4,
+   "model_hash": "a46b7f395b167c2528ec77ba"
+  },
+  {
+   "name": "own_scenario__drought__s76",
+   "status": "trained",
+   "seconds": 104.2,
+   "model_hash": "c302629f148693f80caf79c1"
+  },
+  {
+   "name": "own_scenario__drought__s77",
+   "status": "trained",
+   "seconds": 107.7,
+   "model_hash": "feb53e32b0f9a63d2c66c76d"
+  },
+  {
+   "name": "own_scenario__drought__s78",
+   "status": "trained",
+   "seconds": 105.6,
+   "model_hash": "61aad12cf49b8386cc2f7c09"
+  },
+  {
+   "name": "own_scenario__drought__s79",
+   "status": "trained",
+   "seconds": 103.6,
+   "model_hash": "3a62553c61002417f3df1cbe"
+  },
+  {
+   "name": "own_scenario__drought__s80",
+   "status": "trained",
+   "seconds": 98.1,
+   "model_hash": "6036fafebbb70bc4dc920265"
+  },
+  {
+   "name": "own_scenario__heatwave__s71",
+   "status": "trained",
+   "seconds": 101.0,
+   "model_hash": "67aeac31ff442d821acbc0bd"
+  },
+  {
+   "name": "own_scenario__heatwave__s72",
+   "status": "trained",
+   "seconds": 104.7,
+   "model_hash": "92b1b65b440edf21ec61545e"
+  },
+  {
+   "name": "own_scenario__heatwave__s73",
+   "status": "trained",
+   "seconds": 105.0,
+   "model_hash": "2cacc092f21e27b0cb4426be"
+  },
+  {
+   "name": "own_scenario__heatwave__s74",
+   "status": "trained",
+   "seconds": 104.4,
+   "model_hash": "527b1512596462cb87435964"
+  },
+  {
+   "name": "own_scenario__heatwave__s75",
+   "status": "trained",
+   "seconds": 104.4,
+   "model_hash": "f5145f0815506e49c2ec9c7d"
+  },
+  {
+   "name": "own_scenario__heatwave__s76",
+   "status": "trained",
+   "seconds": 103.1,
+   "model_hash": "04a1afe3b5025f48f3eab383"
+  },
+  {
+   "name": "own_scenario__heatwave__s77",
+   "status": "trained",
+   "seconds": 105.3,
+   "model_hash": "1b5c7382fe7b43d152c19213"
+  },
+  {
+   "name": "own_scenario__heatwave__s78",
+   "status": "trained",
+   "seconds": 100.7,
+   "model_hash": "7634b29d0c684ead374987a6"
+  },
+  {
+   "name": "own_scenario__heatwave__s79",
+   "status": "trained",
+   "seconds": 101.5,
+   "model_hash": "a98a103d4ca710c35f425a4e"
+  },
+  {
+   "name": "own_scenario__heatwave__s80",
+   "status": "trained",
+   "seconds": 96.4,
+   "model_hash": "724453c45c9e0d3990f8f8c9"
+  },
+  {
+   "name": "own_scenario__urban_demand_spike__s71",
+   "status": "trained",
+   "seconds": 103.4,
+   "model_hash": "ec0a5bc20ee680bd426211b2"
+  },
+  {
+   "name": "own_scenario__urban_demand_spike__s72",
+   "status": "trained",
+   "seconds": 106.5,
+   "model_hash": "b23e4f5074cfca051b96381c"
+  },
+  {
+   "name": "own_scenario__urban_demand_spike__s73",
+   "status": "trained",
+   "seconds": 106.3,
+   "model_hash": "8d737da433cdd6c40844b53e"
+  },
+  {
+   "name": "own_scenario__urban_demand_spike__s74",
+   "status": "trained",
+   "seconds": 105.6,
+   "model_hash": "cd8353a665705dd37cdf3a2d"
+  },
+  {
+   "name": "own_scenario__urban_demand_spike__s75",
+   "status": "trained",
+   "seconds": 105.8,
+   "model_hash": "fd3cb55dbcd8c1f85c47fd17"
+  },
+  {
+   "name": "own_scenario__urban_demand_spike__s76",
+   "status": "trained",
+   "seconds": 105.1,
+   "model_hash": "726697b86be4ee9e7489376b"
+  },
+  {
+   "name": "own_scenario__urban_demand_spike__s77",
+   "status": "trained",
+   "seconds": 107.7,
+   "model_hash": "6b35062985d6c0ed20c0a1c5"
+  },
+  {
+   "name": "own_scenario__urban_demand_spike__s78",
+   "status": "trained",
+   "seconds": 103.5,
+   "model_hash": "faf3b06ed12ef5fee1d9da2a"
+  },
+  {
+   "name": "own_scenario__urban_demand_spike__s79",
+   "status": "trained",
+   "seconds": 98.8,
+   "model_hash": "ecae4932c3ee0e1aa8a097a5"
+  },
+  {
+   "name": "own_scenario__urban_demand_spike__s80",
+   "status": "trained",
+   "seconds": 86.0,
+   "model_hash": "83a3b8a2db0dd44954655c8b"
+  },
+  {
+   "name": "study3_settings__normal__s71",
+   "status": "trained",
+   "seconds": 103.5,
+   "model_hash": "7e7226e60ec08ded13d25736"
+  },
+  {
+   "name": "study3_settings__normal__s72",
+   "status": "trained",
+   "seconds": 105.3,
+   "model_hash": "bce6562b4559927d956f17f2"
+  },
+  {
+   "name": "study3_settings__normal__s73",
+   "status": "trained",
+   "seconds": 106.9,
+   "model_hash": "4e7898583abf3cca66f2c22e"
+  },
+  {
+   "name": "study3_settings__normal__s74",
+   "status": "trained",
+   "seconds": 106.9,
+   "model_hash": "0fb362426b54b58a8c700206"
+  },
+  {
+   "name": "study3_settings__normal__s75",
+   "status": "trained",
+   "seconds": 105.2,
+   "model_hash": "bd1ad111876d612bad536fd9"
+  },
+  {
+   "name": "study3_settings__normal__s76",
+   "status": "trained",
+   "seconds": 104.9,
+   "model_hash": "1d48700c91dc40585a644c4f"
+  },
+  {
+   "name": "study3_settings__normal__s77",
+   "status": "trained",
+   "seconds": 106.4,
+   "model_hash": "06f7760b893b79c75bb330dd"
+  },
+  {
+   "name": "study3_settings__normal__s78",
+   "status": "trained",
+   "seconds": 107.7,
+   "model_hash": "ebc75d199c83b43146f07d68"
+  },
+  {
+   "name": "study3_settings__normal__s79",
+   "status": "trained",
+   "seconds": 103.7,
+   "model_hash": "fc6e376196a6c5c631cc1b64"
+  },
+  {
+   "name": "study3_settings__normal__s80",
+   "status": "trained",
+   "seconds": 98.8,
+   "model_hash": "8bfddec4687fe10493f074c9"
+  },
+  {
+   "name": "study4__drought__s71",
+   "status": "trained",
+   "seconds": 847.1,
+   "model_hash": "1148134635ee83c3df81eaa3"
+  },
+  {
+   "name": "study4__drought__s72",
+   "status": "trained",
+   "seconds": 851.9,
+   "model_hash": "d9bacbebb3d228f1a48d8a36"
+  },
+  {
+   "name": "study4__drought__s73",
+   "status": "trained",
+   "seconds": 844.8,
+   "model_hash": "ea18a222ab3ea3140ab08ccf"
+  },
+  {
+   "name": "study4__drought__s74",
+   "status": "trained",
+   "seconds": 878.4,
+   "model_hash": "ff0f9985afa33f19a0bcc977"
+  },
+  {
+   "name": "study4__drought__s75",
+   "status": "trained",
+   "seconds": 877.8,
+   "model_hash": "43a3778810d3b9643c79e66e"
+  },
+  {
+   "name": "study4__drought__s76",
+   "status": "trained",
+   "seconds": 872.6,
+   "model_hash": "56aa433e35b701603defbf74"
+  },
+  {
+   "name": "study4__drought__s77",
+   "status": "trained",
+   "seconds": 870.2,
+   "model_hash": "208bdbed1274bcfefa27bf4c"
+  },
+  {
+   "name": "study4__drought__s78",
+   "status": "trained",
+   "seconds": 869.4,
+   "model_hash": "879fb0d4cbd0e749e698c018"
+  },
+  {
+   "name": "study4__drought__s79",
+   "status": "trained",
+   "seconds": 871.1,
+   "model_hash": "302c06b40563ffc27e87e906"
+  },
+  {
+   "name": "study4__drought__s80",
+   "status": "trained",
+   "seconds": 878.0,
+   "model_hash": "9a658d5b32c40be0a1750c42"
+  },
+  {
+   "name": "study4__heatwave__s71",
+   "status": "trained",
+   "seconds": 823.9,
+   "model_hash": "e8ec9043956574085a88a4b1"
+  },
+  {
+   "name": "study4__heatwave__s72",
+   "status": "trained",
+   "seconds": 826.1,
+   "model_hash": "c4693f60f64194ee8103ce05"
+  },
+  {
+   "name": "study4__heatwave__s73",
+   "status": "trained",
+   "seconds": 852.2,
+   "model_hash": "6f3e25d33dc8f0473c1a1aff"
+  },
+  {
+   "name": "study4__heatwave__s74",
+   "status": "trained",
+   "seconds": 848.8,
+   "model_hash": "6e12220be4003299541b9213"
+  },
+  {
+   "name": "study4__heatwave__s75",
+   "status": "trained",
+   "seconds": 856.1,
+   "model_hash": "da78d2ea1465347bea82ebdb"
+  },
+  {
+   "name": "study4__heatwave__s76",
+   "status": "trained",
+   "seconds": 854.0,
+   "model_hash": "cc885a2e2d039f5a1c32ae10"
+  },
+  {
+   "name": "study4__heatwave__s77",
+   "status": "trained",
+   "seconds": 851.7,
+   "model_hash": "ebd7353b947f9d199e6135bf"
+  },
+  {
+   "name": "study4__heatwave__s78",
+   "status": "trained",
+   "seconds": 847.0,
+   "model_hash": "86dec3b8f1c1a4ecb90bd2b5"
+  },
+  {
+   "name": "study4__heatwave__s79",
+   "status": "trained",
+   "seconds": 855.7,
+   "model_hash": "0af00a84cdced080092a422d"
+  },
+  {
+   "name": "study4__heatwave__s80",
+   "status": "trained",
+   "seconds": 848.1,
+   "model_hash": "bbadf4587d33702f9f53dd76"
+  },
+  {
+   "name": "study4__normal__s71",
+   "status": "trained",
+   "seconds": 849.3,
+   "model_hash": "23302c14c38cd7a25c22a7df"
+  },
+  {
+   "name": "study4__normal__s72",
+   "status": "trained",
+   "seconds": 847.4,
+   "model_hash": "497e86612558417524813d1b"
+  },
+  {
+   "name": "study4__normal__s73",
+   "status": "trained",
+   "seconds": 852.5,
+   "model_hash": "affa0e469a447dcb574dbe35"
+  },
+  {
+   "name": "study4__normal__s74",
+   "status": "trained",
+   "seconds": 873.2,
+   "model_hash": "fd6716a1b96f026e83c16daa"
+  },
+  {
+   "name": "study4__normal__s75",
+   "status": "trained",
+   "seconds": 872.1,
+   "model_hash": "dc8ef5b7b333babe4d25158f"
+  },
+  {
+   "name": "study4__normal__s76",
+   "status": "trained",
+   "seconds": 874.9,
+   "model_hash": "6765813de38d2b51896ba282"
+  },
+  {
+   "name": "study4__normal__s77",
+   "status": "trained",
+   "seconds": 871.1,
+   "model_hash": "7c464d88818a0965fb0fcdab"
+  },
+  {
+   "name": "study4__normal__s78",
+   "status": "trained",
+   "seconds": 876.4,
+   "model_hash": "33190e4b2747a2de9cca3a9d"
+  },
+  {
+   "name": "study4__normal__s79",
+   "status": "trained",
+   "seconds": 869.9,
+   "model_hash": "71919affcac625ccbadb2bac"
+  },
+  {
+   "name": "study4__normal__s80",
+   "status": "trained",
+   "seconds": 872.3,
+   "model_hash": "aa02e3872b41b913d17b7818"
+  },
+  {
+   "name": "study4__urban_demand_spike__s71",
+   "status": "trained",
+   "seconds": 847.0,
+   "model_hash": "056bc23414d5c218d6ad39f0"
+  },
+  {
+   "name": "study4__urban_demand_spike__s72",
+   "status": "trained",
+   "seconds": 847.5,
+   "model_hash": "63bd44ac2341fb8b59013271"
+  },
+  {
+   "name": "study4__urban_demand_spike__s73",
+   "status": "trained",
+   "seconds": 873.6,
+   "model_hash": "ae97a56c0f9ad90b2bad4854"
+  },
+  {
+   "name": "study4__urban_demand_spike__s74",
+   "status": "trained",
+   "seconds": 879.1,
+   "model_hash": "fd7ec8360255210487bf3ab5"
+  },
+  {
+   "name": "study4__urban_demand_spike__s75",
+   "status": "trained",
+   "seconds": 878.2,
+   "model_hash": "61781850375f5398ddb64b2b"
+  },
+  {
+   "name": "study4__urban_demand_spike__s76",
+   "status": "trained",
+   "seconds": 880.9,
+   "model_hash": "e4bfae03bdebffcdccd60003"
+  },
+  {
+   "name": "study4__urban_demand_spike__s77",
+   "status": "trained",
+   "seconds": 873.0,
+   "model_hash": "430ae9c65f8fcf270de21dfb"
+  },
+  {
+   "name": "study4__urban_demand_spike__s78",
+   "status": "trained",
+   "seconds": 870.9,
+   "model_hash": "b95915f101642afb9d3b54dd"
+  },
+  {
+   "name": "study4__urban_demand_spike__s79",
+   "status": "trained",
+   "seconds": 867.7,
+   "model_hash": "c9e40a60b4c7d374e26700ad"
+  },
+  {
+   "name": "study4__urban_demand_spike__s80",
+   "status": "trained",
+   "seconds": 876.8,
+   "model_hash": "50a9e1b1dc27fbbc71d6bcda"
+  }
+ ]
+}

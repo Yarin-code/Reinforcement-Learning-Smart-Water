@@ -1,0 +1,13 @@
+{
+ "protocol": "docs/STUDY3_EXTENSION_PROTOCOL.md",
+ "sha256": "31a8a28024c78b6b8397ca8e5eee170dddf06faf4d1666703ce639796991c648",
+ "config": "configs/study3_extension.json",
+ "config_sha256": "5f06f0284dcb333407cdd2a03ac8d09d26af8c4fc03648a06239b89c7ae9b2c3",
+ "config_hash": "c275b90e755fbf88",
+ "feature_schema_hash": "3c89aa0e81a92662",
+ "source_hash": "064dc16514d8752c",
+ "git_commit": "358ce133c7e71213330f5a685be0b4351f658f7c",
+ "recorded_utc": "2026-12-13T21:55:29+00:00",
+ "gate_b_manifest_sha256": "cd6515be88ff0591b2298f8ab1e2697544df1e203be75c14f39c9ecab5ad70cc",
+ "note": "recorded before any extension training or use of seeds 52000-52099 / 23000-23199"
+}

@@ -1,0 +1,316 @@
+{
+  "phase": "4C",
+  "rule": "Per algorithm, among eligible configurations: highest mean discounted_return_ref (gamma_ref = 0.97) on validation seeds 20000-20099 in 'normal', averaged over the 3 training runs (equal weight, 3 x 100 episodes). Exact ties before rounding: smaller alpha, then gamma closer to 0.97, then smaller gamma.",
+  "safety_gate": "SPEC 12.1 on 'drought', validation seeds 20000-20099: d_s = mean over the 3 runs of avoidable essential shortfall minus balanced_full's; D = mean(d_s), SE = sd(d_s, ddof=1)/sqrt(100); reject iff D > 0 and D > 2*SE. A configuration with any failed run is ineligible (no partial averaging, imputation or seed replacement). Non-degradation diagnostic against balanced_full, not proof of safety.",
+  "scope": "all eligible configurations of Phase 4B (18) and Phase 4C (4), per algorithm",
+  "selection_scenario": "normal",
+  "gate_scenario": "drought",
+  "seeds": [
+    20000,
+    20099
+  ],
+  "n_seeds": 100,
+  "reference_gamma": 0.97,
+  "values": "unrounded",
+  "note": "adaptive tuning on the same validation set as Phase 4B; not an independent confirmation",
+  "algorithms": {
+    "qlearning": {
+      "selected": {
+        "config_id": "qlearning_a0.01_g0.9",
+        "algorithm": "qlearning",
+        "alpha": 0.01,
+        "gamma": 0.9,
+        "training_seeds": "11 12 13",
+        "runs_ok": 3,
+        "score": -5.591492498925735,
+        "score_se": 0.7676149110985645,
+        "run_mean_seed11": -5.757648102625804,
+        "run_mean_seed12": -5.540951284853637,
+        "run_mean_seed13": -5.475878109297762,
+        "sd_between_run_means": 0.14752760089194314,
+        "balanced_full_normal_mean": -5.511023151648939,
+        "diff_vs_balanced_full_normal_mean": -0.08046934727679438,
+        "diff_vs_balanced_full_normal_se": 0.05200526440661586,
+        "normal_undiscounted_mean": -8.054344377077785,
+        "normal_final_health_mean": 0.9316680587521966,
+        "normal_untried_action_rate": 0.0044444444444444444,
+        "normal_unseen_state_rate": 0.00044444444444444447,
+        "drought_avoidable_mean": 140.66738070870574,
+        "gate_D": -31.432619291294273,
+        "gate_SE": 3.6016622963471945,
+        "gate_2SE": 7.203324592694389,
+        "gate_rejected": false,
+        "context_D_vs_balanced_conservative": 52.725224361790396,
+        "context_SE_vs_balanced_conservative": 4.637508339249164,
+        "drought_discounted_return_mean": -22.853619351829007,
+        "drought_untried_action_rate": 0.06644444444444444,
+        "drought_unseen_state_rate": 0.052111111111111115,
+        "eligible": true,
+        "reason": "",
+        "source_phase": "4C"
+      },
+      "tie_break_applied": false,
+      "eligible_ranking": [
+        {
+          "config_id": "qlearning_a0.01_g0.9",
+          "score": -5.591492498925735,
+          "score_se": 0.7676149110985645,
+          "source_phase": "4C"
+        },
+        {
+          "config_id": "qlearning_a0.05_g0.9",
+          "score": -5.617086730328505,
+          "score_se": 0.76428530090957,
+          "source_phase": "4B"
+        },
+        {
+          "config_id": "qlearning_a0.025_g0.9",
+          "score": -5.6705076513286485,
+          "score_se": 0.7668575961823775,
+          "source_phase": "4C"
+        },
+        {
+          "config_id": "qlearning_a0.05_g0.97",
+          "score": -5.7230276586714375,
+          "score_se": 0.7657109201061342,
+          "source_phase": "4B"
+        },
+        {
+          "config_id": "qlearning_a0.1_g0.9",
+          "score": -5.814562539652941,
+          "score_se": 0.7587797705914372,
+          "source_phase": "4B"
+        },
+        {
+          "config_id": "qlearning_a0.05_g0.99",
+          "score": -5.927242089858943,
+          "score_se": 0.7681438259766816,
+          "source_phase": "4B"
+        },
+        {
+          "config_id": "qlearning_a0.2_g0.9",
+          "score": -5.943697917699003,
+          "score_se": 0.7511178755790939,
+          "source_phase": "4B"
+        },
+        {
+          "config_id": "qlearning_a0.1_g0.97",
+          "score": -5.994262697166413,
+          "score_se": 0.7473466585774671,
+          "source_phase": "4B"
+        },
+        {
+          "config_id": "qlearning_a0.1_g0.99",
+          "score": -5.99785458513823,
+          "score_se": 0.7636583654807273,
+          "source_phase": "4B"
+        },
+        {
+          "config_id": "qlearning_a0.2_g0.97",
+          "score": -6.09307413525631,
+          "score_se": 0.7400360922533205,
+          "source_phase": "4B"
+        },
+        {
+          "config_id": "qlearning_a0.2_g0.99",
+          "score": -6.389657178732202,
+          "score_se": 0.7384096763759901,
+          "source_phase": "4B"
+        }
+      ],
+      "not_eligible": [],
+      "runner_up": {
+        "config_id": "qlearning_a0.05_g0.9",
+        "score": -5.617086730328505,
+        "margin": 0.02559423140276973
+      },
+      "reference_4B_config": "qlearning_a0.05_g0.9",
+      "changed_from_4B": true,
+      "diff_vs_4B_reference": {
+        "n_seeds": 100,
+        "agent_mean": -5.591492498925735,
+        "comparator_mean": -5.617086730328505,
+        "mean_diff": 0.02559423140276982,
+        "sd_diff": 0.5733805697416888,
+        "se_diff": 0.05733805697416888,
+        "share_seeds_agent_higher": 0.49,
+        "share_seeds_agent_lower": 0.51,
+        "clear_difference_2se": false
+      },
+      "runs": [
+        "qlearning_a0.01_g0.9_s11_e8000_normal",
+        "qlearning_a0.01_g0.9_s12_e8000_normal",
+        "qlearning_a0.01_g0.9_s13_e8000_normal"
+      ],
+      "models": [
+        {
+          "run_id": "qlearning_a0.01_g0.9_s11_e8000_normal",
+          "phase": "4C",
+          "model_npz": "outputs/phase4c/runs/qlearning_a0.01_g0.9_s11_e8000_normal.npz",
+          "model_json": "outputs/phase4c/runs/qlearning_a0.01_g0.9_s11_e8000_normal.json"
+        },
+        {
+          "run_id": "qlearning_a0.01_g0.9_s12_e8000_normal",
+          "phase": "4C",
+          "model_npz": "outputs/phase4c/runs/qlearning_a0.01_g0.9_s12_e8000_normal.npz",
+          "model_json": "outputs/phase4c/runs/qlearning_a0.01_g0.9_s12_e8000_normal.json"
+        },
+        {
+          "run_id": "qlearning_a0.01_g0.9_s13_e8000_normal",
+          "phase": "4C",
+          "model_npz": "outputs/phase4c/runs/qlearning_a0.01_g0.9_s13_e8000_normal.npz",
+          "model_json": "outputs/phase4c/runs/qlearning_a0.01_g0.9_s13_e8000_normal.json"
+        }
+      ]
+    },
+    "sarsa": {
+      "selected": {
+        "config_id": "sarsa_a0.01_g0.97",
+        "algorithm": "sarsa",
+        "alpha": 0.01,
+        "gamma": 0.97,
+        "training_seeds": "11 12 13",
+        "runs_ok": 3,
+        "score": -5.619617819307009,
+        "score_se": 0.7653092142210343,
+        "run_mean_seed11": -5.7663166380984645,
+        "run_mean_seed12": -5.714969439089407,
+        "run_mean_seed13": -5.377567380733154,
+        "sd_between_run_means": 0.21118817396309222,
+        "balanced_full_normal_mean": -5.511023151648939,
+        "diff_vs_balanced_full_normal_mean": -0.10859466765806847,
+        "diff_vs_balanced_full_normal_se": 0.0643550777743704,
+        "normal_undiscounted_mean": -8.067437236484908,
+        "normal_final_health_mean": 0.9398241161893843,
+        "normal_untried_action_rate": 0.005666666666666666,
+        "normal_unseen_state_rate": 0.001,
+        "drought_avoidable_mean": 140.4130586015547,
+        "gate_D": -31.686941398445313,
+        "gate_SE": 3.7525277592973483,
+        "gate_2SE": 7.5050555185946966,
+        "gate_rejected": false,
+        "context_D_vs_balanced_conservative": 52.470902254639356,
+        "context_SE_vs_balanced_conservative": 4.575083589891034,
+        "drought_discounted_return_mean": -22.78885059530057,
+        "drought_untried_action_rate": 0.07755555555555556,
+        "drought_unseen_state_rate": 0.05433333333333334,
+        "eligible": true,
+        "reason": "",
+        "source_phase": "4C"
+      },
+      "tie_break_applied": false,
+      "eligible_ranking": [
+        {
+          "config_id": "sarsa_a0.01_g0.97",
+          "score": -5.619617819307009,
+          "score_se": 0.7653092142210343,
+          "source_phase": "4C"
+        },
+        {
+          "config_id": "sarsa_a0.025_g0.97",
+          "score": -5.652562986809614,
+          "score_se": 0.7653375078842871,
+          "source_phase": "4C"
+        },
+        {
+          "config_id": "sarsa_a0.05_g0.97",
+          "score": -5.7709161611217805,
+          "score_se": 0.7502119434124264,
+          "source_phase": "4B"
+        },
+        {
+          "config_id": "sarsa_a0.05_g0.9",
+          "score": -5.82425175463396,
+          "score_se": 0.7453597224543295,
+          "source_phase": "4B"
+        },
+        {
+          "config_id": "sarsa_a0.1_g0.9",
+          "score": -5.828596467586589,
+          "score_se": 0.7582568136034052,
+          "source_phase": "4B"
+        },
+        {
+          "config_id": "sarsa_a0.05_g0.99",
+          "score": -5.86611882476831,
+          "score_se": 0.7449772132796021,
+          "source_phase": "4B"
+        },
+        {
+          "config_id": "sarsa_a0.2_g0.99",
+          "score": -5.933053670950382,
+          "score_se": 0.7851377170496296,
+          "source_phase": "4B"
+        },
+        {
+          "config_id": "sarsa_a0.1_g0.99",
+          "score": -6.042392196036514,
+          "score_se": 0.7625929231143027,
+          "source_phase": "4B"
+        },
+        {
+          "config_id": "sarsa_a0.1_g0.97",
+          "score": -6.07024069731539,
+          "score_se": 0.756028306735698,
+          "source_phase": "4B"
+        },
+        {
+          "config_id": "sarsa_a0.2_g0.9",
+          "score": -6.110697067142776,
+          "score_se": 0.7741810379311811,
+          "source_phase": "4B"
+        },
+        {
+          "config_id": "sarsa_a0.2_g0.97",
+          "score": -6.262835535102508,
+          "score_se": 0.748994076790733,
+          "source_phase": "4B"
+        }
+      ],
+      "not_eligible": [],
+      "runner_up": {
+        "config_id": "sarsa_a0.025_g0.97",
+        "score": -5.652562986809614,
+        "margin": 0.032945167502605344
+      },
+      "reference_4B_config": "sarsa_a0.05_g0.97",
+      "changed_from_4B": true,
+      "diff_vs_4B_reference": {
+        "n_seeds": 100,
+        "agent_mean": -5.619617819307009,
+        "comparator_mean": -5.7709161611217805,
+        "mean_diff": 0.15129834181477153,
+        "sd_diff": 0.6053284034051992,
+        "se_diff": 0.06053284034051992,
+        "share_seeds_agent_higher": 0.62,
+        "share_seeds_agent_lower": 0.38,
+        "clear_difference_2se": true
+      },
+      "runs": [
+        "sarsa_a0.01_g0.97_s11_e8000_normal",
+        "sarsa_a0.01_g0.97_s12_e8000_normal",
+        "sarsa_a0.01_g0.97_s13_e8000_normal"
+      ],
+      "models": [
+        {
+          "run_id": "sarsa_a0.01_g0.97_s11_e8000_normal",
+          "phase": "4C",
+          "model_npz": "outputs/phase4c/runs/sarsa_a0.01_g0.97_s11_e8000_normal.npz",
+          "model_json": "outputs/phase4c/runs/sarsa_a0.01_g0.97_s11_e8000_normal.json"
+        },
+        {
+          "run_id": "sarsa_a0.01_g0.97_s12_e8000_normal",
+          "phase": "4C",
+          "model_npz": "outputs/phase4c/runs/sarsa_a0.01_g0.97_s12_e8000_normal.npz",
+          "model_json": "outputs/phase4c/runs/sarsa_a0.01_g0.97_s12_e8000_normal.json"
+        },
+        {
+          "run_id": "sarsa_a0.01_g0.97_s13_e8000_normal",
+          "phase": "4C",
+          "model_npz": "outputs/phase4c/runs/sarsa_a0.01_g0.97_s13_e8000_normal.npz",
+          "model_json": "outputs/phase4c/runs/sarsa_a0.01_g0.97_s13_e8000_normal.json"
+        }
+      ]
+    }
+  }
+}

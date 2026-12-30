@@ -1,0 +1,137 @@
+{
+  "phase": "5",
+  "checked_utc": "2026-12-03T18:05:47+00:00",
+  "trace_audit": {
+    "episodes": 13600,
+    "daily_rows": 408000,
+    "counterfactual_episodes": 800,
+    "exogenous_rows_compared": 384000,
+    "greedy_decisions_checked": 240000,
+    "problems": 0,
+    "problems_by_kind": {},
+    "examples": [],
+    "invariant_tolerance": 1e-06,
+    "reward_tolerance": 1e-12
+  },
+  "episode_table": {
+    "episodes": 13600,
+    "values_compared": 704000,
+    "max_abs_difference": 0.0,
+    "mismatches": 0,
+    "examples": [],
+    "duplicate_keys": 0,
+    "column_problems": 0,
+    "relative_tolerance": 1e-12
+  },
+  "counts": {
+    "episodes": 13600,
+    "expected_episodes": 13600,
+    "daily_rows": 408000,
+    "expected_daily_rows": 408000,
+    "by_kind": {
+      "counterfactual": 800,
+      "baseline": 4800,
+      "rl": 8000
+    },
+    "by_scenario": {
+      "normal": 3400,
+      "drought": 3400,
+      "heatwave": 3400,
+      "urban_demand_spike": 3400
+    },
+    "distinct_seeds": 200,
+    "seeds_outside_list": []
+  },
+  "nonfinite_required_metrics": {
+    "discounted_return_ref": 0,
+    "undiscounted_return": 0,
+    "mean_daily_stress": 0,
+    "avoidable_essential_shortfall_volume": 0,
+    "final_mean_health": 0,
+    "essential_shortfall_volume": 0
+  },
+  "missing_required_metrics": {
+    "discounted_return_ref": 0,
+    "undiscounted_return": 0,
+    "mean_daily_stress": 0,
+    "avoidable_essential_shortfall_volume": 0,
+    "final_mean_health": 0,
+    "essential_shortfall_volume": 0
+  },
+  "blocking_problems": [],
+  "earlier_outputs": {
+    "phase4a": {
+      "files": 92,
+      "identical": true,
+      "changed_or_missing": []
+    },
+    "phase4b": {
+      "files": 180,
+      "identical": true,
+      "changed_or_missing": []
+    },
+    "phase4c": {
+      "files": 58,
+      "identical": true,
+      "changed_or_missing": []
+    }
+  },
+  "frozen_model_files": {
+    "qlearning_a0.01_g0.9_s11_e8000_normal": {
+      "npz_identical": true,
+      "json_identical": true
+    },
+    "qlearning_a0.01_g0.9_s12_e8000_normal": {
+      "npz_identical": true,
+      "json_identical": true
+    },
+    "qlearning_a0.01_g0.9_s13_e8000_normal": {
+      "npz_identical": true,
+      "json_identical": true
+    },
+    "qlearning_a0.01_g0.9_s14_e8000_normal": {
+      "npz_identical": true,
+      "json_identical": true
+    },
+    "qlearning_a0.01_g0.9_s15_e8000_normal": {
+      "npz_identical": true,
+      "json_identical": true
+    },
+    "sarsa_a0.01_g0.97_s11_e8000_normal": {
+      "npz_identical": true,
+      "json_identical": true
+    },
+    "sarsa_a0.01_g0.97_s12_e8000_normal": {
+      "npz_identical": true,
+      "json_identical": true
+    },
+    "sarsa_a0.01_g0.97_s13_e8000_normal": {
+      "npz_identical": true,
+      "json_identical": true
+    },
+    "sarsa_a0.01_g0.97_s14_e8000_normal": {
+      "npz_identical": true,
+      "json_identical": true
+    },
+    "sarsa_a0.01_g0.97_s15_e8000_normal": {
+      "npz_identical": true,
+      "json_identical": true
+    }
+  },
+  "tests_after": {
+    "returncode": 0,
+    "summary": "136 passed in 28.87s",
+    "ran_utc": "2026-12-03T18:06:28+00:00"
+  },
+  "gate": {
+    "ten_valid_frozen_models_6_reused_4_new": true,
+    "complete_evaluation_all_seeds_scenarios_policies": true,
+    "every_number_recomputed_from_raw_files": true,
+    "analysis_tables_deterministic": true,
+    "earlier_phase_outputs_unchanged": true,
+    "frozen_models_unchanged": true,
+    "tests_pass_after_evaluation": true,
+    "test_seeds_used_for_selection_or_training": false
+  },
+  "gate_passed": true
+}

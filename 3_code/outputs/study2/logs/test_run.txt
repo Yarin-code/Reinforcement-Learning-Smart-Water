@@ -1,0 +1,111 @@
+wrote outputs\study2\test/episodes.csv, aggregate.csv, run_metadata.json
+primary metric: discounted return with gamma_ref = 0.97
+scenario             policy                               disc. return (ref)  undisc.  health avoid.ess opt_srv  unseen
+normal               essential_only_counterfactual         -61.302 +/- 4.570   -94.705   0.012       0.0   0.000        
+normal               balanced_full                          -3.832 +/- 7.217    -4.721   0.965       0.0   0.840        
+normal               balanced_conservative                  -4.758 +/- 7.540    -5.994   0.961       0.0   0.814        
+normal               urban_full                             -3.218 +/- 7.388    -3.919   0.929       0.0   0.901        
+normal               random_policy                          -5.503 +/- 7.268    -6.921   0.965       0.0   0.787        
+normal               heuristic_rule                         -3.892 +/- 7.265    -4.801   0.969       0.0   0.834        
+normal               myopic_greedy                          -3.212 +/- 7.563    -3.948   0.922       0.0   0.910        
+normal               qlearning_a0.005_g0.97_e32000_eps0.5_normal_s21   -3.860 +/- 7.402    -4.773   0.953       0.0   0.848   0.000
+normal               qlearning_a0.005_g0.97_e32000_eps0.5_normal_s22   -3.754 +/- 6.955    -4.469   0.960       0.0   0.847   0.000
+normal               qlearning_a0.005_g0.97_e32000_eps0.5_normal_s23   -3.815 +/- 7.274    -4.593   0.957       0.0   0.849   0.000
+normal               qlearning_a0.005_g0.97_e32000_eps0.5_normal_s24   -3.940 +/- 7.222    -4.796   0.955       0.0   0.845   0.000
+normal               qlearning_a0.005_g0.97_e32000_eps0.5_normal_s25   -3.953 +/- 7.114    -4.752   0.963       0.0   0.840   0.000
+normal               qlearning_a0.005_g0.97_e32000_eps0.5_normal_s26   -3.847 +/- 7.271    -4.581   0.959       0.0   0.844   0.000
+normal               qlearning_a0.005_g0.97_e32000_eps0.5_normal_s27   -3.932 +/- 7.262    -4.697   0.963       0.0   0.841   0.000
+normal               qlearning_a0.005_g0.97_e32000_eps0.5_normal_s28   -3.661 +/- 7.162    -4.392   0.959       0.0   0.853   0.000
+normal               qlearning_a0.005_g0.97_e32000_eps0.5_normal_s29   -3.684 +/- 7.091    -4.352   0.961       0.0   0.848   0.000
+normal               qlearning_a0.005_g0.97_e32000_eps0.5_normal_s30   -3.699 +/- 7.232    -4.460   0.958       0.0   0.851   0.000
+normal               sarsa_a0.01_g0.97_e32000_eps0.5_normal_s21   -3.913 +/- 6.971    -4.664   0.964       0.0   0.838   0.000
+normal               sarsa_a0.01_g0.97_e32000_eps0.5_normal_s22   -3.999 +/- 7.479    -4.928   0.953       0.0   0.848   0.000
+normal               sarsa_a0.01_g0.97_e32000_eps0.5_normal_s23   -3.838 +/- 7.034    -4.561   0.964       0.0   0.839   0.000
+normal               sarsa_a0.01_g0.97_e32000_eps0.5_normal_s24   -3.900 +/- 6.943    -4.618   0.967       0.0   0.835   0.000
+normal               sarsa_a0.01_g0.97_e32000_eps0.5_normal_s25   -3.822 +/- 7.152    -4.596   0.960       0.0   0.847   0.000
+normal               sarsa_a0.01_g0.97_e32000_eps0.5_normal_s26   -4.020 +/- 7.194    -4.827   0.962       0.0   0.838   0.000
+normal               sarsa_a0.01_g0.97_e32000_eps0.5_normal_s27   -4.190 +/- 7.224    -4.986   0.959       0.0   0.838   0.000
+normal               sarsa_a0.01_g0.97_e32000_eps0.5_normal_s28   -3.764 +/- 7.311    -4.452   0.960       0.0   0.849   0.000
+normal               sarsa_a0.01_g0.97_e32000_eps0.5_normal_s29   -3.974 +/- 7.235    -4.800   0.962       0.0   0.839   0.000
+normal               sarsa_a0.01_g0.97_e32000_eps0.5_normal_s30   -3.790 +/- 7.332    -4.597   0.957       0.0   0.849   0.000
+drought              essential_only_counterfactual         -61.106 +/- 4.570   -94.412   0.012       0.0   0.000        
+drought              balanced_full                         -18.317 +/- 15.349  -27.853   0.814     126.2   0.573        
+drought              balanced_conservative                 -18.342 +/- 14.837  -27.749   0.791      55.3   0.543        
+drought              urban_full                            -17.978 +/- 15.889  -27.976   0.714     129.7   0.665        
+drought              random_policy                         -18.918 +/- 14.597  -28.411   0.805      74.1   0.530        
+drought              heuristic_rule                        -18.035 +/- 15.009  -27.337   0.828     112.0   0.562        
+drought              myopic_greedy                         -17.978 +/- 15.986  -28.156   0.694     118.2   0.676        
+drought              qlearning_a0.005_g0.97_e32000_eps0.5_normal_s21  -17.778 +/- 15.065  -27.115   0.772      97.9   0.603   0.041
+drought              qlearning_a0.005_g0.97_e32000_eps0.5_normal_s22  -17.614 +/- 15.230  -26.880   0.786     104.5   0.603   0.045
+drought              qlearning_a0.005_g0.97_e32000_eps0.5_normal_s23  -17.960 +/- 15.330  -27.411   0.781     107.3   0.598   0.043
+drought              qlearning_a0.005_g0.97_e32000_eps0.5_normal_s24  -17.844 +/- 15.228  -27.469   0.763      99.9   0.604   0.041
+drought              qlearning_a0.005_g0.97_e32000_eps0.5_normal_s25  -17.872 +/- 15.048  -27.167   0.790     103.6   0.590   0.035
+drought              qlearning_a0.005_g0.97_e32000_eps0.5_normal_s26  -17.735 +/- 15.094  -26.995   0.783      99.6   0.596   0.036
+drought              qlearning_a0.005_g0.97_e32000_eps0.5_normal_s27  -17.867 +/- 15.083  -27.075   0.791     101.0   0.591   0.036
+drought              qlearning_a0.005_g0.97_e32000_eps0.5_normal_s28  -17.653 +/- 14.923  -27.062   0.777      95.2   0.601   0.041
+drought              qlearning_a0.005_g0.97_e32000_eps0.5_normal_s29  -17.697 +/- 15.205  -27.014   0.783     105.9   0.602   0.038
+drought              qlearning_a0.005_g0.97_e32000_eps0.5_normal_s30  -17.704 +/- 15.297  -27.202   0.763     100.6   0.610   0.041
+drought              sarsa_a0.01_g0.97_e32000_eps0.5_normal_s21  -17.901 +/- 15.298  -27.249   0.790     110.9   0.594   0.043
+drought              sarsa_a0.01_g0.97_e32000_eps0.5_normal_s22  -18.037 +/- 15.161  -27.463   0.777      95.7   0.592   0.036
+drought              sarsa_a0.01_g0.97_e32000_eps0.5_normal_s23  -18.003 +/- 15.228  -27.343   0.780     101.2   0.596   0.035
+drought              sarsa_a0.01_g0.97_e32000_eps0.5_normal_s24  -17.715 +/- 14.835  -26.989   0.789      97.6   0.591   0.040
+drought              sarsa_a0.01_g0.97_e32000_eps0.5_normal_s25  -18.077 +/- 15.020  -27.405   0.789     101.9   0.586   0.038
+drought              sarsa_a0.01_g0.97_e32000_eps0.5_normal_s26  -17.586 +/- 14.910  -26.720   0.794      97.8   0.591   0.038
+drought              sarsa_a0.01_g0.97_e32000_eps0.5_normal_s27  -17.922 +/- 14.978  -27.144   0.790      97.0   0.586   0.038
+drought              sarsa_a0.01_g0.97_e32000_eps0.5_normal_s28  -17.705 +/- 15.203  -26.940   0.784     101.9   0.600   0.041
+drought              sarsa_a0.01_g0.97_e32000_eps0.5_normal_s29  -18.206 +/- 15.207  -27.633   0.784     101.5   0.584   0.033
+drought              sarsa_a0.01_g0.97_e32000_eps0.5_normal_s30  -17.877 +/- 15.201  -27.262   0.778      97.7   0.596   0.036
+heatwave             essential_only_counterfactual         -67.597 +/- 0.016  -102.544   0.000       0.0   0.000        
+heatwave             balanced_full                         -57.049 +/- 1.279   -90.413   0.000       0.0   0.115        
+heatwave             balanced_conservative                 -57.807 +/- 1.188   -91.220   0.000       0.0   0.110        
+heatwave             urban_full                            -53.938 +/- 1.127   -85.177   0.000       0.0   0.278        
+heatwave             random_policy                         -57.340 +/- 1.371   -90.417   0.000       0.0   0.110        
+heatwave             heuristic_rule                        -58.250 +/- 1.376   -92.341   0.000       0.0   0.067        
+heatwave             myopic_greedy                         -54.105 +/- 1.082   -85.401   0.000       0.0   0.290        
+heatwave             qlearning_a0.005_g0.97_e32000_eps0.5_normal_s21  -56.606 +/- 1.329   -89.549   0.000       0.0   0.110   0.000
+heatwave             qlearning_a0.005_g0.97_e32000_eps0.5_normal_s22  -56.762 +/- 1.529   -89.583   0.000       0.0   0.113   0.001
+heatwave             qlearning_a0.005_g0.97_e32000_eps0.5_normal_s23  -56.581 +/- 1.643   -89.291   0.000       0.0   0.113   0.003
+heatwave             qlearning_a0.005_g0.97_e32000_eps0.5_normal_s24  -56.366 +/- 1.384   -89.023   0.001       0.0   0.120   0.009
+heatwave             qlearning_a0.005_g0.97_e32000_eps0.5_normal_s25  -57.725 +/- 1.299   -91.364   0.000       0.0   0.076   0.001
+heatwave             qlearning_a0.005_g0.97_e32000_eps0.5_normal_s26  -56.443 +/- 1.259   -89.033   0.000       0.0   0.131   0.000
+heatwave             qlearning_a0.005_g0.97_e32000_eps0.5_normal_s27  -58.932 +/- 1.131   -91.980   0.000       0.0   0.126   0.066
+heatwave             qlearning_a0.005_g0.97_e32000_eps0.5_normal_s28  -56.000 +/- 1.178   -88.640   0.000       0.0   0.143   0.001
+heatwave             qlearning_a0.005_g0.97_e32000_eps0.5_normal_s29  -56.426 +/- 1.192   -89.167   0.000       0.0   0.139   0.004
+heatwave             qlearning_a0.005_g0.97_e32000_eps0.5_normal_s30  -59.201 +/- 1.291   -92.845   0.000       0.0   0.066   0.031
+heatwave             sarsa_a0.01_g0.97_e32000_eps0.5_normal_s21  -55.304 +/- 1.495   -87.704   0.000       0.0   0.164   0.009
+heatwave             sarsa_a0.01_g0.97_e32000_eps0.5_normal_s22  -58.654 +/- 1.531   -91.665   0.000       0.0   0.124   0.044
+heatwave             sarsa_a0.01_g0.97_e32000_eps0.5_normal_s23  -55.626 +/- 1.619   -87.853   0.000       0.0   0.142   0.000
+heatwave             sarsa_a0.01_g0.97_e32000_eps0.5_normal_s24  -55.054 +/- 1.176   -86.665   0.000       0.0   0.203   0.001
+heatwave             sarsa_a0.01_g0.97_e32000_eps0.5_normal_s25  -57.051 +/- 1.395   -90.571   0.000       0.0   0.089   0.015
+heatwave             sarsa_a0.01_g0.97_e32000_eps0.5_normal_s26  -58.308 +/- 0.942   -91.926   0.000       0.0   0.123   0.003
+heatwave             sarsa_a0.01_g0.97_e32000_eps0.5_normal_s27  -57.606 +/- 1.427   -90.890   0.000       0.0   0.104   0.031
+heatwave             sarsa_a0.01_g0.97_e32000_eps0.5_normal_s28  -57.199 +/- 1.270   -90.054   0.000       0.0   0.119   0.055
+heatwave             sarsa_a0.01_g0.97_e32000_eps0.5_normal_s29  -57.525 +/- 1.574   -91.299   0.000       0.0   0.074   0.000
+heatwave             sarsa_a0.01_g0.97_e32000_eps0.5_normal_s30  -57.606 +/- 1.139   -91.362   0.000       0.0   0.126   0.005
+urban_demand_spike   essential_only_counterfactual         -61.302 +/- 4.570   -94.705   0.012       0.0   0.000        
+urban_demand_spike   balanced_full                          -9.357 +/- 9.062   -13.332   0.929       0.0   0.698        
+urban_demand_spike   balanced_conservative                 -10.345 +/- 9.102   -14.542   0.926       0.0   0.673        
+urban_demand_spike   urban_full                            -10.996 +/- 11.019  -16.781   0.791       0.0   0.766        
+urban_demand_spike   random_policy                         -10.854 +/- 8.663   -15.164   0.934       0.0   0.652        
+urban_demand_spike   heuristic_rule                         -9.236 +/- 8.827   -13.068   0.942       0.0   0.690        
+urban_demand_spike   myopic_greedy                         -11.270 +/- 11.214  -17.251   0.779       0.0   0.771        
+urban_demand_spike   qlearning_a0.005_g0.97_e32000_eps0.5_normal_s21  -10.384 +/- 9.566   -15.265   0.891       0.0   0.702   0.039
+urban_demand_spike   qlearning_a0.005_g0.97_e32000_eps0.5_normal_s22  -10.030 +/- 9.318   -14.725   0.899       0.0   0.704   0.026
+urban_demand_spike   qlearning_a0.005_g0.97_e32000_eps0.5_normal_s23  -10.579 +/- 10.125  -15.677   0.873       0.0   0.707   0.024
+urban_demand_spike   qlearning_a0.005_g0.97_e32000_eps0.5_normal_s24  -10.340 +/- 9.546   -15.118   0.891       0.0   0.704   0.028
+urban_demand_spike   qlearning_a0.005_g0.97_e32000_eps0.5_normal_s25  -10.241 +/- 9.104   -14.643   0.913       0.0   0.690   0.033
+urban_demand_spike   qlearning_a0.005_g0.97_e32000_eps0.5_normal_s26   -9.840 +/- 9.093   -13.960   0.918       0.0   0.694   0.015
+urban_demand_spike   qlearning_a0.005_g0.97_e32000_eps0.5_normal_s27  -10.316 +/- 9.401   -14.494   0.912       0.0   0.694   0.034
+urban_demand_spike   qlearning_a0.005_g0.97_e32000_eps0.5_normal_s28  -10.105 +/- 9.159   -14.450   0.910       0.0   0.699   0.036
+urban_demand_spike   qlearning_a0.005_g0.97_e32000_eps0.5_normal_s29  -10.258 +/- 9.682   -14.820   0.900       0.0   0.703   0.023
+urban_demand_spike   qlearning_a0.005_g0.97_e32000_eps0.5_normal_s30  -10.410 +/- 9.859   -15.218   0.891       0.0   0.702   0.032
+urban_demand_spike   sarsa_a0.01_g0.97_e32000_eps0.5_normal_s21  -10.076 +/- 9.030   -14.595   0.916       0.0   0.691   0.025
+urban_demand_spike   sarsa_a0.01_g0.97_e32000_eps0.5_normal_s22  -10.491 +/- 9.758   -15.262   0.889       0.0   0.704   0.026
+urban_demand_spike   sarsa_a0.01_g0.97_e32000_eps0.5_normal_s23  -10.037 +/- 9.116   -14.339   0.915       0.0   0.695   0.022
+urban_demand_spike   sarsa_a0.01_g0.97_e32000_eps0.5_normal_s24   -9.771 +/- 8.888   -13.759   0.928       0.0   0.691   0.032
+urban_demand_spike   sarsa_a0.01_g0.97_e32000_eps0.5_normal_s25   -9.896 +/- 9.193   -14.182   0.917       0.0   0.696   0.025
+urban_demand_spike   sarsa_a0.01_g0.97_e32000_eps0.5_normal_s26   -9.847 +/- 9.173   -14.053   0.919       0.0   0.695   0.018
+urban_demand_spike   sarsa_a0.01_g0.97_e32000_eps0.5_normal_s27  -10.208 +/- 8.672   -14.189   0.930       0.0   0.681   0.020
+urban_demand_spike   sarsa_a0.01_g0.97_e32000_eps0.5_normal_s28  -10.082 +/- 9.595   -14.614   0.897       0.0   0.709   0.021
+urban_demand_spike   sarsa_a0.01_g0.97_e32000_eps0.5_normal_s29  -10.111 +/- 9.021   -14.240   0.924       0.0   0.691   0.025
+urban_demand_spike   sarsa_a0.01_g0.97_e32000_eps0.5_normal_s30   -9.946 +/- 9.226   -14.180   0.910       0.0   0.702   0.021

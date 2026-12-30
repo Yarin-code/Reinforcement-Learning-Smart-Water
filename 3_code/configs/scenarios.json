@@ -1,0 +1,26 @@
+{
+  "normal": {
+    "description": "Default weather Markov chain and supply ranges.",
+    "inflow_offset": 0,
+    "force_weather": null,
+    "town_demand_offset": 0
+  },
+  "drought": {
+    "description": "Subtract 120 units from every day's inflow (floored at zero).",
+    "inflow_offset": -120,
+    "force_weather": null,
+    "town_demand_offset": 0
+  },
+  "heatwave": {
+    "description": "Weather is hot on every day (hot inflow range, evaporation and town demand).",
+    "inflow_offset": 0,
+    "force_weather": "hot",
+    "town_demand_offset": 0
+  },
+  "urban_demand_spike": {
+    "description": "Add 60 units to each town's total daily demand before the essential/optional split.",
+    "inflow_offset": 0,
+    "force_weather": null,
+    "town_demand_offset": 60
+  }
+}

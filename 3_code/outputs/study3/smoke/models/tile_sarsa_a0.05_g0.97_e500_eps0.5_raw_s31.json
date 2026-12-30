@@ -1,0 +1,172 @@
+{
+  "model_format": "study3-tile-sarsa-npz-v1",
+  "algorithm": "tile_sarsa",
+  "alpha_effective": 0.05,
+  "alpha_per_feature": 0.0020833333333333333,
+  "gamma": 0.97,
+  "agent_seed": 31,
+  "n_actions": 15,
+  "n_features": 35112,
+  "n_active": 24,
+  "weights_shape": [
+    15,
+    35112
+  ],
+  "weights_dtype": "float64",
+  "feature_schema": {
+    "schema_version": "study3-tiles-v1",
+    "input_mode": "raw",
+    "n_tilings": 8,
+    "odd_offsets": [
+      1,
+      3,
+      5,
+      7
+    ],
+    "offset_formula": "c_j = floor(round(B_j*u_j + ((t*odd_j) % 8)/8, 9)), coords 0..B_j",
+    "groups": [
+      {
+        "name": "G0",
+        "inputs": [
+          "available",
+          "soil_A",
+          "soil_B"
+        ],
+        "bins": [
+          6,
+          6,
+          6
+        ],
+        "offset": 0,
+        "size": 8232
+      },
+      {
+        "name": "G1",
+        "inputs": [
+          "available",
+          "health_A",
+          "health_B",
+          "day"
+        ],
+        "bins": [
+          6,
+          4,
+          4,
+          4
+        ],
+        "offset": 8232,
+        "size": 21000
+      },
+      {
+        "name": "G2",
+        "inputs": [
+          "available",
+          "optional_pressure",
+          "day"
+        ],
+        "bins": [
+          6,
+          6,
+          4
+        ],
+        "offset": 29232,
+        "size": 5880
+      }
+    ],
+    "weather_categories": [
+      "cool",
+      "normal",
+      "hot"
+    ],
+    "n_features": 35112,
+    "n_active": 24,
+    "normalisation": {
+      "available": "available / capacity (1200)",
+      "soil_health": "as is, [0, 1]",
+      "day": "day / 29 (terminal observation rejected)",
+      "optional_pressure": "(optional_A + optional_B) / 310 (config maximum)"
+    },
+    "bounds": {
+      "available": [
+        0.0,
+        1200.0
+      ],
+      "soil": [
+        0.0,
+        1.0
+      ],
+      "health": [
+        0.0,
+        1.0
+      ],
+      "day": [
+        0,
+        29
+      ],
+      "optional_pressure": [
+        0.0,
+        310.0
+      ],
+      "tolerance": 1e-06
+    },
+    "coarse_representatives": null
+  },
+  "feature_schema_hash": "3c89aa0e81a92662",
+  "updates": 15000,
+  "coverage": {
+    "features": 35112,
+    "features_visited": 5748,
+    "action_feature_pairs_updated": 38438,
+    "total_decisions": 15000,
+    "groups": [
+      {
+        "group": 0,
+        "features": 8232,
+        "features_visited": 1921,
+        "action_feature_pairs_updated": 12556
+      },
+      {
+        "group": 1,
+        "features": 21000,
+        "features_visited": 2851,
+        "action_feature_pairs_updated": 15666
+      },
+      {
+        "group": 2,
+        "features": 5880,
+        "features_visited": 976,
+        "action_feature_pairs_updated": 10216
+      }
+    ]
+  },
+  "model_hash": "56845f747b552572658bb684",
+  "name": "tile_sarsa_a0.05_g0.97_e500_eps0.5_raw_s31",
+  "study": 3,
+  "role": "smoke",
+  "experiment": "study3-primary-normal",
+  "input_mode": "raw",
+  "training_scenarios": [
+    "normal"
+  ],
+  "training_seed": 31,
+  "episodes": 500,
+  "training_env_seeds": [
+    31000000,
+    31000499
+  ],
+  "epsilon_schedule": {
+    "start": 0.5,
+    "end": 0.05,
+    "decay_fraction": 0.8,
+    "decay_episodes": 400
+  },
+  "reference_gamma": 0.97,
+  "config_label": "calibrated-K700",
+  "config_hash": "6c2c02aa8861c99e",
+  "config_source": "configs\\study3.json",
+  "source_hash": "f673c1d15261737a",
+  "protocol_sha256": "d9d1c30b5b0f46c452e914fe632fe1e3732e0ef8e59cb568e778fd2a15d535fc",
+  "git_commit": "f0ec7216cf146d18ec1608e4ba3f1816b8d9b273-dirty",
+  "runtime_seconds": 7.64,
+  "checkpoint_callback_seconds": 0.0
+}

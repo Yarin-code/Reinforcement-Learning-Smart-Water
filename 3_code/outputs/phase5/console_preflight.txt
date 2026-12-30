@@ -1,0 +1,12 @@
+Phase 5 stage 'preflight'
+  [ok] git: HEAD readable, no archive (.zip) tracked
+  [ok] configuration: approved label, hash, version, no overrides, seeds and sizes
+  [ok] code: every pre-existing source/config file identical to Phase 4C
+  [ok] Phase 4C selection: configurations, exact validation scores, six model references
+  [ok] six reused Phase 4C models: files, metadata, manifest hashes, Q/N invariants
+  [ok] Phase 4A/4B/4C outputs hashed; Phase 4B identical to the record kept by Phase 4C
+  [ok] no earlier use of test seeds 30000-30199 in any output; no earlier Phase 5 output
+  [ok] approved protocol document copied and hashed
+  [ok] existing test suite passes
+  preflight passed; budget {'rl_models': 10, 'reused_models': 6, 'new_runs': 4, 'new_training_episodes': 32000, 'new_training_steps': 960000, 'rl_evaluation_episodes': 8000, 'baseline_episodes': 4800, 'counterfactual_episodes': 800, 'total_episodes': 13600, 'daily_rows': 408000, 'episodes_per_scenario': 3400}
+outputs in outputs/phase5

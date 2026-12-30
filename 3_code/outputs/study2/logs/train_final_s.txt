@@ -1,0 +1,10 @@
+sarsa_a0.01_g0.97_e32000_eps0.5_normal_s21 75.25 s
+sarsa_a0.01_g0.97_e32000_eps0.5_normal_s22 75.2 s
+sarsa_a0.01_g0.97_e32000_eps0.5_normal_s23 75.08 s
+sarsa_a0.01_g0.97_e32000_eps0.5_normal_s24 75.0 s
+sarsa_a0.01_g0.97_e32000_eps0.5_normal_s25 75.06 s
+sarsa_a0.01_g0.97_e32000_eps0.5_normal_s26 75.67 s
+sarsa_a0.01_g0.97_e32000_eps0.5_normal_s27 75.5 s
+sarsa_a0.01_g0.97_e32000_eps0.5_normal_s28 75.61 s
+sarsa_a0.01_g0.97_e32000_eps0.5_normal_s29 76.02 s
+sarsa_a0.01_g0.97_e32000_eps0.5_normal_s30 75.85 s

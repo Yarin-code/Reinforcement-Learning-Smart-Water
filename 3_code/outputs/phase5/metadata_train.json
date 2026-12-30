@@ -1,0 +1,23 @@
+{
+  "phase": "5",
+  "stage": "train",
+  "started_utc": "2026-12-03T18:02:01+00:00",
+  "finished_utc": "2026-12-03T18:03:19+00:00",
+  "wall_seconds": 77.5,
+  "command": "python -m smartwater.final_experiments --stage train",
+  "source_hash": "893a51897ad6645f",
+  "config_hash": "b5d69a7a56654f39",
+  "versions": {
+    "python": "3.13.0",
+    "numpy": "2.4.3",
+    "matplotlib": "3.11.2",
+    "pytest": "9.2.0",
+    "platform": "Windows-10-10.0.19045-SP0"
+  },
+  "runs_planned": 4,
+  "runs_ok": 4,
+  "runs_failed": 0,
+  "training_episodes": 32000,
+  "training_steps": 960000,
+  "evaluation_performed": false
+}

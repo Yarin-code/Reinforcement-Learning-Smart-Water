@@ -1,0 +1,459 @@
+{
+ "note": "D: mean difference in the discounted return of a month to the best rule of the scenario, on the test months of each study",
+ "test_months_per_scenario": {
+  "study1": 200,
+  "study2": 200,
+  "study3": 1000,
+  "study4": 2000
+ },
+ "study1": {
+  "normal": {
+   "best_rule": "urban_full",
+   "qlearning": {
+    "D": -0.614,
+    "ci95_low": -0.7352,
+    "ci95_high": -0.4929
+   },
+   "sarsa": {
+    "D": -0.6167,
+    "ci95_low": -0.7602,
+    "ci95_high": -0.4733
+   }
+  },
+  "drought": {
+   "best_rule": "heuristic_rule",
+   "qlearning": {
+    "D": -0.1033,
+    "ci95_low": -0.2907,
+    "ci95_high": 0.084
+   },
+   "sarsa": {
+    "D": 0.1559,
+    "ci95_low": -0.0002,
+    "ci95_high": 0.312
+   }
+  },
+  "heatwave": {
+   "best_rule": "urban_full",
+   "qlearning": {
+    "D": -3.599,
+    "ci95_low": -3.6434,
+    "ci95_high": -3.5546
+   },
+   "sarsa": {
+    "D": -3.1996,
+    "ci95_low": -3.2653,
+    "ci95_high": -3.1339
+   }
+  },
+  "urban_demand_spike": {
+   "best_rule": "heuristic_rule",
+   "qlearning": {
+    "D": -1.3833,
+    "ci95_low": -1.5823,
+    "ci95_high": -1.1844
+   },
+   "sarsa": {
+    "D": -0.9703,
+    "ci95_low": -1.0951,
+    "ci95_high": -0.8455
+   }
+  }
+ },
+ "study2": {
+  "normal": {
+   "best_rule": "myopic_greedy",
+   "qlearning": {
+    "D": -0.6021,
+    "ci95_low": -0.7542,
+    "ci95_high": -0.4499
+   },
+   "sarsa": {
+    "D": -0.7087,
+    "ci95_low": -0.8669,
+    "ci95_high": -0.5506
+   }
+  },
+  "drought": {
+   "best_rule": "myopic_greedy",
+   "qlearning": {
+    "D": 0.2055,
+    "ci95_low": -0.0339,
+    "ci95_high": 0.445
+   },
+   "sarsa": {
+    "D": 0.075,
+    "ci95_low": -0.1815,
+    "ci95_high": 0.3315
+   }
+  },
+  "heatwave": {
+   "best_rule": "urban_full",
+   "qlearning": {
+    "D": -3.1663,
+    "ci95_low": -3.2104,
+    "ci95_high": -3.1223
+   },
+   "sarsa": {
+    "D": -3.0554,
+    "ci95_low": -3.1049,
+    "ci95_high": -3.006
+   }
+  },
+  "urban_demand_spike": {
+   "best_rule": "heuristic_rule",
+   "qlearning": {
+    "D": -1.0145,
+    "ci95_low": -1.1808,
+    "ci95_high": -0.8482
+   },
+   "sarsa": {
+    "D": -0.8109,
+    "ci95_low": -0.925,
+    "ci95_high": -0.6969
+   }
+  }
+ },
+ "study3": {
+  "normal": {
+   "best_rule": "urban_full",
+   "study3": {
+    "D": -0.5374,
+    "ci95_low": -0.6101,
+    "ci95_high": -0.4647
+   }
+  },
+  "drought": {
+   "best_rule": "urban_full",
+   "study3": {
+    "D": 0.3666,
+    "ci95_low": 0.2682,
+    "ci95_high": 0.4651
+   }
+  },
+  "heatwave": {
+   "best_rule": "urban_full",
+   "study3": {
+    "D": -1.8333,
+    "ci95_low": -1.8594,
+    "ci95_high": -1.8073
+   }
+  },
+  "urban_demand_spike": {
+   "best_rule": "heuristic_rule",
+   "study3": {
+    "D": -1.094,
+    "ci95_low": -1.1536,
+    "ci95_high": -1.0343
+   }
+  }
+ },
+ "study4": {
+  "normal": {
+   "best_rule": "urban_full",
+   "final": {
+    "D": 0.2343,
+    "ci95_low": 0.1724,
+    "ci95_high": 0.2962
+   },
+   "study3_settings": {
+    "D": -0.4589,
+    "ci95_low": -0.5049,
+    "ci95_high": -0.4129
+   },
+   "share_of_single_months_above_best_rule": 0.4214,
+   "gain_over_each_rule": {
+    "balanced_full": 0.6255,
+    "balanced_conservative": 1.6036,
+    "urban_full": 0.2343,
+    "random_policy": 2.251,
+    "heuristic_rule": 0.71,
+    "myopic_greedy": 0.309
+   },
+   "physical": {
+    "balanced_full": {
+     "essential_shortfall_volume": 0.0,
+     "final_mean_health": 0.9498,
+     "mean_daily_stress": 0.0468,
+     "optional_served_frac": 0.8006
+    },
+    "balanced_conservative": {
+     "essential_shortfall_volume": 0.0,
+     "final_mean_health": 0.9448,
+     "mean_daily_stress": 0.0504,
+     "optional_served_frac": 0.7744
+    },
+    "urban_full": {
+     "essential_shortfall_volume": 0.0,
+     "final_mean_health": 0.8957,
+     "mean_daily_stress": 0.0862,
+     "optional_served_frac": 0.8695
+    },
+    "random_policy": {
+     "essential_shortfall_volume": 0.0,
+     "final_mean_health": 0.9491,
+     "mean_daily_stress": 0.0471,
+     "optional_served_frac": 0.7509
+    },
+    "heuristic_rule": {
+     "essential_shortfall_volume": 0.0,
+     "final_mean_health": 0.9564,
+     "mean_daily_stress": 0.0426,
+     "optional_served_frac": 0.792
+    },
+    "myopic_greedy": {
+     "essential_shortfall_volume": 0.0,
+     "final_mean_health": 0.8841,
+     "mean_daily_stress": 0.0954,
+     "optional_served_frac": 0.8814
+    },
+    "study3_settings": {
+     "essential_shortfall_volume": 0.0,
+     "final_mean_health": 0.9356,
+     "mean_daily_stress": 0.0585,
+     "optional_served_frac": 0.8162
+    },
+    "study4": {
+     "essential_shortfall_volume": 0.0,
+     "final_mean_health": 0.9462,
+     "mean_daily_stress": 0.0498,
+     "optional_served_frac": 0.8258
+    }
+   }
+  },
+  "drought": {
+   "best_rule": "urban_full",
+   "final": {
+    "D": 1.2071,
+    "ci95_low": 1.0953,
+    "ci95_high": 1.319
+   },
+   "study3_settings": {
+    "D": 0.5832,
+    "ci95_low": 0.5184,
+    "ci95_high": 0.648
+   },
+   "share_of_single_months_above_best_rule": 0.6318,
+   "gain_over_each_rule": {
+    "balanced_full": 1.5944,
+    "balanced_conservative": 1.4586,
+    "urban_full": 1.2071,
+    "random_policy": 1.987,
+    "heuristic_rule": 1.2579,
+    "myopic_greedy": 1.2676
+   },
+   "physical": {
+    "balanced_full": {
+     "essential_shortfall_volume": 156.7,
+     "final_mean_health": 0.7584,
+     "mean_daily_stress": 0.184,
+     "optional_served_frac": 0.5233
+    },
+    "balanced_conservative": {
+     "essential_shortfall_volume": 76.3675,
+     "final_mean_health": 0.7335,
+     "mean_daily_stress": 0.2008,
+     "optional_served_frac": 0.4943
+    },
+    "urban_full": {
+     "essential_shortfall_volume": 160.9905,
+     "final_mean_health": 0.6516,
+     "mean_daily_stress": 0.256,
+     "optional_served_frac": 0.6202
+    },
+    "random_policy": {
+     "essential_shortfall_volume": 95.7966,
+     "final_mean_health": 0.7475,
+     "mean_daily_stress": 0.1914,
+     "optional_served_frac": 0.4835
+    },
+    "heuristic_rule": {
+     "essential_shortfall_volume": 138.3566,
+     "final_mean_health": 0.773,
+     "mean_daily_stress": 0.1748,
+     "optional_served_frac": 0.5097
+    },
+    "myopic_greedy": {
+     "essential_shortfall_volume": 152.1024,
+     "final_mean_health": 0.6317,
+     "mean_daily_stress": 0.2711,
+     "optional_served_frac": 0.632
+    },
+    "study3_settings": {
+     "essential_shortfall_volume": 105.0155,
+     "final_mean_health": 0.7061,
+     "mean_daily_stress": 0.2209,
+     "optional_served_frac": 0.5623
+    },
+    "study4": {
+     "essential_shortfall_volume": 75.8045,
+     "final_mean_health": 0.745,
+     "mean_daily_stress": 0.1948,
+     "optional_served_frac": 0.5332
+    }
+   }
+  },
+  "heatwave": {
+   "best_rule": "urban_full",
+   "final": {
+    "D": 0.6268,
+    "ci95_low": 0.603,
+    "ci95_high": 0.6506
+   },
+   "study3_settings": {
+    "D": -1.7331,
+    "ci95_low": -1.7476,
+    "ci95_high": -1.7187
+   },
+   "share_of_single_months_above_best_rule": 0.8632,
+   "gain_over_each_rule": {
+    "balanced_full": 3.6942,
+    "balanced_conservative": 4.4337,
+    "urban_full": 0.6268,
+    "random_policy": 4.0556,
+    "heuristic_rule": 4.8905,
+    "myopic_greedy": 0.7874
+   },
+   "physical": {
+    "balanced_full": {
+     "essential_shortfall_volume": 0.0,
+     "final_mean_health": 0.0,
+     "mean_daily_stress": 0.8408,
+     "optional_served_frac": 0.1134
+    },
+    "balanced_conservative": {
+     "essential_shortfall_volume": 0.0,
+     "final_mean_health": 0.0,
+     "mean_daily_stress": 0.8506,
+     "optional_served_frac": 0.1082
+    },
+    "urban_full": {
+     "essential_shortfall_volume": 0.0,
+     "final_mean_health": 0.0,
+     "mean_daily_stress": 0.8753,
+     "optional_served_frac": 0.2739
+    },
+    "random_policy": {
+     "essential_shortfall_volume": 0.0,
+     "final_mean_health": 0.0,
+     "mean_daily_stress": 0.8387,
+     "optional_served_frac": 0.1074
+    },
+    "heuristic_rule": {
+     "essential_shortfall_volume": 0.0,
+     "final_mean_health": 0.0,
+     "mean_daily_stress": 0.8376,
+     "optional_served_frac": 0.0663
+    },
+    "myopic_greedy": {
+     "essential_shortfall_volume": 0.0,
+     "final_mean_health": 0.0,
+     "mean_daily_stress": 0.8878,
+     "optional_served_frac": 0.2857
+    },
+    "study3_settings": {
+     "essential_shortfall_volume": 0.0,
+     "final_mean_health": 0.0,
+     "mean_daily_stress": 0.8241,
+     "optional_served_frac": 0.1494
+    },
+    "study4": {
+     "essential_shortfall_volume": 0.0,
+     "final_mean_health": 0.0043,
+     "mean_daily_stress": 0.7896,
+     "optional_served_frac": 0.1848
+    }
+   }
+  },
+  "urban_demand_spike": {
+   "best_rule": "heuristic_rule",
+   "final": {
+    "D": 0.5737,
+    "ci95_low": 0.5237,
+    "ci95_high": 0.6238
+   },
+   "study3_settings": {
+    "D": -1.0283,
+    "ci95_low": -1.0726,
+    "ci95_high": -0.984
+   },
+   "share_of_single_months_above_best_rule": 0.6365,
+   "gain_over_each_rule": {
+    "balanced_full": 0.7985,
+    "balanced_conservative": 1.824,
+    "urban_full": 2.6754,
+    "random_policy": 2.1055,
+    "heuristic_rule": 0.5737,
+    "myopic_greedy": 3.0106
+   },
+   "physical": {
+    "balanced_full": {
+     "essential_shortfall_volume": 0.0,
+     "final_mean_health": 0.8989,
+     "mean_daily_stress": 0.0891,
+     "optional_served_frac": 0.6519
+    },
+    "balanced_conservative": {
+     "essential_shortfall_volume": 0.0,
+     "final_mean_health": 0.8952,
+     "mean_daily_stress": 0.0909,
+     "optional_served_frac": 0.6276
+    },
+    "urban_full": {
+     "essential_shortfall_volume": 0.0,
+     "final_mean_health": 0.7336,
+     "mean_daily_stress": 0.202,
+     "optional_served_frac": 0.7302
+    },
+    "random_policy": {
+     "essential_shortfall_volume": 0.0,
+     "final_mean_health": 0.9061,
+     "mean_daily_stress": 0.0827,
+     "optional_served_frac": 0.6106
+    },
+    "heuristic_rule": {
+     "essential_shortfall_volume": 0.0,
+     "final_mean_health": 0.9194,
+     "mean_daily_stress": 0.0759,
+     "optional_served_frac": 0.6425
+    },
+    "myopic_greedy": {
+     "essential_shortfall_volume": 0.0,
+     "final_mean_health": 0.7192,
+     "mean_daily_stress": 0.2127,
+     "optional_served_frac": 0.7345
+    },
+    "study3_settings": {
+     "essential_shortfall_volume": 0.0,
+     "final_mean_health": 0.8792,
+     "mean_daily_stress": 0.1051,
+     "optional_served_frac": 0.6508
+    },
+    "study4": {
+     "essential_shortfall_volume": 0.0,
+     "final_mean_health": 0.9334,
+     "mean_daily_stress": 0.0632,
+     "optional_served_frac": 0.6533
+    }
+   }
+  }
+ },
+ "final_agent_outside_its_scenario": {
+  "drought -> drought": 1.21,
+  "drought -> heatwave": -2.79,
+  "drought -> normal": -1.33,
+  "drought -> urban_demand_spike": -0.99,
+  "heatwave -> drought": -0.67,
+  "heatwave -> heatwave": 0.63,
+  "heatwave -> normal": -1.8,
+  "heatwave -> urban_demand_spike": -1.33,
+  "normal -> drought": 0.84,
+  "normal -> heatwave": -1.26,
+  "normal -> normal": 0.23,
+  "normal -> urban_demand_spike": -0.62,
+  "urban_demand_spike -> drought": 0.13,
+  "urban_demand_spike -> heatwave": -3.24,
+  "urban_demand_spike -> normal": -1.31,
+  "urban_demand_spike -> urban_demand_spike": 0.57
+ }
+}

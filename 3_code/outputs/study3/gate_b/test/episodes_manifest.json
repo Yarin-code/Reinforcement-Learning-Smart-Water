@@ -1,0 +1,8 @@
+{
+ "full_file": "outputs/study3/gate_b/test/episodes.csv.gz",
+ "sha256": "385c9ec0eef1f2a6c63efb3cfcfb352c9fe80b921269b18a22c2bd4dcbd65604",
+ "rows": 148000,
+ "compact_file": "outputs/study3/gate_b/test/episodes_compact.csv.gz",
+ "compact_sha256": "27224847bb037010013f76b1436a8a3aa2627660895573fb8d7a65f8b8ba71d9",
+ "note": "full per-episode file (all metrics, unrounded) kept locally, excluded from git for size; compact extract keeps the key columns unrounded"
+}

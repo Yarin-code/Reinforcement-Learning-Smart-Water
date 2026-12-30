@@ -1,0 +1,89 @@
+[
+ {
+  "workers": 6,
+  "wall_seconds": 1272.3,
+  "results": [
+   {
+    "name": "tile_sarsa_a0.1_g0.97_fixeps_raw_s51",
+    "status": "trained",
+    "final_snapshot": "tile_sarsa_a0.1_g0.97_e128000_fixeps_raw_s51",
+    "runtime_seconds_total": 634.5,
+    "max_abs_weight": 2.2427833166874733,
+    "mean_abs_td_last_1000": 1.1995829753604592,
+    "behaviour_return_last_1000": -5.353904770817888
+   },
+   {
+    "name": "tile_sarsa_a0.1_g0.97_fixeps_raw_s52",
+    "status": "trained",
+    "final_snapshot": "tile_sarsa_a0.1_g0.97_e128000_fixeps_raw_s52",
+    "runtime_seconds_total": 636.62,
+    "max_abs_weight": 2.289552081758177,
+    "mean_abs_td_last_1000": 1.1979452590575599,
+    "behaviour_return_last_1000": -5.191963450266644
+   },
+   {
+    "name": "tile_sarsa_a0.1_g0.97_fixeps_raw_s53",
+    "status": "trained",
+    "final_snapshot": "tile_sarsa_a0.1_g0.97_e128000_fixeps_raw_s53",
+    "runtime_seconds_total": 637.24,
+    "max_abs_weight": 2.3770105711403895,
+    "mean_abs_td_last_1000": 1.2269292613676286,
+    "behaviour_return_last_1000": -5.443807795660404
+   },
+   {
+    "name": "tile_sarsa_a0.15_g0.97_fixeps_raw_s51",
+    "status": "trained",
+    "final_snapshot": "tile_sarsa_a0.15_g0.97_e128000_fixeps_raw_s51",
+    "runtime_seconds_total": 624.53,
+    "max_abs_weight": 2.5983412898233724,
+    "mean_abs_td_last_1000": 1.2462732409140678,
+    "behaviour_return_last_1000": -5.452316814010285
+   },
+   {
+    "name": "tile_sarsa_a0.15_g0.97_fixeps_raw_s52",
+    "status": "trained",
+    "final_snapshot": "tile_sarsa_a0.15_g0.97_e128000_fixeps_raw_s52",
+    "runtime_seconds_total": 627.42,
+    "max_abs_weight": 2.5872345342370693,
+    "mean_abs_td_last_1000": 1.2300695728920827,
+    "behaviour_return_last_1000": -5.34771911385524
+   },
+   {
+    "name": "tile_sarsa_a0.15_g0.97_fixeps_raw_s53",
+    "status": "trained",
+    "final_snapshot": "tile_sarsa_a0.15_g0.97_e128000_fixeps_raw_s53",
+    "runtime_seconds_total": 628.66,
+    "max_abs_weight": 2.4853490502582445,
+    "mean_abs_td_last_1000": 1.2589291758616015,
+    "behaviour_return_last_1000": -5.531696788107916
+   },
+   {
+    "name": "tile_sarsa_a0.2_g0.97_fixeps_raw_s51",
+    "status": "trained",
+    "final_snapshot": "tile_sarsa_a0.2_g0.97_e128000_fixeps_raw_s51",
+    "runtime_seconds_total": 539.07,
+    "max_abs_weight": 2.865139763251511,
+    "mean_abs_td_last_1000": 1.269641599763434,
+    "behaviour_return_last_1000": -5.7937709105962725
+   },
+   {
+    "name": "tile_sarsa_a0.2_g0.97_fixeps_raw_s52",
+    "status": "trained",
+    "final_snapshot": "tile_sarsa_a0.2_g0.97_e128000_fixeps_raw_s52",
+    "runtime_seconds_total": 540.62,
+    "max_abs_weight": 2.865142135513402,
+    "mean_abs_td_last_1000": 1.267588576210779,
+    "behaviour_return_last_1000": -5.493744168062428
+   },
+   {
+    "name": "tile_sarsa_a0.2_g0.97_fixeps_raw_s53",
+    "status": "trained",
+    "final_snapshot": "tile_sarsa_a0.2_g0.97_e128000_fixeps_raw_s53",
+    "runtime_seconds_total": 541.33,
+    "max_abs_weight": 2.851970018553196,
+    "mean_abs_td_last_1000": 1.2900336203164064,
+    "behaviour_return_last_1000": -5.651055277915702
+   }
+  ]
+ }
+]

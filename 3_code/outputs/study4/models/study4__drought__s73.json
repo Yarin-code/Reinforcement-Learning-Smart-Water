@@ -1,0 +1,2048 @@
+{
+  "model_format": "study3-tile-sarsa-npz-v1",
+  "algorithm": "tile_sarsa",
+  "alpha_effective": 0.1,
+  "alpha_per_feature": 0.003125,
+  "gamma": 0.97,
+  "agent_seed": 73,
+  "n_actions": 15,
+  "n_features": 95040,
+  "n_active": 32,
+  "weights_shape": [
+    15,
+    95040
+  ],
+  "weights_dtype": "float64",
+  "feature_schema": {
+    "schema_version": "study4-tiles-v1",
+    "n_tilings": 8,
+    "odd_offsets": [
+      1,
+      3,
+      5,
+      7
+    ],
+    "offset_formula": "c_j = floor(round(B_j*u_j + ((t*odd_j) % 8)/8, 9)), coords 0..B_j",
+    "groups": [
+      {
+        "name": "G0",
+        "inputs": [
+          "available",
+          "soil_A",
+          "soil_B",
+          "day"
+        ],
+        "bins": [
+          6,
+          6,
+          6,
+          4
+        ],
+        "offset": 0,
+        "size": 41160
+      },
+      {
+        "name": "G1",
+        "inputs": [
+          "available",
+          "health_A",
+          "health_B",
+          "day"
+        ],
+        "bins": [
+          6,
+          4,
+          4,
+          4
+        ],
+        "offset": 41160,
+        "size": 21000
+      },
+      {
+        "name": "G2",
+        "inputs": [
+          "available",
+          "optional_pressure",
+          "day"
+        ],
+        "bins": [
+          6,
+          6,
+          4
+        ],
+        "offset": 62160,
+        "size": 5880
+      },
+      {
+        "name": "G3",
+        "inputs": [
+          "available",
+          "optional_pressure",
+          "soil_A",
+          "soil_B"
+        ],
+        "bins": [
+          8,
+          4,
+          4,
+          4
+        ],
+        "offset": 68040,
+        "size": 27000
+      }
+    ],
+    "n_features": 95040,
+    "n_active": 32,
+    "normalisation": {
+      "available": 1200.0,
+      "day": 29,
+      "optional_pressure": 310.0
+    }
+  },
+  "feature_schema_hash": "1363968a955b4bb5",
+  "updates": 7680000,
+  "coverage": {
+    "features": 95040,
+    "features_visited": 25572,
+    "action_feature_pairs_updated": 326256,
+    "total_decisions": 7680000,
+    "groups": [
+      {
+        "group": 0,
+        "features": 41160,
+        "features_visited": 12366,
+        "action_feature_pairs_updated": 156597
+      },
+      {
+        "group": 1,
+        "features": 21000,
+        "features_visited": 9069,
+        "action_feature_pairs_updated": 112289
+      },
+      {
+        "group": 2,
+        "features": 5880,
+        "features_visited": 1136,
+        "action_feature_pairs_updated": 16968
+      },
+      {
+        "group": 3,
+        "features": 27000,
+        "features_visited": 3001,
+        "action_feature_pairs_updated": 40402
+      }
+    ]
+  },
+  "model_hash": "ea18a222ab3ea3140ab08ccf",
+  "name": "study4__drought__s73",
+  "study": 4,
+  "configuration": "study4",
+  "tiles": "study4",
+  "training_scenarios": [
+    "drought"
+  ],
+  "training_seed": 73,
+  "episodes": 256000,
+  "training_env_seeds": [
+    73000000,
+    73255999
+  ],
+  "step_schedule": {
+    "alpha_effective": 0.1,
+    "decreasing": true,
+    "hold_fraction": 0.3,
+    "rule": "constant, then linear to 0 at the end"
+  },
+  "epsilon_schedule": {
+    "start": 0.5,
+    "end": 0.05,
+    "decay_fraction": 0.8
+  },
+  "reference_gamma": 0.97,
+  "config_label": "calibrated-K700",
+  "config_hash": "494ca47f19d52a86",
+  "source_hash": "3f5409742f26e149",
+  "protocol_sha256": "0afd19492bca0662648b59af37edf27120386edfbfb9c392924063021d4f7f43",
+  "runtime_seconds": 844.8,
+  "training_curve_per_1000_episodes": [
+    {
+      "episodes_completed": 1000,
+      "epsilon": 0.497804931640625,
+      "alpha_effective": 0.1,
+      "mean_training_return": -21.965945742708602,
+      "mean_abs_td_error": 1.3750197201901684
+    },
+    {
+      "episodes_completed": 2000,
+      "epsilon": 0.495607666015625,
+      "alpha_effective": 0.1,
+      "mean_training_return": -20.763678066377548,
+      "mean_abs_td_error": 1.702141934792777
+    },
+    {
+      "episodes_completed": 3000,
+      "epsilon": 0.493410400390625,
+      "alpha_effective": 0.1,
+      "mean_training_return": -20.824167590214422,
+      "mean_abs_td_error": 2.013050877837669
+    },
+    {
+      "episodes_completed": 4000,
+      "epsilon": 0.491213134765625,
+      "alpha_effective": 0.1,
+      "mean_training_return": -21.94162105205126,
+      "mean_abs_td_error": 2.2601380766997616
+    },
+    {
+      "episodes_completed": 5000,
+      "epsilon": 0.489015869140625,
+      "alpha_effective": 0.1,
+      "mean_training_return": -21.079669210663145,
+      "mean_abs_td_error": 2.340052018340409
+    },
+    {
+      "episodes_completed": 6000,
+      "epsilon": 0.486818603515625,
+      "alpha_effective": 0.1,
+      "mean_training_return": -21.887445537125735,
+      "mean_abs_td_error": 2.4781724148380366
+    },
+    {
+      "episodes_completed": 7000,
+      "epsilon": 0.484621337890625,
+      "alpha_effective": 0.1,
+      "mean_training_return": -22.039486541999356,
+      "mean_abs_td_error": 2.518997227258791
+    },
+    {
+      "episodes_completed": 8000,
+      "epsilon": 0.482424072265625,
+      "alpha_effective": 0.1,
+      "mean_training_return": -20.947952989508003,
+      "mean_abs_td_error": 2.5261638913262745
+    },
+    {
+      "episodes_completed": 9000,
+      "epsilon": 0.480226806640625,
+      "alpha_effective": 0.1,
+      "mean_training_return": -21.630422609083347,
+      "mean_abs_td_error": 2.539063494016039
+    },
+    {
+      "episodes_completed": 10000,
+      "epsilon": 0.478029541015625,
+      "alpha_effective": 0.1,
+      "mean_training_return": -20.961552425253863,
+      "mean_abs_td_error": 2.555864489538341
+    },
+    {
+      "episodes_completed": 11000,
+      "epsilon": 0.475832275390625,
+      "alpha_effective": 0.1,
+      "mean_training_return": -20.777003995483142,
+      "mean_abs_td_error": 2.5520454317021524
+    },
+    {
+      "episodes_completed": 12000,
+      "epsilon": 0.473635009765625,
+      "alpha_effective": 0.1,
+      "mean_training_return": -21.242972868873373,
+      "mean_abs_td_error": 2.577724450835692
+    },
+    {
+      "episodes_completed": 13000,
+      "epsilon": 0.471437744140625,
+      "alpha_effective": 0.1,
+      "mean_training_return": -22.564988609849376,
+      "mean_abs_td_error": 2.5673683673331014
+    },
+    {
+      "episodes_completed": 14000,
+      "epsilon": 0.469240478515625,
+      "alpha_effective": 0.1,
+      "mean_training_return": -21.895172445991417,
+      "mean_abs_td_error": 2.6156654106152164
+    },
+    {
+      "episodes_completed": 15000,
+      "epsilon": 0.467043212890625,
+      "alpha_effective": 0.1,
+      "mean_training_return": -20.54971450060337,
+      "mean_abs_td_error": 2.6013408418621218
+    },
+    {
+      "episodes_completed": 16000,
+      "epsilon": 0.464845947265625,
+      "alpha_effective": 0.1,
+      "mean_training_return": -20.921795812964703,
+      "mean_abs_td_error": 2.5755280365198505
+    },
+    {
+      "episodes_completed": 17000,
+      "epsilon": 0.462648681640625,
+      "alpha_effective": 0.1,
+      "mean_training_return": -21.26001001428956,
+      "mean_abs_td_error": 2.5645057400777223
+    },
+    {
+      "episodes_completed": 18000,
+      "epsilon": 0.460451416015625,
+      "alpha_effective": 0.1,
+      "mean_training_return": -21.747898454725036,
+      "mean_abs_td_error": 2.610775506686342
+    },
+    {
+      "episodes_completed": 19000,
+      "epsilon": 0.458254150390625,
+      "alpha_effective": 0.1,
+      "mean_training_return": -20.816584807609406,
+      "mean_abs_td_error": 2.571887346504047
+    },
+    {
+      "episodes_completed": 20000,
+      "epsilon": 0.456056884765625,
+      "alpha_effective": 0.1,
+      "mean_training_return": -21.130130880785646,
+      "mean_abs_td_error": 2.593534922337091
+    },
+    {
+      "episodes_completed": 21000,
+      "epsilon": 0.453859619140625,
+      "alpha_effective": 0.1,
+      "mean_training_return": -21.999166715249622,
+      "mean_abs_td_error": 2.624151528108069
+    },
+    {
+      "episodes_completed": 22000,
+      "epsilon": 0.451662353515625,
+      "alpha_effective": 0.1,
+      "mean_training_return": -20.164861729472708,
+      "mean_abs_td_error": 2.5930285711263052
+    },
+    {
+      "episodes_completed": 23000,
+      "epsilon": 0.449465087890625,
+      "alpha_effective": 0.1,
+      "mean_training_return": -20.098113636995798,
+      "mean_abs_td_error": 2.5606497733710047
+    },
+    {
+      "episodes_completed": 24000,
+      "epsilon": 0.447267822265625,
+      "alpha_effective": 0.1,
+      "mean_training_return": -20.617719864977776,
+      "mean_abs_td_error": 2.577418239054181
+    },
+    {
+      "episodes_completed": 25000,
+      "epsilon": 0.445070556640625,
+      "alpha_effective": 0.1,
+      "mean_training_return": -21.573556213066144,
+      "mean_abs_td_error": 2.6149624568146805
+    },
+    {
+      "episodes_completed": 26000,
+      "epsilon": 0.442873291015625,
+      "alpha_effective": 0.1,
+      "mean_training_return": -21.289631964687267,
+      "mean_abs_td_error": 2.614493110420807
+    },
+    {
+      "episodes_completed": 27000,
+      "epsilon": 0.440676025390625,
+      "alpha_effective": 0.1,
+      "mean_training_return": -21.42334361161286,
+      "mean_abs_td_error": 2.5912424941771013
+    },
+    {
+      "episodes_completed": 28000,
+      "epsilon": 0.438478759765625,
+      "alpha_effective": 0.1,
+      "mean_training_return": -21.772058079263545,
+      "mean_abs_td_error": 2.642072212384683
+    },
+    {
+      "episodes_completed": 29000,
+      "epsilon": 0.436281494140625,
+      "alpha_effective": 0.1,
+      "mean_training_return": -21.903632674781534,
+      "mean_abs_td_error": 2.6688703477357123
+    },
+    {
+      "episodes_completed": 30000,
+      "epsilon": 0.434084228515625,
+      "alpha_effective": 0.1,
+      "mean_training_return": -21.640643922152485,
+      "mean_abs_td_error": 2.6312659940095307
+    },
+    {
+      "episodes_completed": 31000,
+      "epsilon": 0.431886962890625,
+      "alpha_effective": 0.1,
+      "mean_training_return": -21.22918051091506,
+      "mean_abs_td_error": 2.6612786801088264
+    },
+    {
+      "episodes_completed": 32000,
+      "epsilon": 0.429689697265625,
+      "alpha_effective": 0.1,
+      "mean_training_return": -20.186509319193107,
+      "mean_abs_td_error": 2.6032500560885867
+    },
+    {
+      "episodes_completed": 33000,
+      "epsilon": 0.427492431640625,
+      "alpha_effective": 0.1,
+      "mean_training_return": -21.09368066231822,
+      "mean_abs_td_error": 2.6372846045085137
+    },
+    {
+      "episodes_completed": 34000,
+      "epsilon": 0.425295166015625,
+      "alpha_effective": 0.1,
+      "mean_training_return": -21.032650288874123,
+      "mean_abs_td_error": 2.6495021622047967
+    },
+    {
+      "episodes_completed": 35000,
+      "epsilon": 0.423097900390625,
+      "alpha_effective": 0.1,
+      "mean_training_return": -21.364248670761235,
+      "mean_abs_td_error": 2.666363176021069
+    },
+    {
+      "episodes_completed": 36000,
+      "epsilon": 0.420900634765625,
+      "alpha_effective": 0.1,
+      "mean_training_return": -21.289807443748572,
+      "mean_abs_td_error": 2.6205675299759705
+    },
+    {
+      "episodes_completed": 37000,
+      "epsilon": 0.418703369140625,
+      "alpha_effective": 0.1,
+      "mean_training_return": -21.457930853684523,
+      "mean_abs_td_error": 2.6739242605956317
+    },
+    {
+      "episodes_completed": 38000,
+      "epsilon": 0.416506103515625,
+      "alpha_effective": 0.1,
+      "mean_training_return": -21.014596837001076,
+      "mean_abs_td_error": 2.6714052452337973
+    },
+    {
+      "episodes_completed": 39000,
+      "epsilon": 0.414308837890625,
+      "alpha_effective": 0.1,
+      "mean_training_return": -21.8142935148873,
+      "mean_abs_td_error": 2.647333406515997
+    },
+    {
+      "episodes_completed": 40000,
+      "epsilon": 0.412111572265625,
+      "alpha_effective": 0.1,
+      "mean_training_return": -20.392835371487724,
+      "mean_abs_td_error": 2.6410052135339783
+    },
+    {
+      "episodes_completed": 41000,
+      "epsilon": 0.409914306640625,
+      "alpha_effective": 0.1,
+      "mean_training_return": -21.22857044033755,
+      "mean_abs_td_error": 2.6775930868766107
+    },
+    {
+      "episodes_completed": 42000,
+      "epsilon": 0.407717041015625,
+      "alpha_effective": 0.1,
+      "mean_training_return": -20.951194567724343,
+      "mean_abs_td_error": 2.652643462223398
+    },
+    {
+      "episodes_completed": 43000,
+      "epsilon": 0.405519775390625,
+      "alpha_effective": 0.1,
+      "mean_training_return": -20.437085539592662,
+      "mean_abs_td_error": 2.626056225092744
+    },
+    {
+      "episodes_completed": 44000,
+      "epsilon": 0.403322509765625,
+      "alpha_effective": 0.1,
+      "mean_training_return": -21.45988579126441,
+      "mean_abs_td_error": 2.658479371552207
+    },
+    {
+      "episodes_completed": 45000,
+      "epsilon": 0.401125244140625,
+      "alpha_effective": 0.1,
+      "mean_training_return": -20.826605938512653,
+      "mean_abs_td_error": 2.65930647940926
+    },
+    {
+      "episodes_completed": 46000,
+      "epsilon": 0.398927978515625,
+      "alpha_effective": 0.1,
+      "mean_training_return": -20.85654045781697,
+      "mean_abs_td_error": 2.645063301262854
+    },
+    {
+      "episodes_completed": 47000,
+      "epsilon": 0.396730712890625,
+      "alpha_effective": 0.1,
+      "mean_training_return": -20.74784921138632,
+      "mean_abs_td_error": 2.6724764367157405
+    },
+    {
+      "episodes_completed": 48000,
+      "epsilon": 0.394533447265625,
+      "alpha_effective": 0.1,
+      "mean_training_return": -20.650354560179665,
+      "mean_abs_td_error": 2.6629368679225363
+    },
+    {
+      "episodes_completed": 49000,
+      "epsilon": 0.392336181640625,
+      "alpha_effective": 0.1,
+      "mean_training_return": -21.206883428978635,
+      "mean_abs_td_error": 2.6569228760153445
+    },
+    {
+      "episodes_completed": 50000,
+      "epsilon": 0.390138916015625,
+      "alpha_effective": 0.1,
+      "mean_training_return": -20.895947674360674,
+      "mean_abs_td_error": 2.6384494410312382
+    },
+    {
+      "episodes_completed": 51000,
+      "epsilon": 0.387941650390625,
+      "alpha_effective": 0.1,
+      "mean_training_return": -20.586937158618017,
+      "mean_abs_td_error": 2.6615543903406147
+    },
+    {
+      "episodes_completed": 52000,
+      "epsilon": 0.385744384765625,
+      "alpha_effective": 0.1,
+      "mean_training_return": -21.6007381330006,
+      "mean_abs_td_error": 2.703077911368918
+    },
+    {
+      "episodes_completed": 53000,
+      "epsilon": 0.383547119140625,
+      "alpha_effective": 0.1,
+      "mean_training_return": -21.08644257744127,
+      "mean_abs_td_error": 2.6593015618586633
+    },
+    {
+      "episodes_completed": 54000,
+      "epsilon": 0.381349853515625,
+      "alpha_effective": 0.1,
+      "mean_training_return": -21.264755276677047,
+      "mean_abs_td_error": 2.6426445872284114
+    },
+    {
+      "episodes_completed": 55000,
+      "epsilon": 0.379152587890625,
+      "alpha_effective": 0.1,
+      "mean_training_return": -21.048236696431204,
+      "mean_abs_td_error": 2.6744446368449206
+    },
+    {
+      "episodes_completed": 56000,
+      "epsilon": 0.376955322265625,
+      "alpha_effective": 0.1,
+      "mean_training_return": -21.49204544257345,
+      "mean_abs_td_error": 2.6904355971724807
+    },
+    {
+      "episodes_completed": 57000,
+      "epsilon": 0.374758056640625,
+      "alpha_effective": 0.1,
+      "mean_training_return": -21.47577266236281,
+      "mean_abs_td_error": 2.669527604630149
+    },
+    {
+      "episodes_completed": 58000,
+      "epsilon": 0.372560791015625,
+      "alpha_effective": 0.1,
+      "mean_training_return": -21.196042397171563,
+      "mean_abs_td_error": 2.6526990600380747
+    },
+    {
+      "episodes_completed": 59000,
+      "epsilon": 0.370363525390625,
+      "alpha_effective": 0.1,
+      "mean_training_return": -21.1530829623982,
+      "mean_abs_td_error": 2.6284584337266113
+    },
+    {
+      "episodes_completed": 60000,
+      "epsilon": 0.368166259765625,
+      "alpha_effective": 0.1,
+      "mean_training_return": -21.88159924924689,
+      "mean_abs_td_error": 2.7037287300823656
+    },
+    {
+      "episodes_completed": 61000,
+      "epsilon": 0.365968994140625,
+      "alpha_effective": 0.1,
+      "mean_training_return": -21.052873928326296,
+      "mean_abs_td_error": 2.6844171604647538
+    },
+    {
+      "episodes_completed": 62000,
+      "epsilon": 0.363771728515625,
+      "alpha_effective": 0.1,
+      "mean_training_return": -20.248425561839255,
+      "mean_abs_td_error": 2.656336529714794
+    },
+    {
+      "episodes_completed": 63000,
+      "epsilon": 0.361574462890625,
+      "alpha_effective": 0.1,
+      "mean_training_return": -21.619311257544076,
+      "mean_abs_td_error": 2.656952878825122
+    },
+    {
+      "episodes_completed": 64000,
+      "epsilon": 0.359377197265625,
+      "alpha_effective": 0.1,
+      "mean_training_return": -21.32771939039554,
+      "mean_abs_td_error": 2.6609546836785394
+    },
+    {
+      "episodes_completed": 65000,
+      "epsilon": 0.357179931640625,
+      "alpha_effective": 0.1,
+      "mean_training_return": -21.157759825193242,
+      "mean_abs_td_error": 2.6436370743390656
+    },
+    {
+      "episodes_completed": 66000,
+      "epsilon": 0.354982666015625,
+      "alpha_effective": 0.1,
+      "mean_training_return": -21.496433407090993,
+      "mean_abs_td_error": 2.699613338522774
+    },
+    {
+      "episodes_completed": 67000,
+      "epsilon": 0.352785400390625,
+      "alpha_effective": 0.1,
+      "mean_training_return": -21.067362836355223,
+      "mean_abs_td_error": 2.6617199813088526
+    },
+    {
+      "episodes_completed": 68000,
+      "epsilon": 0.350588134765625,
+      "alpha_effective": 0.1,
+      "mean_training_return": -20.576527911256015,
+      "mean_abs_td_error": 2.643042257948762
+    },
+    {
+      "episodes_completed": 69000,
+      "epsilon": 0.348390869140625,
+      "alpha_effective": 0.1,
+      "mean_training_return": -21.164282783652702,
+      "mean_abs_td_error": 2.641374612522018
+    },
+    {
+      "episodes_completed": 70000,
+      "epsilon": 0.346193603515625,
+      "alpha_effective": 0.1,
+      "mean_training_return": -21.609221174354076,
+      "mean_abs_td_error": 2.7011394984336894
+    },
+    {
+      "episodes_completed": 71000,
+      "epsilon": 0.343996337890625,
+      "alpha_effective": 0.1,
+      "mean_training_return": -21.472642810774868,
+      "mean_abs_td_error": 2.6736961707203264
+    },
+    {
+      "episodes_completed": 72000,
+      "epsilon": 0.341799072265625,
+      "alpha_effective": 0.1,
+      "mean_training_return": -21.085589889519127,
+      "mean_abs_td_error": 2.6671255402466434
+    },
+    {
+      "episodes_completed": 73000,
+      "epsilon": 0.339601806640625,
+      "alpha_effective": 0.1,
+      "mean_training_return": -20.293463726848543,
+      "mean_abs_td_error": 2.66007142828984
+    },
+    {
+      "episodes_completed": 74000,
+      "epsilon": 0.337404541015625,
+      "alpha_effective": 0.1,
+      "mean_training_return": -20.540257840948367,
+      "mean_abs_td_error": 2.6416131194462076
+    },
+    {
+      "episodes_completed": 75000,
+      "epsilon": 0.335207275390625,
+      "alpha_effective": 0.1,
+      "mean_training_return": -20.00899043488742,
+      "mean_abs_td_error": 2.6358751424816655
+    },
+    {
+      "episodes_completed": 76000,
+      "epsilon": 0.333010009765625,
+      "alpha_effective": 0.1,
+      "mean_training_return": -20.95827044151286,
+      "mean_abs_td_error": 2.6391864508720975
+    },
+    {
+      "episodes_completed": 77000,
+      "epsilon": 0.330812744140625,
+      "alpha_effective": 0.09988895089285715,
+      "mean_training_return": -19.959949533011724,
+      "mean_abs_td_error": 2.6264869810484264
+    },
+    {
+      "episodes_completed": 78000,
+      "epsilon": 0.328615478515625,
+      "alpha_effective": 0.09933091517857144,
+      "mean_training_return": -21.023474524323383,
+      "mean_abs_td_error": 2.689183529429949
+    },
+    {
+      "episodes_completed": 79000,
+      "epsilon": 0.326418212890625,
+      "alpha_effective": 0.09877287946428573,
+      "mean_training_return": -20.555172172400745,
+      "mean_abs_td_error": 2.673324906764361
+    },
+    {
+      "episodes_completed": 80000,
+      "epsilon": 0.324220947265625,
+      "alpha_effective": 0.09821484375000002,
+      "mean_training_return": -21.096344303972284,
+      "mean_abs_td_error": 2.6776009024490466
+    },
+    {
+      "episodes_completed": 81000,
+      "epsilon": 0.322023681640625,
+      "alpha_effective": 0.09765680803571429,
+      "mean_training_return": -22.038201281635928,
+      "mean_abs_td_error": 2.6677527339873324
+    },
+    {
+      "episodes_completed": 82000,
+      "epsilon": 0.319826416015625,
+      "alpha_effective": 0.09709877232142859,
+      "mean_training_return": -21.846473340931283,
+      "mean_abs_td_error": 2.688278918263005
+    },
+    {
+      "episodes_completed": 83000,
+      "epsilon": 0.317629150390625,
+      "alpha_effective": 0.09654073660714287,
+      "mean_training_return": -19.875337878734445,
+      "mean_abs_td_error": 2.619969151555134
+    },
+    {
+      "episodes_completed": 84000,
+      "epsilon": 0.315431884765625,
+      "alpha_effective": 0.09598270089285717,
+      "mean_training_return": -21.1416657311942,
+      "mean_abs_td_error": 2.673298425912589
+    },
+    {
+      "episodes_completed": 85000,
+      "epsilon": 0.313234619140625,
+      "alpha_effective": 0.09542466517857144,
+      "mean_training_return": -21.24845288745917,
+      "mean_abs_td_error": 2.712202786208312
+    },
+    {
+      "episodes_completed": 86000,
+      "epsilon": 0.311037353515625,
+      "alpha_effective": 0.09486662946428571,
+      "mean_training_return": -20.901180106373854,
+      "mean_abs_td_error": 2.6273638682215887
+    },
+    {
+      "episodes_completed": 87000,
+      "epsilon": 0.308840087890625,
+      "alpha_effective": 0.09430859375000002,
+      "mean_training_return": -21.604657492029208,
+      "mean_abs_td_error": 2.66792316964323
+    },
+    {
+      "episodes_completed": 88000,
+      "epsilon": 0.306642822265625,
+      "alpha_effective": 0.09375055803571429,
+      "mean_training_return": -21.689527868846298,
+      "mean_abs_td_error": 2.6617226565413827
+    },
+    {
+      "episodes_completed": 89000,
+      "epsilon": 0.304445556640625,
+      "alpha_effective": 0.09319252232142859,
+      "mean_training_return": -21.58562904044321,
+      "mean_abs_td_error": 2.6770717011124696
+    },
+    {
+      "episodes_completed": 90000,
+      "epsilon": 0.302248291015625,
+      "alpha_effective": 0.09263448660714287,
+      "mean_training_return": -20.97580934085018,
+      "mean_abs_td_error": 2.6638308692859907
+    },
+    {
+      "episodes_completed": 91000,
+      "epsilon": 0.300051025390625,
+      "alpha_effective": 0.09207645089285715,
+      "mean_training_return": -21.600915773160093,
+      "mean_abs_td_error": 2.6943309994508344
+    },
+    {
+      "episodes_completed": 92000,
+      "epsilon": 0.297853759765625,
+      "alpha_effective": 0.09151841517857144,
+      "mean_training_return": -21.21609441852494,
+      "mean_abs_td_error": 2.6592642201075183
+    },
+    {
+      "episodes_completed": 93000,
+      "epsilon": 0.295656494140625,
+      "alpha_effective": 0.09096037946428573,
+      "mean_training_return": -20.96649616920989,
+      "mean_abs_td_error": 2.646439417538547
+    },
+    {
+      "episodes_completed": 94000,
+      "epsilon": 0.293459228515625,
+      "alpha_effective": 0.09040234375000002,
+      "mean_training_return": -21.278744592269458,
+      "mean_abs_td_error": 2.668466776211596
+    },
+    {
+      "episodes_completed": 95000,
+      "epsilon": 0.291261962890625,
+      "alpha_effective": 0.0898443080357143,
+      "mean_training_return": -21.674451534392226,
+      "mean_abs_td_error": 2.6856980630499474
+    },
+    {
+      "episodes_completed": 96000,
+      "epsilon": 0.289064697265625,
+      "alpha_effective": 0.08928627232142858,
+      "mean_training_return": -20.98791060714109,
+      "mean_abs_td_error": 2.6257351362000745
+    },
+    {
+      "episodes_completed": 97000,
+      "epsilon": 0.286867431640625,
+      "alpha_effective": 0.08872823660714288,
+      "mean_training_return": -20.626057767231266,
+      "mean_abs_td_error": 2.658997163933264
+    },
+    {
+      "episodes_completed": 98000,
+      "epsilon": 0.284670166015625,
+      "alpha_effective": 0.08817020089285715,
+      "mean_training_return": -21.30598899086604,
+      "mean_abs_td_error": 2.6820835618247902
+    },
+    {
+      "episodes_completed": 99000,
+      "epsilon": 0.282472900390625,
+      "alpha_effective": 0.08761216517857144,
+      "mean_training_return": -19.925728461245164,
+      "mean_abs_td_error": 2.6598965661735203
+    },
+    {
+      "episodes_completed": 100000,
+      "epsilon": 0.280275634765625,
+      "alpha_effective": 0.08705412946428573,
+      "mean_training_return": -20.241751996787677,
+      "mean_abs_td_error": 2.6423468113361985
+    },
+    {
+      "episodes_completed": 101000,
+      "epsilon": 0.278078369140625,
+      "alpha_effective": 0.08649609375000002,
+      "mean_training_return": -20.448386995036948,
+      "mean_abs_td_error": 2.62925796455308
+    },
+    {
+      "episodes_completed": 102000,
+      "epsilon": 0.275881103515625,
+      "alpha_effective": 0.0859380580357143,
+      "mean_training_return": -20.523372286693718,
+      "mean_abs_td_error": 2.613257235301194
+    },
+    {
+      "episodes_completed": 103000,
+      "epsilon": 0.273683837890625,
+      "alpha_effective": 0.08538002232142858,
+      "mean_training_return": -20.5763977063357,
+      "mean_abs_td_error": 2.6227929790263396
+    },
+    {
+      "episodes_completed": 104000,
+      "epsilon": 0.271486572265625,
+      "alpha_effective": 0.08482198660714287,
+      "mean_training_return": -20.48113245191811,
+      "mean_abs_td_error": 2.6434574300211633
+    },
+    {
+      "episodes_completed": 105000,
+      "epsilon": 0.269289306640625,
+      "alpha_effective": 0.08426395089285715,
+      "mean_training_return": -20.268075717854604,
+      "mean_abs_td_error": 2.591965650512647
+    },
+    {
+      "episodes_completed": 106000,
+      "epsilon": 0.267092041015625,
+      "alpha_effective": 0.08370591517857144,
+      "mean_training_return": -20.865489941035985,
+      "mean_abs_td_error": 2.620562192907974
+    },
+    {
+      "episodes_completed": 107000,
+      "epsilon": 0.264894775390625,
+      "alpha_effective": 0.08314787946428573,
+      "mean_training_return": -21.373871261636353,
+      "mean_abs_td_error": 2.649220737005871
+    },
+    {
+      "episodes_completed": 108000,
+      "epsilon": 0.262697509765625,
+      "alpha_effective": 0.08258984375,
+      "mean_training_return": -20.70945881189613,
+      "mean_abs_td_error": 2.617039344194414
+    },
+    {
+      "episodes_completed": 109000,
+      "epsilon": 0.260500244140625,
+      "alpha_effective": 0.08203180803571429,
+      "mean_training_return": -20.765792458056982,
+      "mean_abs_td_error": 2.645814748076822
+    },
+    {
+      "episodes_completed": 110000,
+      "epsilon": 0.258302978515625,
+      "alpha_effective": 0.08147377232142858,
+      "mean_training_return": -20.97723074720303,
+      "mean_abs_td_error": 2.629123726021151
+    },
+    {
+      "episodes_completed": 111000,
+      "epsilon": 0.256105712890625,
+      "alpha_effective": 0.08091573660714287,
+      "mean_training_return": -21.292072215166357,
+      "mean_abs_td_error": 2.6636537340193143
+    },
+    {
+      "episodes_completed": 112000,
+      "epsilon": 0.253908447265625,
+      "alpha_effective": 0.08035770089285715,
+      "mean_training_return": -20.78098068634956,
+      "mean_abs_td_error": 2.627251626601087
+    },
+    {
+      "episodes_completed": 113000,
+      "epsilon": 0.251711181640625,
+      "alpha_effective": 0.07979966517857144,
+      "mean_training_return": -20.703475962828275,
+      "mean_abs_td_error": 2.6169202049212634
+    },
+    {
+      "episodes_completed": 114000,
+      "epsilon": 0.249513916015625,
+      "alpha_effective": 0.07924162946428573,
+      "mean_training_return": -20.543496982071318,
+      "mean_abs_td_error": 2.6330028893999793
+    },
+    {
+      "episodes_completed": 115000,
+      "epsilon": 0.247316650390625,
+      "alpha_effective": 0.07868359375000002,
+      "mean_training_return": -21.015682371734776,
+      "mean_abs_td_error": 2.633385641791825
+    },
+    {
+      "episodes_completed": 116000,
+      "epsilon": 0.245119384765625,
+      "alpha_effective": 0.0781255580357143,
+      "mean_training_return": -21.018415514643287,
+      "mean_abs_td_error": 2.602734934068007
+    },
+    {
+      "episodes_completed": 117000,
+      "epsilon": 0.242922119140625,
+      "alpha_effective": 0.07756752232142859,
+      "mean_training_return": -20.7520717730894,
+      "mean_abs_td_error": 2.6240530090416425
+    },
+    {
+      "episodes_completed": 118000,
+      "epsilon": 0.240724853515625,
+      "alpha_effective": 0.07700948660714287,
+      "mean_training_return": -21.817799495084024,
+      "mean_abs_td_error": 2.6751445155705813
+    },
+    {
+      "episodes_completed": 119000,
+      "epsilon": 0.238527587890625,
+      "alpha_effective": 0.07645145089285715,
+      "mean_training_return": -22.14903590516066,
+      "mean_abs_td_error": 2.6344651851999976
+    },
+    {
+      "episodes_completed": 120000,
+      "epsilon": 0.236330322265625,
+      "alpha_effective": 0.07589341517857144,
+      "mean_training_return": -21.050875963971396,
+      "mean_abs_td_error": 2.6040561861255584
+    },
+    {
+      "episodes_completed": 121000,
+      "epsilon": 0.234133056640625,
+      "alpha_effective": 0.07533537946428573,
+      "mean_training_return": -21.167053493828135,
+      "mean_abs_td_error": 2.6159028589851934
+    },
+    {
+      "episodes_completed": 122000,
+      "epsilon": 0.231935791015625,
+      "alpha_effective": 0.07477734375000002,
+      "mean_training_return": -20.12553955241322,
+      "mean_abs_td_error": 2.599474351684369
+    },
+    {
+      "episodes_completed": 123000,
+      "epsilon": 0.229738525390625,
+      "alpha_effective": 0.07421930803571429,
+      "mean_training_return": -20.81525650426174,
+      "mean_abs_td_error": 2.60120782527575
+    },
+    {
+      "episodes_completed": 124000,
+      "epsilon": 0.227541259765625,
+      "alpha_effective": 0.07366127232142858,
+      "mean_training_return": -20.629338348254283,
+      "mean_abs_td_error": 2.594451668628071
+    },
+    {
+      "episodes_completed": 125000,
+      "epsilon": 0.225343994140625,
+      "alpha_effective": 0.07310323660714287,
+      "mean_training_return": -20.6469002685176,
+      "mean_abs_td_error": 2.6225797752300535
+    },
+    {
+      "episodes_completed": 126000,
+      "epsilon": 0.223146728515625,
+      "alpha_effective": 0.07254520089285715,
+      "mean_training_return": -20.290312146564876,
+      "mean_abs_td_error": 2.6085494372302303
+    },
+    {
+      "episodes_completed": 127000,
+      "epsilon": 0.220949462890625,
+      "alpha_effective": 0.07198716517857144,
+      "mean_training_return": -21.13754852838847,
+      "mean_abs_td_error": 2.6024292152390456
+    },
+    {
+      "episodes_completed": 128000,
+      "epsilon": 0.218752197265625,
+      "alpha_effective": 0.07142912946428571,
+      "mean_training_return": -20.909413236539034,
+      "mean_abs_td_error": 2.609843967710649
+    },
+    {
+      "episodes_completed": 129000,
+      "epsilon": 0.216554931640625,
+      "alpha_effective": 0.07087109375,
+      "mean_training_return": -21.202494821051832,
+      "mean_abs_td_error": 2.6362347890331046
+    },
+    {
+      "episodes_completed": 130000,
+      "epsilon": 0.214357666015625,
+      "alpha_effective": 0.07031305803571429,
+      "mean_training_return": -21.43022621717803,
+      "mean_abs_td_error": 2.611959052571059
+    },
+    {
+      "episodes_completed": 131000,
+      "epsilon": 0.212160400390625,
+      "alpha_effective": 0.06975502232142858,
+      "mean_training_return": -20.911804244026868,
+      "mean_abs_td_error": 2.6121634666984286
+    },
+    {
+      "episodes_completed": 132000,
+      "epsilon": 0.209963134765625,
+      "alpha_effective": 0.06919698660714287,
+      "mean_training_return": -20.90817713881972,
+      "mean_abs_td_error": 2.6302991923686387
+    },
+    {
+      "episodes_completed": 133000,
+      "epsilon": 0.207765869140625,
+      "alpha_effective": 0.06863895089285715,
+      "mean_training_return": -19.67087411240949,
+      "mean_abs_td_error": 2.554524836321429
+    },
+    {
+      "episodes_completed": 134000,
+      "epsilon": 0.205568603515625,
+      "alpha_effective": 0.06808091517857144,
+      "mean_training_return": -20.876376781318008,
+      "mean_abs_td_error": 2.596130158305262
+    },
+    {
+      "episodes_completed": 135000,
+      "epsilon": 0.203371337890625,
+      "alpha_effective": 0.06752287946428573,
+      "mean_training_return": -20.51384583456616,
+      "mean_abs_td_error": 2.5975936546566847
+    },
+    {
+      "episodes_completed": 136000,
+      "epsilon": 0.201174072265625,
+      "alpha_effective": 0.06696484375000002,
+      "mean_training_return": -20.7598867344286,
+      "mean_abs_td_error": 2.586383038691691
+    },
+    {
+      "episodes_completed": 137000,
+      "epsilon": 0.198976806640625,
+      "alpha_effective": 0.0664068080357143,
+      "mean_training_return": -20.772336731165016,
+      "mean_abs_td_error": 2.5952836020477563
+    },
+    {
+      "episodes_completed": 138000,
+      "epsilon": 0.196779541015625,
+      "alpha_effective": 0.06584877232142858,
+      "mean_training_return": -21.713859343580182,
+      "mean_abs_td_error": 2.627765391665773
+    },
+    {
+      "episodes_completed": 139000,
+      "epsilon": 0.194582275390625,
+      "alpha_effective": 0.06529073660714287,
+      "mean_training_return": -19.979255738955214,
+      "mean_abs_td_error": 2.5826017002756116
+    },
+    {
+      "episodes_completed": 140000,
+      "epsilon": 0.192385009765625,
+      "alpha_effective": 0.06473270089285715,
+      "mean_training_return": -20.688380308643843,
+      "mean_abs_td_error": 2.591469491292018
+    },
+    {
+      "episodes_completed": 141000,
+      "epsilon": 0.190187744140625,
+      "alpha_effective": 0.06417466517857144,
+      "mean_training_return": -21.858608916605387,
+      "mean_abs_td_error": 2.635757411087864
+    },
+    {
+      "episodes_completed": 142000,
+      "epsilon": 0.187990478515625,
+      "alpha_effective": 0.06361662946428573,
+      "mean_training_return": -21.91996869250891,
+      "mean_abs_td_error": 2.6145108111108097
+    },
+    {
+      "episodes_completed": 143000,
+      "epsilon": 0.185793212890625,
+      "alpha_effective": 0.06305859375,
+      "mean_training_return": -21.129039970385435,
+      "mean_abs_td_error": 2.6196273032506063
+    },
+    {
+      "episodes_completed": 144000,
+      "epsilon": 0.183595947265625,
+      "alpha_effective": 0.06250055803571429,
+      "mean_training_return": -21.18980114580273,
+      "mean_abs_td_error": 2.6347267744527443
+    },
+    {
+      "episodes_completed": 145000,
+      "epsilon": 0.181398681640625,
+      "alpha_effective": 0.061942522321428585,
+      "mean_training_return": -20.872991732333126,
+      "mean_abs_td_error": 2.631310789616241
+    },
+    {
+      "episodes_completed": 146000,
+      "epsilon": 0.179201416015625,
+      "alpha_effective": 0.06138448660714287,
+      "mean_training_return": -20.33746167648326,
+      "mean_abs_td_error": 2.6066194433053873
+    },
+    {
+      "episodes_completed": 147000,
+      "epsilon": 0.177004150390625,
+      "alpha_effective": 0.06082645089285716,
+      "mean_training_return": -21.184046294578437,
+      "mean_abs_td_error": 2.606939243754184
+    },
+    {
+      "episodes_completed": 148000,
+      "epsilon": 0.174806884765625,
+      "alpha_effective": 0.060268415178571434,
+      "mean_training_return": -21.09028042321406,
+      "mean_abs_td_error": 2.555512923536093
+    },
+    {
+      "episodes_completed": 149000,
+      "epsilon": 0.172609619140625,
+      "alpha_effective": 0.05971037946428572,
+      "mean_training_return": -20.148154272436273,
+      "mean_abs_td_error": 2.5672190960914594
+    },
+    {
+      "episodes_completed": 150000,
+      "epsilon": 0.170412353515625,
+      "alpha_effective": 0.05915234375000001,
+      "mean_training_return": -20.337173199371872,
+      "mean_abs_td_error": 2.5616148126796157
+    },
+    {
+      "episodes_completed": 151000,
+      "epsilon": 0.168215087890625,
+      "alpha_effective": 0.0585943080357143,
+      "mean_training_return": -20.620025154888364,
+      "mean_abs_td_error": 2.603459212905107
+    },
+    {
+      "episodes_completed": 152000,
+      "epsilon": 0.166017822265625,
+      "alpha_effective": 0.058036272321428585,
+      "mean_training_return": -21.699655961374436,
+      "mean_abs_td_error": 2.6306661292233624
+    },
+    {
+      "episodes_completed": 153000,
+      "epsilon": 0.163820556640625,
+      "alpha_effective": 0.057478236607142866,
+      "mean_training_return": -20.296046640684843,
+      "mean_abs_td_error": 2.5315749628861997
+    },
+    {
+      "episodes_completed": 154000,
+      "epsilon": 0.161623291015625,
+      "alpha_effective": 0.05692020089285715,
+      "mean_training_return": -20.860119001170588,
+      "mean_abs_td_error": 2.595553281175143
+    },
+    {
+      "episodes_completed": 155000,
+      "epsilon": 0.159426025390625,
+      "alpha_effective": 0.05636216517857144,
+      "mean_training_return": -20.860876945513592,
+      "mean_abs_td_error": 2.5639637738369148
+    },
+    {
+      "episodes_completed": 156000,
+      "epsilon": 0.157228759765625,
+      "alpha_effective": 0.05580412946428573,
+      "mean_training_return": -21.784078140078478,
+      "mean_abs_td_error": 2.590272403034522
+    },
+    {
+      "episodes_completed": 157000,
+      "epsilon": 0.155031494140625,
+      "alpha_effective": 0.05524609375000002,
+      "mean_training_return": -20.508685023773563,
+      "mean_abs_td_error": 2.56843525569172
+    },
+    {
+      "episodes_completed": 158000,
+      "epsilon": 0.152834228515625,
+      "alpha_effective": 0.05468805803571429,
+      "mean_training_return": -20.93470206538213,
+      "mean_abs_td_error": 2.5867979581980833
+    },
+    {
+      "episodes_completed": 159000,
+      "epsilon": 0.150636962890625,
+      "alpha_effective": 0.05413002232142858,
+      "mean_training_return": -20.56454583334996,
+      "mean_abs_td_error": 2.553340424459353
+    },
+    {
+      "episodes_completed": 160000,
+      "epsilon": 0.148439697265625,
+      "alpha_effective": 0.053571986607142866,
+      "mean_training_return": -20.013605351455784,
+      "mean_abs_td_error": 2.581677017751038
+    },
+    {
+      "episodes_completed": 161000,
+      "epsilon": 0.146242431640625,
+      "alpha_effective": 0.05301395089285715,
+      "mean_training_return": -20.663016409282232,
+      "mean_abs_td_error": 2.602069173957251
+    },
+    {
+      "episodes_completed": 162000,
+      "epsilon": 0.144045166015625,
+      "alpha_effective": 0.052455915178571434,
+      "mean_training_return": -21.37810895737868,
+      "mean_abs_td_error": 2.5989751831253147
+    },
+    {
+      "episodes_completed": 163000,
+      "epsilon": 0.141847900390625,
+      "alpha_effective": 0.05189787946428572,
+      "mean_training_return": -20.842753319053475,
+      "mean_abs_td_error": 2.5830368270917443
+    },
+    {
+      "episodes_completed": 164000,
+      "epsilon": 0.139650634765625,
+      "alpha_effective": 0.05133984375000001,
+      "mean_training_return": -20.07366035138679,
+      "mean_abs_td_error": 2.539399988397476
+    },
+    {
+      "episodes_completed": 165000,
+      "epsilon": 0.137453369140625,
+      "alpha_effective": 0.0507818080357143,
+      "mean_training_return": -20.713980518290352,
+      "mean_abs_td_error": 2.602437621970207
+    },
+    {
+      "episodes_completed": 166000,
+      "epsilon": 0.135256103515625,
+      "alpha_effective": 0.050223772321428585,
+      "mean_training_return": -20.64104590876102,
+      "mean_abs_td_error": 2.5732814241448723
+    },
+    {
+      "episodes_completed": 167000,
+      "epsilon": 0.133058837890625,
+      "alpha_effective": 0.04966573660714286,
+      "mean_training_return": -21.093698974970366,
+      "mean_abs_td_error": 2.5917667430109748
+    },
+    {
+      "episodes_completed": 168000,
+      "epsilon": 0.130861572265625,
+      "alpha_effective": 0.049107700892857147,
+      "mean_training_return": -21.772902636881444,
+      "mean_abs_td_error": 2.6129946729750437
+    },
+    {
+      "episodes_completed": 169000,
+      "epsilon": 0.128664306640625,
+      "alpha_effective": 0.048549665178571434,
+      "mean_training_return": -20.69327996479756,
+      "mean_abs_td_error": 2.558888005175447
+    },
+    {
+      "episodes_completed": 170000,
+      "epsilon": 0.126467041015625,
+      "alpha_effective": 0.04799162946428572,
+      "mean_training_return": -20.057307932073208,
+      "mean_abs_td_error": 2.5829261194377313
+    },
+    {
+      "episodes_completed": 171000,
+      "epsilon": 0.124269775390625,
+      "alpha_effective": 0.04743359375000001,
+      "mean_training_return": -20.434143043271543,
+      "mean_abs_td_error": 2.5837778486674376
+    },
+    {
+      "episodes_completed": 172000,
+      "epsilon": 0.122072509765625,
+      "alpha_effective": 0.04687555803571429,
+      "mean_training_return": -21.006258187204295,
+      "mean_abs_td_error": 2.5841154412656833
+    },
+    {
+      "episodes_completed": 173000,
+      "epsilon": 0.119875244140625,
+      "alpha_effective": 0.04631752232142858,
+      "mean_training_return": -21.055666380254486,
+      "mean_abs_td_error": 2.5911381522942394
+    },
+    {
+      "episodes_completed": 174000,
+      "epsilon": 0.117677978515625,
+      "alpha_effective": 0.045759486607142866,
+      "mean_training_return": -20.64552806367269,
+      "mean_abs_td_error": 2.534457944104943
+    },
+    {
+      "episodes_completed": 175000,
+      "epsilon": 0.115480712890625,
+      "alpha_effective": 0.04520145089285715,
+      "mean_training_return": -20.64487665844673,
+      "mean_abs_td_error": 2.5548925260030813
+    },
+    {
+      "episodes_completed": 176000,
+      "epsilon": 0.113283447265625,
+      "alpha_effective": 0.04464341517857144,
+      "mean_training_return": -19.630492868048307,
+      "mean_abs_td_error": 2.5328846919035395
+    },
+    {
+      "episodes_completed": 177000,
+      "epsilon": 0.111086181640625,
+      "alpha_effective": 0.04408537946428572,
+      "mean_training_return": -20.485432639896587,
+      "mean_abs_td_error": 2.581758200196706
+    },
+    {
+      "episodes_completed": 178000,
+      "epsilon": 0.108888916015625,
+      "alpha_effective": 0.04352734375,
+      "mean_training_return": -20.48313940230968,
+      "mean_abs_td_error": 2.5316198642051173
+    },
+    {
+      "episodes_completed": 179000,
+      "epsilon": 0.106691650390625,
+      "alpha_effective": 0.04296930803571429,
+      "mean_training_return": -20.2958221586095,
+      "mean_abs_td_error": 2.5133835586670425
+    },
+    {
+      "episodes_completed": 180000,
+      "epsilon": 0.104494384765625,
+      "alpha_effective": 0.04241127232142858,
+      "mean_training_return": -19.60191450842211,
+      "mean_abs_td_error": 2.5075190555421774
+    },
+    {
+      "episodes_completed": 181000,
+      "epsilon": 0.102297119140625,
+      "alpha_effective": 0.041853236607142866,
+      "mean_training_return": -20.750142325143468,
+      "mean_abs_td_error": 2.5842065067732607
+    },
+    {
+      "episodes_completed": 182000,
+      "epsilon": 0.100099853515625,
+      "alpha_effective": 0.04129520089285715,
+      "mean_training_return": -20.954653886598717,
+      "mean_abs_td_error": 2.5551224040096168
+    },
+    {
+      "episodes_completed": 183000,
+      "epsilon": 0.097902587890625,
+      "alpha_effective": 0.040737165178571434,
+      "mean_training_return": -20.549552882939444,
+      "mean_abs_td_error": 2.556554383877765
+    },
+    {
+      "episodes_completed": 184000,
+      "epsilon": 0.095705322265625,
+      "alpha_effective": 0.04017912946428572,
+      "mean_training_return": -21.50663240853466,
+      "mean_abs_td_error": 2.5505088560465072
+    },
+    {
+      "episodes_completed": 185000,
+      "epsilon": 0.093508056640625,
+      "alpha_effective": 0.03962109375000001,
+      "mean_training_return": -20.953706276460256,
+      "mean_abs_td_error": 2.5613482170683275
+    },
+    {
+      "episodes_completed": 186000,
+      "epsilon": 0.091310791015625,
+      "alpha_effective": 0.03906305803571429,
+      "mean_training_return": -20.11013902474653,
+      "mean_abs_td_error": 2.5463719921509123
+    },
+    {
+      "episodes_completed": 187000,
+      "epsilon": 0.089113525390625,
+      "alpha_effective": 0.03850502232142858,
+      "mean_training_return": -19.774092413294312,
+      "mean_abs_td_error": 2.5323155531359967
+    },
+    {
+      "episodes_completed": 188000,
+      "epsilon": 0.086916259765625,
+      "alpha_effective": 0.03794698660714286,
+      "mean_training_return": -21.28810835136155,
+      "mean_abs_td_error": 2.530238551888262
+    },
+    {
+      "episodes_completed": 189000,
+      "epsilon": 0.084718994140625,
+      "alpha_effective": 0.037388950892857147,
+      "mean_training_return": -20.682615043240954,
+      "mean_abs_td_error": 2.541702063268582
+    },
+    {
+      "episodes_completed": 190000,
+      "epsilon": 0.082521728515625,
+      "alpha_effective": 0.036830915178571434,
+      "mean_training_return": -20.826911630159426,
+      "mean_abs_td_error": 2.520424184743679
+    },
+    {
+      "episodes_completed": 191000,
+      "epsilon": 0.080324462890625,
+      "alpha_effective": 0.03627287946428572,
+      "mean_training_return": -19.883110406778847,
+      "mean_abs_td_error": 2.5359136202157675
+    },
+    {
+      "episodes_completed": 192000,
+      "epsilon": 0.078127197265625,
+      "alpha_effective": 0.03571484375000001,
+      "mean_training_return": -19.50709813327852,
+      "mean_abs_td_error": 2.503387332318992
+    },
+    {
+      "episodes_completed": 193000,
+      "epsilon": 0.075929931640625,
+      "alpha_effective": 0.03515680803571429,
+      "mean_training_return": -19.745638427149117,
+      "mean_abs_td_error": 2.5018027328639727
+    },
+    {
+      "episodes_completed": 194000,
+      "epsilon": 0.073732666015625,
+      "alpha_effective": 0.03459877232142858,
+      "mean_training_return": -20.605911074579833,
+      "mean_abs_td_error": 2.5575955378415096
+    },
+    {
+      "episodes_completed": 195000,
+      "epsilon": 0.071535400390625,
+      "alpha_effective": 0.034040736607142866,
+      "mean_training_return": -19.757043786383846,
+      "mean_abs_td_error": 2.5057007477798936
+    },
+    {
+      "episodes_completed": 196000,
+      "epsilon": 0.069338134765625,
+      "alpha_effective": 0.033482700892857147,
+      "mean_training_return": -20.062290620657187,
+      "mean_abs_td_error": 2.545394663140556
+    },
+    {
+      "episodes_completed": 197000,
+      "epsilon": 0.067140869140625,
+      "alpha_effective": 0.032924665178571434,
+      "mean_training_return": -20.02363967664576,
+      "mean_abs_td_error": 2.5439982220086512
+    },
+    {
+      "episodes_completed": 198000,
+      "epsilon": 0.064943603515625,
+      "alpha_effective": 0.03236662946428572,
+      "mean_training_return": -20.59265953689204,
+      "mean_abs_td_error": 2.566711153380174
+    },
+    {
+      "episodes_completed": 199000,
+      "epsilon": 0.062746337890625,
+      "alpha_effective": 0.03180859375000001,
+      "mean_training_return": -20.84668323416471,
+      "mean_abs_td_error": 2.5356537309478493
+    },
+    {
+      "episodes_completed": 200000,
+      "epsilon": 0.060549072265625004,
+      "alpha_effective": 0.0312505580357143,
+      "mean_training_return": -20.779411177859576,
+      "mean_abs_td_error": 2.526254077892824
+    },
+    {
+      "episodes_completed": 201000,
+      "epsilon": 0.058351806640625004,
+      "alpha_effective": 0.030692522321428578,
+      "mean_training_return": -20.753096781186322,
+      "mean_abs_td_error": 2.5546469679768387
+    },
+    {
+      "episodes_completed": 202000,
+      "epsilon": 0.056154541015625004,
+      "alpha_effective": 0.030134486607142866,
+      "mean_training_return": -20.351402347677105,
+      "mean_abs_td_error": 2.5370480092488403
+    },
+    {
+      "episodes_completed": 203000,
+      "epsilon": 0.053957275390625004,
+      "alpha_effective": 0.029576450892857147,
+      "mean_training_return": -20.249426621040374,
+      "mean_abs_td_error": 2.4983880916344323
+    },
+    {
+      "episodes_completed": 204000,
+      "epsilon": 0.051760009765625004,
+      "alpha_effective": 0.029018415178571434,
+      "mean_training_return": -19.911686610203592,
+      "mean_abs_td_error": 2.5451253058008025
+    },
+    {
+      "episodes_completed": 205000,
+      "epsilon": 0.05,
+      "alpha_effective": 0.028460379464285722,
+      "mean_training_return": -20.724100601830255,
+      "mean_abs_td_error": 2.5254512106198934
+    },
+    {
+      "episodes_completed": 206000,
+      "epsilon": 0.05,
+      "alpha_effective": 0.027902343750000006,
+      "mean_training_return": -20.113877992587703,
+      "mean_abs_td_error": 2.5354467914365397
+    },
+    {
+      "episodes_completed": 207000,
+      "epsilon": 0.05,
+      "alpha_effective": 0.027344308035714294,
+      "mean_training_return": -20.176925068192897,
+      "mean_abs_td_error": 2.5367406851184633
+    },
+    {
+      "episodes_completed": 208000,
+      "epsilon": 0.05,
+      "alpha_effective": 0.026786272321428575,
+      "mean_training_return": -20.716021266309355,
+      "mean_abs_td_error": 2.5382784466821584
+    },
+    {
+      "episodes_completed": 209000,
+      "epsilon": 0.05,
+      "alpha_effective": 0.026228236607142862,
+      "mean_training_return": -20.252525622582414,
+      "mean_abs_td_error": 2.557099455105451
+    },
+    {
+      "episodes_completed": 210000,
+      "epsilon": 0.05,
+      "alpha_effective": 0.025670200892857147,
+      "mean_training_return": -20.266831038211414,
+      "mean_abs_td_error": 2.535372900614686
+    },
+    {
+      "episodes_completed": 211000,
+      "epsilon": 0.05,
+      "alpha_effective": 0.025112165178571434,
+      "mean_training_return": -19.95489581803083,
+      "mean_abs_td_error": 2.4914164162661288
+    },
+    {
+      "episodes_completed": 212000,
+      "epsilon": 0.05,
+      "alpha_effective": 0.024554129464285722,
+      "mean_training_return": -20.840895066851886,
+      "mean_abs_td_error": 2.4999810153002575
+    },
+    {
+      "episodes_completed": 213000,
+      "epsilon": 0.05,
+      "alpha_effective": 0.023996093750000003,
+      "mean_training_return": -20.30775663476422,
+      "mean_abs_td_error": 2.5343256558401825
+    },
+    {
+      "episodes_completed": 214000,
+      "epsilon": 0.05,
+      "alpha_effective": 0.02343805803571429,
+      "mean_training_return": -20.698708579147688,
+      "mean_abs_td_error": 2.5196428645051125
+    },
+    {
+      "episodes_completed": 215000,
+      "epsilon": 0.05,
+      "alpha_effective": 0.022880022321428575,
+      "mean_training_return": -19.927257782220106,
+      "mean_abs_td_error": 2.5055461475290612
+    },
+    {
+      "episodes_completed": 216000,
+      "epsilon": 0.05,
+      "alpha_effective": 0.022321986607142862,
+      "mean_training_return": -19.429537277024956,
+      "mean_abs_td_error": 2.5294487051962857
+    },
+    {
+      "episodes_completed": 217000,
+      "epsilon": 0.05,
+      "alpha_effective": 0.021763950892857147,
+      "mean_training_return": -20.969255285409286,
+      "mean_abs_td_error": 2.520412892198007
+    },
+    {
+      "episodes_completed": 218000,
+      "epsilon": 0.05,
+      "alpha_effective": 0.021205915178571434,
+      "mean_training_return": -20.477747754883158,
+      "mean_abs_td_error": 2.48382247310459
+    },
+    {
+      "episodes_completed": 219000,
+      "epsilon": 0.05,
+      "alpha_effective": 0.020647879464285722,
+      "mean_training_return": -20.2315742761609,
+      "mean_abs_td_error": 2.5398941256546714
+    },
+    {
+      "episodes_completed": 220000,
+      "epsilon": 0.05,
+      "alpha_effective": 0.020089843750000006,
+      "mean_training_return": -20.168446302553498,
+      "mean_abs_td_error": 2.498053587772771
+    },
+    {
+      "episodes_completed": 221000,
+      "epsilon": 0.05,
+      "alpha_effective": 0.01953180803571429,
+      "mean_training_return": -20.27806861471601,
+      "mean_abs_td_error": 2.4896993035456223
+    },
+    {
+      "episodes_completed": 222000,
+      "epsilon": 0.05,
+      "alpha_effective": 0.018973772321428575,
+      "mean_training_return": -21.33700533586323,
+      "mean_abs_td_error": 2.5675051026402755
+    },
+    {
+      "episodes_completed": 223000,
+      "epsilon": 0.05,
+      "alpha_effective": 0.018415736607142862,
+      "mean_training_return": -19.627650461734213,
+      "mean_abs_td_error": 2.529197347594337
+    },
+    {
+      "episodes_completed": 224000,
+      "epsilon": 0.05,
+      "alpha_effective": 0.01785770089285715,
+      "mean_training_return": -20.35458601871551,
+      "mean_abs_td_error": 2.502432805810568
+    },
+    {
+      "episodes_completed": 225000,
+      "epsilon": 0.05,
+      "alpha_effective": 0.017299665178571434,
+      "mean_training_return": -19.918767860721054,
+      "mean_abs_td_error": 2.5207081073225384
+    },
+    {
+      "episodes_completed": 226000,
+      "epsilon": 0.05,
+      "alpha_effective": 0.01674162946428572,
+      "mean_training_return": -20.779544224330767,
+      "mean_abs_td_error": 2.550970869813394
+    },
+    {
+      "episodes_completed": 227000,
+      "epsilon": 0.05,
+      "alpha_effective": 0.016183593750000003,
+      "mean_training_return": -19.019087654445496,
+      "mean_abs_td_error": 2.4817490782874794
+    },
+    {
+      "episodes_completed": 228000,
+      "epsilon": 0.05,
+      "alpha_effective": 0.01562555803571429,
+      "mean_training_return": -19.783633228780346,
+      "mean_abs_td_error": 2.490684921704094
+    },
+    {
+      "episodes_completed": 229000,
+      "epsilon": 0.05,
+      "alpha_effective": 0.015067522321428576,
+      "mean_training_return": -19.965155692571454,
+      "mean_abs_td_error": 2.499488154852528
+    },
+    {
+      "episodes_completed": 230000,
+      "epsilon": 0.05,
+      "alpha_effective": 0.014509486607142862,
+      "mean_training_return": -19.588280708483587,
+      "mean_abs_td_error": 2.5267660975662873
+    },
+    {
+      "episodes_completed": 231000,
+      "epsilon": 0.05,
+      "alpha_effective": 0.013951450892857148,
+      "mean_training_return": -19.12815531530414,
+      "mean_abs_td_error": 2.562151093957213
+    },
+    {
+      "episodes_completed": 232000,
+      "epsilon": 0.05,
+      "alpha_effective": 0.013393415178571432,
+      "mean_training_return": -19.724768548659952,
+      "mean_abs_td_error": 2.5292937985330894
+    },
+    {
+      "episodes_completed": 233000,
+      "epsilon": 0.05,
+      "alpha_effective": 0.012835379464285718,
+      "mean_training_return": -19.305143536794255,
+      "mean_abs_td_error": 2.5130274933249934
+    },
+    {
+      "episodes_completed": 234000,
+      "epsilon": 0.05,
+      "alpha_effective": 0.012277343750000003,
+      "mean_training_return": -20.339012682782148,
+      "mean_abs_td_error": 2.542025069451889
+    },
+    {
+      "episodes_completed": 235000,
+      "epsilon": 0.05,
+      "alpha_effective": 0.01171930803571429,
+      "mean_training_return": -20.573658697945366,
+      "mean_abs_td_error": 2.566185720899449
+    },
+    {
+      "episodes_completed": 236000,
+      "epsilon": 0.05,
+      "alpha_effective": 0.011161272321428576,
+      "mean_training_return": -20.106501280735976,
+      "mean_abs_td_error": 2.546472044817043
+    },
+    {
+      "episodes_completed": 237000,
+      "epsilon": 0.05,
+      "alpha_effective": 0.01060323660714286,
+      "mean_training_return": -20.002928606151194,
+      "mean_abs_td_error": 2.526914762680603
+    },
+    {
+      "episodes_completed": 238000,
+      "epsilon": 0.05,
+      "alpha_effective": 0.010045200892857147,
+      "mean_training_return": -21.213414752381016,
+      "mean_abs_td_error": 2.550126407513372
+    },
+    {
+      "episodes_completed": 239000,
+      "epsilon": 0.05,
+      "alpha_effective": 0.009487165178571432,
+      "mean_training_return": -20.218979524238637,
+      "mean_abs_td_error": 2.5002973067397387
+    },
+    {
+      "episodes_completed": 240000,
+      "epsilon": 0.05,
+      "alpha_effective": 0.008929129464285718,
+      "mean_training_return": -19.592730692943906,
+      "mean_abs_td_error": 2.5073966713915308
+    },
+    {
+      "episodes_completed": 241000,
+      "epsilon": 0.05,
+      "alpha_effective": 0.008371093750000004,
+      "mean_training_return": -19.534189182503294,
+      "mean_abs_td_error": 2.5041361672352607
+    },
+    {
+      "episodes_completed": 242000,
+      "epsilon": 0.05,
+      "alpha_effective": 0.007813058035714289,
+      "mean_training_return": -19.948895288519893,
+      "mean_abs_td_error": 2.511867934171267
+    },
+    {
+      "episodes_completed": 243000,
+      "epsilon": 0.05,
+      "alpha_effective": 0.007255022321428575,
+      "mean_training_return": -20.62604800349153,
+      "mean_abs_td_error": 2.544226516115933
+    },
+    {
+      "episodes_completed": 244000,
+      "epsilon": 0.05,
+      "alpha_effective": 0.0066969866071428606,
+      "mean_training_return": -19.88236923194403,
+      "mean_abs_td_error": 2.516717680410362
+    },
+    {
+      "episodes_completed": 245000,
+      "epsilon": 0.05,
+      "alpha_effective": 0.0061389508928571465,
+      "mean_training_return": -19.138767366497742,
+      "mean_abs_td_error": 2.555460074200615
+    },
+    {
+      "episodes_completed": 246000,
+      "epsilon": 0.05,
+      "alpha_effective": 0.005580915178571432,
+      "mean_training_return": -19.02476706188357,
+      "mean_abs_td_error": 2.4539167395856194
+    },
+    {
+      "episodes_completed": 247000,
+      "epsilon": 0.05,
+      "alpha_effective": 0.005022879464285718,
+      "mean_training_return": -19.645964737547107,
+      "mean_abs_td_error": 2.464147220666415
+    },
+    {
+      "episodes_completed": 248000,
+      "epsilon": 0.05,
+      "alpha_effective": 0.004464843750000003,
+      "mean_training_return": -19.635034633004683,
+      "mean_abs_td_error": 2.4550641349596596
+    },
+    {
+      "episodes_completed": 249000,
+      "epsilon": 0.05,
+      "alpha_effective": 0.003906808035714289,
+      "mean_training_return": -20.685206199839204,
+      "mean_abs_td_error": 2.49558341670853
+    },
+    {
+      "episodes_completed": 250000,
+      "epsilon": 0.05,
+      "alpha_effective": 0.0033487723214285746,
+      "mean_training_return": -19.50667326751808,
+      "mean_abs_td_error": 2.4395243488764478
+    },
+    {
+      "episodes_completed": 251000,
+      "epsilon": 0.05,
+      "alpha_effective": 0.0027907366071428606,
+      "mean_training_return": -19.244083520286836,
+      "mean_abs_td_error": 2.4595876535110963
+    },
+    {
+      "episodes_completed": 252000,
+      "epsilon": 0.05,
+      "alpha_effective": 0.0022327008928571456,
+      "mean_training_return": -20.32300355600183,
+      "mean_abs_td_error": 2.520204622552419
+    },
+    {
+      "episodes_completed": 253000,
+      "epsilon": 0.05,
+      "alpha_effective": 0.0016746651785714314,
+      "mean_training_return": -19.424816315408968,
+      "mean_abs_td_error": 2.4731422478875458
+    },
+    {
+      "episodes_completed": 254000,
+      "epsilon": 0.05,
+      "alpha_effective": 0.0011166294642857171,
+      "mean_training_return": -19.820541556944438,
+      "mean_abs_td_error": 2.5112281156723566
+    },
+    {
+      "episodes_completed": 255000,
+      "epsilon": 0.05,
+      "alpha_effective": 0.0005585937500000027,
+      "mean_training_return": -19.04446290578449,
+      "mean_abs_td_error": 2.4993654720591807
+    },
+    {
+      "episodes_completed": 256000,
+      "epsilon": 0.05,
+      "alpha_effective": 5.580357142883789e-07,
+      "mean_training_return": -20.156073842913877,
+      "mean_abs_td_error": 2.5194712090353852
+    }
+  ],
+  "greedy_checkpoints_development": [
+    {
+      "episodes_completed": 0,
+      "scenario": "drought",
+      "greedy_return": -21.837084877013467
+    },
+    {
+      "episodes_completed": 16000,
+      "scenario": "drought",
+      "greedy_return": -21.699632298044857
+    },
+    {
+      "episodes_completed": 32000,
+      "scenario": "drought",
+      "greedy_return": -21.124981820387656
+    },
+    {
+      "episodes_completed": 48000,
+      "scenario": "drought",
+      "greedy_return": -20.752725898776895
+    },
+    {
+      "episodes_completed": 64000,
+      "scenario": "drought",
+      "greedy_return": -21.050111570178707
+    },
+    {
+      "episodes_completed": 80000,
+      "scenario": "drought",
+      "greedy_return": -20.85757226245323
+    },
+    {
+      "episodes_completed": 96000,
+      "scenario": "drought",
+      "greedy_return": -21.177978296610945
+    },
+    {
+      "episodes_completed": 112000,
+      "scenario": "drought",
+      "greedy_return": -20.73042488634964
+    },
+    {
+      "episodes_completed": 128000,
+      "scenario": "drought",
+      "greedy_return": -20.732039180961273
+    },
+    {
+      "episodes_completed": 144000,
+      "scenario": "drought",
+      "greedy_return": -20.696796551179954
+    },
+    {
+      "episodes_completed": 160000,
+      "scenario": "drought",
+      "greedy_return": -20.449320479820933
+    },
+    {
+      "episodes_completed": 176000,
+      "scenario": "drought",
+      "greedy_return": -20.435574092877243
+    },
+    {
+      "episodes_completed": 192000,
+      "scenario": "drought",
+      "greedy_return": -20.323359057815207
+    },
+    {
+      "episodes_completed": 208000,
+      "scenario": "drought",
+      "greedy_return": -20.134020913338887
+    },
+    {
+      "episodes_completed": 224000,
+      "scenario": "drought",
+      "greedy_return": -20.013752514032777
+    },
+    {
+      "episodes_completed": 240000,
+      "scenario": "drought",
+      "greedy_return": -19.914678803938035
+    },
+    {
+      "episodes_completed": 256000,
+      "scenario": "drought",
+      "greedy_return": -19.715136095357774
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "algorithm": "qlearning",
+  "alpha": 0.01,
+  "gamma": 0.9,
+  "agent_seed": 11,
+  "n_states": 2592,
+  "n_actions": 15,
+  "updates": 240000,
+  "coverage": {
+    "states_visited": 695,
+    "share_states_visited": 0.2681327160493827,
+    "state_action_pairs_visited": 5428,
+    "share_state_action_pairs_visited": 0.1396090534979424,
+    "share_pairs_visited_within_visited_states": 0.5206714628297362,
+    "states_visited_at_least_30_times": 243,
+    "total_decisions": 240000
+  },
+  "name": "qlearning_a0.01_g0.9_s11_e8000_normal",
+  "phase": "4C",
+  "config_id": "qlearning_a0.01_g0.9",
+  "experiment": "primary-normal",
+  "training_scenarios": [
+    "normal"
+  ],
+  "training_seed": 11,
+  "episodes": 8000,
+  "training_env_seeds": [
+    11000000,
+    11007999
+  ],
+  "epsilon_schedule": {
+    "start": 0.5,
+    "end": 0.05,
+    "decay_fraction": 0.8,
+    "decay_episodes": 6400
+  },
+  "reference_gamma": 0.97,
+  "config_label": "calibrated-K700",
+  "config_hash": "b5d69a7a56654f39",
+  "config_source": "configs\\default.json",
+  "config_overrides": [],
+  "git_commit": "16434a70b320cc2acba952773830a474de3f86f3-dirty",
+  "runtime_seconds": 18.81
+}

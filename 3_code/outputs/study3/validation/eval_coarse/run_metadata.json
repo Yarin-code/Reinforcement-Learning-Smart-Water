@@ -1,0 +1,113 @@
+{
+ "created_utc": "2026-12-13T20:45:26+00:00",
+ "mode": "validation",
+ "episode_seeds": [
+  22000,
+  22199
+ ],
+ "n_seeds": 200,
+ "scenarios": [
+  "normal",
+  "drought",
+  "heatwave",
+  "urban_demand_spike"
+ ],
+ "models": [
+  {
+   "name": "tile_sarsa_a0.1_g0.97_e32000_eps0.5_coarse_s31",
+   "algorithm": "tile_sarsa",
+   "model_path": "outputs\\study3\\models\\coarse\\tile_sarsa_a0.1_g0.97_e32000_eps0.5_coarse_s31",
+   "hash_before": "711ffc4d828f90af3c50eee9",
+   "meta": {
+    "alpha": null,
+    "alpha_effective": 0.1,
+    "alpha_per_feature": 0.004166666666666667,
+    "gamma": 0.97,
+    "training_seed": 31,
+    "episodes": 32000,
+    "input_mode": "coarse",
+    "role": "diagnostic_coarse_control",
+    "config_hash": "6c2c02aa8861c99e",
+    "model_hash": "711ffc4d828f90af3c50eee9",
+    "feature_schema_hash": "3823e3ddc8c5c9d9",
+    "runtime_seconds": 131.98
+   },
+   "hash_after": "711ffc4d828f90af3c50eee9",
+   "seconds": 5.0
+  },
+  {
+   "name": "tile_sarsa_a0.1_g0.97_e32000_eps0.5_coarse_s32",
+   "algorithm": "tile_sarsa",
+   "model_path": "outputs\\study3\\models\\coarse\\tile_sarsa_a0.1_g0.97_e32000_eps0.5_coarse_s32",
+   "hash_before": "2615257fef3fc00c5b56fab2",
+   "meta": {
+    "alpha": null,
+    "alpha_effective": 0.1,
+    "alpha_per_feature": 0.004166666666666667,
+    "gamma": 0.97,
+    "training_seed": 32,
+    "episodes": 32000,
+    "input_mode": "coarse",
+    "role": "diagnostic_coarse_control",
+    "config_hash": "6c2c02aa8861c99e",
+    "model_hash": "2615257fef3fc00c5b56fab2",
+    "feature_schema_hash": "3823e3ddc8c5c9d9",
+    "runtime_seconds": 133.57
+   },
+   "hash_after": "2615257fef3fc00c5b56fab2",
+   "seconds": 5.0
+  },
+  {
+   "name": "tile_sarsa_a0.1_g0.97_e32000_eps0.5_coarse_s33",
+   "algorithm": "tile_sarsa",
+   "model_path": "outputs\\study3\\models\\coarse\\tile_sarsa_a0.1_g0.97_e32000_eps0.5_coarse_s33",
+   "hash_before": "cf4739e5ea18e53b204412a5",
+   "meta": {
+    "alpha": null,
+    "alpha_effective": 0.1,
+    "alpha_per_feature": 0.004166666666666667,
+    "gamma": 0.97,
+    "training_seed": 33,
+    "episodes": 32000,
+    "input_mode": "coarse",
+    "role": "diagnostic_coarse_control",
+    "config_hash": "6c2c02aa8861c99e",
+    "model_hash": "cf4739e5ea18e53b204412a5",
+    "feature_schema_hash": "3823e3ddc8c5c9d9",
+    "runtime_seconds": 132.91
+   },
+   "hash_after": "cf4739e5ea18e53b204412a5",
+   "seconds": 4.9
+  }
+ ],
+ "tabular_states_encountered": {
+  "tile_sarsa_a0.1_g0.97_e32000_eps0.5_coarse_s31|normal": 242,
+  "tile_sarsa_a0.1_g0.97_e32000_eps0.5_coarse_s31|drought": 350,
+  "tile_sarsa_a0.1_g0.97_e32000_eps0.5_coarse_s31|heatwave": 24,
+  "tile_sarsa_a0.1_g0.97_e32000_eps0.5_coarse_s31|urban_demand_spike": 226,
+  "tile_sarsa_a0.1_g0.97_e32000_eps0.5_coarse_s32|normal": 200,
+  "tile_sarsa_a0.1_g0.97_e32000_eps0.5_coarse_s32|drought": 318,
+  "tile_sarsa_a0.1_g0.97_e32000_eps0.5_coarse_s32|heatwave": 24,
+  "tile_sarsa_a0.1_g0.97_e32000_eps0.5_coarse_s32|urban_demand_spike": 232,
+  "tile_sarsa_a0.1_g0.97_e32000_eps0.5_coarse_s33|normal": 241,
+  "tile_sarsa_a0.1_g0.97_e32000_eps0.5_coarse_s33|drought": 335,
+  "tile_sarsa_a0.1_g0.97_e32000_eps0.5_coarse_s33|heatwave": 22,
+  "tile_sarsa_a0.1_g0.97_e32000_eps0.5_coarse_s33|urban_demand_spike": 235
+ },
+ "include_baselines": false,
+ "source_hash": "897c1e03228c2230",
+ "git_commit": "499b9cef7444ba30ead0258434b88d456f20afb9-dirty",
+ "config": "configs/study3.json",
+ "config_sha256": "2f159ff6a09659c55fb22a31464d453c934c433696fe1f1c1fb8e096b5b1ba51",
+ "protocol_sha256": "d9d1c30b5b0f46c452e914fe632fe1e3732e0ef8e59cb568e778fd2a15d535fc",
+ "machine": {
+  "python": "3.13.0",
+  "numpy": "2.4.3",
+  "platform": "Windows-10-10.0.19045-SP0",
+  "processor": "AMD64 Family 23 Model 113 Stepping 0, AuthenticAMD",
+  "cpu_count": 12
+ },
+ "wall_seconds": 5.7,
+ "workers": 3,
+ "note": "greedy (epsilon = 0) frozen policies; weights hashed before/after evaluation; essential_only_counterfactual is a diagnostic, not a policy"
+}

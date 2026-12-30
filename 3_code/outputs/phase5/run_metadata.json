@@ -1,0 +1,304 @@
+{
+  "phase": "5 - final experiments",
+  "created_utc": "2026-12-03T18:06:28+00:00",
+  "command": "python -m smartwater.final_experiments --stage summarize",
+  "protocol": {
+    "document": "PHASE5_INSTRUCTIONS_HE.md",
+    "version": "1.0",
+    "dated": "2026-12-03",
+    "approved_by": "project owner",
+    "approved_on": "2026-12-03",
+    "approval": "approved in full for execution, including the experimental protocol, the statistical analysis (section 7) and the Bonferroni control",
+    "copy": "outputs/phase5/protocol/PHASE5_INSTRUCTIONS_HE.md",
+    "sha256": "c9754630ae5d550ad0ab63100d2d4c0d07346b62ec8414a5f090049188239d10",
+    "bytes": 30389
+  },
+  "config_hash": "b5d69a7a56654f39",
+  "config_label": "calibrated-K700",
+  "source_hash": "893a51897ad6645f",
+  "source_hash_excluding_phase5_module": "7908e7263d5bb4db",
+  "versions": {
+    "python": "3.13.0",
+    "numpy": "2.4.3",
+    "matplotlib": "3.11.2",
+    "pytest": "9.2.0",
+    "platform": "Windows-10-10.0.19045-SP0"
+  },
+  "git": {
+    "head": "7ef37db1f86c57dcc9b2f4b9d68ecfc0c10f0df6",
+    "dirty": true,
+    "status": [
+      "M README.md",
+      " M docs/ASSUMPTIONS.md",
+      " M docs/CONTINUATION.md",
+      " M docs/EXPERIMENT_PROTOCOL.md",
+      " M docs/SPEC.md",
+      "?? docs/PHASES_EXPLAINER_4B_4C_HE.html",
+      "?? smartwater/final_experiments.py",
+      "?? tests/test_final_experiments.py"
+    ],
+    "origin_main": "7ef37db1f86c57dcc9b2f4b9d68ecfc0c10f0df6",
+    "head_equals_origin_main": true,
+    "tracked_files": 54,
+    "tracked_zip_files": []
+  },
+  "budget": {
+    "rl_models": 10,
+    "reused_models": 6,
+    "new_runs": 4,
+    "new_training_episodes": 32000,
+    "new_training_steps": 960000,
+    "rl_evaluation_episodes": 8000,
+    "baseline_episodes": 4800,
+    "counterfactual_episodes": 800,
+    "total_episodes": 13600,
+    "daily_rows": 408000,
+    "episodes_per_scenario": 3400
+  },
+  "counts": {
+    "episodes": 13600,
+    "expected_episodes": 13600,
+    "daily_rows": 408000,
+    "expected_daily_rows": 408000,
+    "by_kind": {
+      "counterfactual": 800,
+      "baseline": 4800,
+      "rl": 8000
+    },
+    "by_scenario": {
+      "normal": 3400,
+      "drought": 3400,
+      "heatwave": 3400,
+      "urban_demand_spike": 3400
+    },
+    "distinct_seeds": 200,
+    "seeds_outside_list": []
+  },
+  "seeds": {
+    "mode": "test",
+    "first": 30000,
+    "last": 30199,
+    "n": 200
+  },
+  "scenarios": [
+    "normal",
+    "drought",
+    "heatwave",
+    "urban_demand_spike"
+  ],
+  "models": [
+    "qlearning_a0.01_g0.9_s11_e8000_normal",
+    "qlearning_a0.01_g0.9_s12_e8000_normal",
+    "qlearning_a0.01_g0.9_s13_e8000_normal",
+    "qlearning_a0.01_g0.9_s14_e8000_normal",
+    "qlearning_a0.01_g0.9_s15_e8000_normal",
+    "sarsa_a0.01_g0.97_s11_e8000_normal",
+    "sarsa_a0.01_g0.97_s12_e8000_normal",
+    "sarsa_a0.01_g0.97_s13_e8000_normal",
+    "sarsa_a0.01_g0.97_s14_e8000_normal",
+    "sarsa_a0.01_g0.97_s15_e8000_normal"
+  ],
+  "baselines": [
+    "balanced_full",
+    "balanced_conservative",
+    "urban_full",
+    "random_policy",
+    "heuristic_rule",
+    "myopic_greedy"
+  ],
+  "primary_metric": "discounted_return_ref (gamma_ref = 0.97)",
+  "units_of_analysis": "per algorithm, the evaluation seed after averaging the five models (M_s); training-run variance reported separately from the five per-model means R_t",
+  "h1_summary": {
+    "normal:qlearning": {
+      "strongest_baseline": "urban_full",
+      "D": -0.6140494606333584,
+      "SE": 0.06180820804947618,
+      "descriptive_support": false,
+      "bonferroni_support": false
+    },
+    "normal:sarsa": {
+      "strongest_baseline": "urban_full",
+      "D": -0.6167463204303449,
+      "SE": 0.0731914118737482,
+      "descriptive_support": false,
+      "bonferroni_support": false
+    },
+    "drought:qlearning": {
+      "strongest_baseline": "heuristic_rule",
+      "D": -0.10333035131617117,
+      "SE": 0.09557332716713986,
+      "descriptive_support": false,
+      "bonferroni_support": false
+    },
+    "drought:sarsa": {
+      "strongest_baseline": "heuristic_rule",
+      "D": 0.15590246862073714,
+      "SE": 0.07965585262143844,
+      "descriptive_support": true,
+      "bonferroni_support": false
+    },
+    "heatwave:qlearning": {
+      "strongest_baseline": "urban_full",
+      "D": -3.5990036622275685,
+      "SE": 0.022648363488585815,
+      "descriptive_support": false,
+      "bonferroni_support": false
+    },
+    "heatwave:sarsa": {
+      "strongest_baseline": "urban_full",
+      "D": -3.1996325917846717,
+      "SE": 0.03351308920078287,
+      "descriptive_support": false,
+      "bonferroni_support": false
+    },
+    "urban_demand_spike:qlearning": {
+      "strongest_baseline": "heuristic_rule",
+      "D": -1.383308186945511,
+      "SE": 0.10150879847036481,
+      "descriptive_support": false,
+      "bonferroni_support": false
+    },
+    "urban_demand_spike:sarsa": {
+      "strongest_baseline": "heuristic_rule",
+      "D": -0.9702909327638802,
+      "SE": 0.06368508705531933,
+      "descriptive_support": false,
+      "bonferroni_support": false
+    }
+  },
+  "gate": {
+    "ten_valid_frozen_models_6_reused_4_new": true,
+    "complete_evaluation_all_seeds_scenarios_policies": true,
+    "every_number_recomputed_from_raw_files": true,
+    "analysis_tables_deterministic": true,
+    "earlier_phase_outputs_unchanged": true,
+    "frozen_models_unchanged": true,
+    "tests_pass_after_evaluation": true,
+    "test_seeds_used_for_selection_or_training": false
+  },
+  "gate_passed": true,
+  "stages": {
+    "preflight": {
+      "started_utc": "2026-12-03T18:01:15+00:00",
+      "finished_utc": "2026-12-03T18:01:55+00:00",
+      "command": "python -m smartwater.final_experiments --stage preflight --protocol-file PHASE5_INSTRUCTIONS_HE.md"
+    },
+    "train": {
+      "phase": "5",
+      "stage": "train",
+      "started_utc": "2026-12-03T18:02:01+00:00",
+      "finished_utc": "2026-12-03T18:03:19+00:00",
+      "wall_seconds": 77.5,
+      "command": "python -m smartwater.final_experiments --stage train",
+      "source_hash": "893a51897ad6645f",
+      "config_hash": "b5d69a7a56654f39",
+      "versions": {
+        "python": "3.13.0",
+        "numpy": "2.4.3",
+        "matplotlib": "3.11.2",
+        "pytest": "9.2.0",
+        "platform": "Windows-10-10.0.19045-SP0"
+      },
+      "runs_planned": 4,
+      "runs_ok": 4,
+      "runs_failed": 0,
+      "training_episodes": 32000,
+      "training_steps": 960000,
+      "evaluation_performed": false
+    },
+    "freeze": {
+      "frozen_utc": "2026-12-03T18:03:55+00:00"
+    },
+    "evaluate": {
+      "phase": "5",
+      "stage": "evaluate",
+      "started_utc": "2026-12-03T18:04:01+00:00",
+      "finished_utc": "2026-12-03T18:05:14+00:00",
+      "wall_seconds": 72.9,
+      "command": "python -m smartwater.final_experiments --stage evaluate --allow-test-seeds",
+      "source_hash": "893a51897ad6645f",
+      "config_hash": "b5d69a7a56654f39",
+      "versions": {
+        "python": "3.13.0",
+        "numpy": "2.4.3",
+        "matplotlib": "3.11.2",
+        "pytest": "9.2.0",
+        "platform": "Windows-10-10.0.19045-SP0"
+      },
+      "seed_mode": "test",
+      "seeds": [
+        30000,
+        30199
+      ],
+      "n_seeds": 200,
+      "scenarios": [
+        "normal",
+        "drought",
+        "heatwave",
+        "urban_demand_spike"
+      ],
+      "policies": [
+        "balanced_full",
+        "balanced_conservative",
+        "urban_full",
+        "random_policy",
+        "heuristic_rule",
+        "myopic_greedy",
+        "qlearning_a0.01_g0.9_s11_e8000_normal",
+        "qlearning_a0.01_g0.9_s12_e8000_normal",
+        "qlearning_a0.01_g0.9_s13_e8000_normal",
+        "qlearning_a0.01_g0.9_s14_e8000_normal",
+        "qlearning_a0.01_g0.9_s15_e8000_normal",
+        "sarsa_a0.01_g0.97_s11_e8000_normal",
+        "sarsa_a0.01_g0.97_s12_e8000_normal",
+        "sarsa_a0.01_g0.97_s13_e8000_normal",
+        "sarsa_a0.01_g0.97_s14_e8000_normal",
+        "sarsa_a0.01_g0.97_s15_e8000_normal",
+        "essential_only_counterfactual"
+      ],
+      "episodes": 13600,
+      "episodes_by_kind": {
+        "counterfactual": 800,
+        "baseline": 4800,
+        "rl": 8000
+      },
+      "daily_rows": 408000,
+      "q_unchanged_by_evaluation": true,
+      "frozen_utc": "2026-12-03T18:03:55+00:00"
+    },
+    "test_exposure": {
+      "status": "completed",
+      "seed_mode": "test",
+      "seeds": [
+        30000,
+        30199
+      ],
+      "n_seeds": 200,
+      "scenarios": [
+        "normal",
+        "drought",
+        "heatwave",
+        "urban_demand_spike"
+      ],
+      "started_utc": "2026-12-03T18:04:01+00:00",
+      "frozen_utc": "2026-12-03T18:03:55+00:00",
+      "frozen_models_sha256": "c69d128973a527ac8b1f45834c9d90f5d1de2b399c7e49df82e5ed7e3ffd24fc",
+      "scenarios_completed": [
+        "normal",
+        "drought",
+        "heatwave",
+        "urban_demand_spike"
+      ],
+      "command": "python -m smartwater.final_experiments --stage evaluate --allow-test-seeds",
+      "finished_utc": "2026-12-03T18:05:14+00:00",
+      "episodes": 13600,
+      "daily_rows": 408000
+    },
+    "summarize": {
+      "started_utc": "2026-12-03T18:05:20+00:00",
+      "finished_utc": "2026-12-03T18:06:28+00:00",
+      "wall_seconds": 68.9
+    }
+  },
+  "note": "myopic_greedy uses the one-step simulation model; the essential-only counterfactual is a diagnostic, not a competing policy and not causal proof; external conditions (weather, inflow, town demand) are common random numbers across policies, farm demand is endogenous"
+}
